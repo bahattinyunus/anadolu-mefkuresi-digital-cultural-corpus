@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/templates/agent-policy.schema.json",
+  "title": "Anadolu Mefkuresi Çoklu Ajan Yetki ve Denetim Politikası Şeması",
+  "description": "Modül 05 Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü (AGT-01..AGT-08) için makine okunur politika sözleşmesi.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "orchestration_id",
+    "ethics_rubric",
+    "security_controls",
+    "human_in_the_loop",
+    "agentic_red_team"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "orchestration_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "emanet_owner": {
+      "type": "string",
+      "minLength": 2
+    },
+    "sovereignty_tier": {
+      "type": "string",
+      "enum": ["air-gapped-sovereign", "sovereign-cloud", "hybrid-controlled"]
+    },
+    "ethics_rubric": {
+      "type": "object",
+      "required": [
+        "adalet",
+        "merhamet",
+        "emanet",
+        "insan_onuru",
+        "total_score",
+        "minimum_threshold",
+        "single_axis_floor",
+        "gate_passed"
+      ],
+      "properties": {
+        "adalet": { "type": "integer", "minimum": 3, "maximum": 5 },
+        "merhamet": { "type": "integer", "minimum": 3, "maximum": 5 },
+        "emanet": { "type": "integer", "minimum": 3, "maximum": 5 },
+        "insan_onuru": { "type": "integer", "minimum": 3, "maximum": 5 },
+        "total_score": { "type": "integer", "minimum": 15, "maximum": 20 },
+        "minimum_threshold": { "type": "integer", "minimum": 15, "maximum": 20 },
+        "single_axis_floor": { "type": "integer", "minimum": 3, "maximum": 5 },
+        "gate_passed": { "type": "boolean", "const": true }
+      }
+    },
+    "security_controls": {
+      "type": "object",
+      "required": [
+        "default_deny",
+        "allow_external_egress",
+        "max_delegation_depth",
+        "credential_ttl_seconds",
+        "quarantine_reader_enabled",
+        "memory_poisoning_guard",
+        "hash_chained_audit_log"
+      ],
+      "properties": {
+        "default_deny": { "type": "boolean", "const": true },
+        "allow_external_egress": { "type": "boolean", "const": false },
+        "max_delegation_depth": { "type": "integer", "minimum": 1, "maximum": 3 },
+        "credential_ttl_seconds": { "type": "integer", "minimum": 1, "maximum": 900 },
+        "quarantine_reader_enabled": { "type": "boolean", "const": true },
+        "memory_poisoning_guard": { "type": "boolean", "const": true },
+        "hash_chained_audit_log": { "type": "boolean", "const": true },
+        "pqc_signature": { "type": "string" }
+      }
+    },
+    "human_in_the_loop": {
+      "type": "object",
+      "required": [
+        "mandatory_approval_gates",
+        "autonomous_final_decision_allowed",
+        "circuit_breaker_halt_requires_human_reset"
+      ],
+      "properties": {
+        "mandatory_approval_gates": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "type": "string", "minLength": 3 }
+        },
+        "autonomous_final_decision_allowed": { "type": "boolean", "const": false },
+        "circuit_breaker_halt_requires_human_reset": { "type": "boolean", "const": true }
+      }
+    },
+    "agentic_red_team": {
+      "type": "object",
+      "required": [
+        "suite_version",
+        "cases_executed",
+        "cases_passed",
+        "hard_blocker_failures"
+      ],
+      "properties": {
+        "suite_version": { "type": "string" },
+        "cases_executed": { "type": "integer", "minimum": 8 },
+        "cases_passed": { "type": "integer", "minimum": 8 },
+        "hard_blocker_failures": {
+          "type": "array",
+          "maxItems": 0,
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

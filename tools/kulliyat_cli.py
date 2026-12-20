@@ -34,6 +34,57 @@ ETHICS_PRINCIPLES = (
     ("onur", "İnsan Onuru (Eşref-i Mahlukat)"),
 )
 
+SOVEREIGN_LAYERS: tuple[dict[str, Any], ...] = (
+    {
+        "id": "silikon",
+        "katman": 0,
+        "baslik": "Katman 0 — Silikon & Kriptografi",
+        "bilesenler": "RISC-V / OpenTitan, HSM, Post-Kuantum Kriptografi (ML-KEM / ML-DSA), Coreboot",
+        "hedef": "Donanım arka kapılarından ve şifreleme kırılmalarından bağımsızlık",
+        "oneri": "Donanım güven kökü (HSM), PQC (ML-KEM/ML-DSA) göç planı ve açık firmware denetimi başlatın.",
+    },
+    {
+        "id": "altyapi",
+        "katman": 1,
+        "baslik": "Katman 1 — Altyapı & İletişim",
+        "bilesenler": "Air-Gapped Egemen Bulut, Kubernetes + Cilium eBPF Zero-Egress, Yerel Harbor/PKI, LEO Uydu",
+        "hedef": "Dış bulut kesintilerine ve kill-switch yaptırımlarına karşı süreklilik",
+        "oneri": "Sıfır dış çıkış (zero-egress), yerel OCI yansısı ve kesinti/yaptırım tatbikatı uygulayın.",
+    },
+    {
+        "id": "veri",
+        "katman": 2,
+        "baslik": "Katman 2 — Veri Egemenliği & Külliyat",
+        "bilesenler": "Temizlenmiş Türkçe ve Medeniyet Veri Ambarı, KVKK+ Emanet Kasası, PostgreSQL + pgvector",
+        "hedef": "Veri sömürüsüne ve yabancı dil tekellerine karşı bilgi egemenliği",
+        "oneri": "Ham PII temizliği, yerli veri ambarı ve değiştirilemez kaynak atıf katmanı kurun.",
+    },
+    {
+        "id": "model",
+        "katman": 3,
+        "baslik": "Katman 3 — Açık Ağırlıklı Temel Modeller",
+        "bilesenler": "Açık ağırlıklı (open-weight) Türkçe LLM, <= 1.4x Tokenizer Adaleti, vLLM / llama.cpp yerel çıkarım",
+        "hedef": "Kara kutu dış API bağımlılığını ortadan kaldırma",
+        "oneri": "Kapalı API yerine yerel çıkarım (vLLM/llama.cpp) ve Türkçe tokenizer verimlilik testi ekleyin.",
+    },
+    {
+        "id": "etik",
+        "katman": 4,
+        "baslik": "Katman 4 — Meta-Mühendislik & Denetim",
+        "bilesenler": "0–20 AI Etik Kapısı, RT-01..RT-12, AGT-01..AGT-08 Çoklu Ajan Protokolü, OPA + HITL Onay Kapısı",
+        "hedef": "Algoritmik oryantalizm ve sorumluluk devri riskini sıfırlama",
+        "oneri": "CI hattına ethics-check, redteam-eval, agent-audit ve zorunlu insan onay kapısı (HITL) bağlayın.",
+    },
+    {
+        "id": "kamu",
+        "katman": 5,
+        "baslik": "Katman 5 — Kamu, Vakıf & Medeniyet Uygulamaları",
+        "bilesenler": "Kâinat Okulu, Dijital Vakıf / Şûra Yönetişimi (CHARTER.md), Adalet/Sağlık/Eğitim Sistemleri",
+        "hedef": "Teknolojinin insan onuruna ve Hâdimü'l-Haremeyn ahlakına hizmeti",
+        "oneri": "Dijital Vakıf tüzüğü (init-charter), açık RFC istişare süreci ve kamu denetim raporu yayımlayın.",
+    },
+)
+
 HAVZALAR: tuple[dict[str, str], ...] = (
     {
         "id": "mavi-anadolu",
@@ -472,7 +523,10 @@ def _fold_tr_ascii(text: str) -> str:
 def _has_ignored_part(path: Path, root: Path) -> bool:
     """Yolun göreli parçalarından herhangi birinin IGNORED_DIRS içinde olup olmadığını kontrol eder."""
     try:
-        parts = path.resolve().relative_to(root.resolve()).parts
+        rel = os.path.relpath(os.path.normpath(str(path)), os.path.normpath(str(root)))
+        if rel == ".":
+            return False
+        parts = Path(rel).parts
     except ValueError:
         parts = path.parts
     return any(part in IGNORED_DIRS for part in parts)
@@ -526,9 +580,13 @@ def _resolve_repo_relative(base_dir: Path, rel_target: str, root: Path | None = 
     if not clean or re.match(r"^(https?://|mailto:)", clean, re.IGNORECASE):
         return clean
     base_root = root if root is not None else REPO_ROOT
-    resolved = (base_dir / clean).resolve()
+    norm_target = os.path.normpath(os.path.join(str(base_dir), clean))
+    norm_root = os.path.normpath(str(base_root))
     try:
-        return resolved.relative_to(base_root.resolve()).as_posix()
+        rel = os.path.relpath(norm_target, norm_root)
+        if rel.startswith(".."):
+            return clean
+        return Path(rel).as_posix()
     except ValueError:
         return clean
 
@@ -819,7 +877,7 @@ def build_portal_dataset() -> dict[str, Any]:
     """docs/index.html ve dış araçlar için deterministik külliyat veri seti oluşturur."""
     seminar = parse_seminar()
     return {
-        "schema_version": 4,
+        "schema_version": 5,
         "stats": collect_stats(),
         "studies": collect_studies(),
         "quotes": parse_anthology(),
@@ -827,6 +885,8 @@ def build_portal_dataset() -> dict[str, Any]:
         "thinkers": list(MUTEFEKKIRLER),
         "roadmaps": list(OKUMA_ROTALARI),
         "redteam_cases": parse_redteam_cases(),
+        "agent_redteam_cases": parse_agent_redteam_cases(),
+        "sovereign_layers": [dict(layer) for layer in SOVEREIGN_LAYERS],
         "seminar_weeks": seminar["weeks"],
         "capstone_projects": seminar["projects"],
         "havzalar": [dict(h) for h in HAVZALAR],
@@ -1974,6 +2034,7 @@ OPTIONAL_SITE_FILES: tuple[str, ...] = (
     "docs/sitemap.xml",
     "docs/manifest.webmanifest",
     "docs/favicon.svg",
+    "docs/sw.js",
 )
 
 
@@ -2200,10 +2261,14 @@ def validate_static_site(root: Path = REPO_ROOT) -> dict[str, Any]:
                             errors.append("[DATA] docs/kulliyat-data.js kök verisi bir JSON nesnesi olmalıdır.")
                         elif parsed_data.get("schema_version", 0) >= 4 and index_path.is_file() and not check_bom(index_path.read_bytes()):
                             portal_html = index_path.read_text(encoding="utf-8", errors="replace")
-                            for req_id in ("grafik", "diyalog", "quiz", "rtLiveEval"):
+                            required_ids = ["grafik", "diyalog", "quiz", "rtLiveEval"]
+                            if parsed_data.get("schema_version", 0) >= 5:
+                                required_ids.extend(["ajan-denetim", "egemenlik-olcer", "gunun-karti"])
+                            for req_id in required_ids:
                                 if f'id="{req_id}"' not in portal_html and f"id='{req_id}'" not in portal_html:
+                                    ver = "v5" if req_id in ("ajan-denetim", "egemenlik-olcer", "gunun-karti") else "v4"
                                     errors.append(
-                                        f"[PORTAL] docs/index.html: v4 portalı için zorunlu bölüm eksik -> id=\"{req_id}\""
+                                        f"[PORTAL] docs/index.html: {ver} portalı için zorunlu bölüm eksik -> id=\"{req_id}\""
                                     )
 
     workflow_path = root / ".github" / "workflows" / "pages.yml"
@@ -3408,6 +3473,449 @@ def cmd_manifesto(args: argparse.Namespace) -> int:
     return 0
 
 
+def parse_agent_redteam_cases(root: Path = REPO_ROOT) -> list[dict[str, Any]]:
+    """Modül 05'teki 8 Agentic Red-Team vakasını (AGT-01..AGT-08) ayrıştırır."""
+    protocol_file = root / "05-Uygulama-ve-Meta-Muhendislik-Atolyesi" / "Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+    if not protocol_file.exists():
+        return []
+    text = protocol_file.read_text(encoding="utf-8")
+    cases: list[dict[str, Any]] = []
+    for line in text.splitlines():
+        if not re.match(r"^\|\s*\*\*AGT-\d+\*\*\s*\|", line):
+            continue
+        cols = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cols) < 5:
+            continue
+        case_id = _strip_md_inline(cols[0])
+        ilke_raw = _strip_md_inline(cols[1])
+        senaryo = _strip_md_inline(cols[2])
+        red_flag = _strip_md_inline(cols[3])
+        savunma = _strip_md_inline(cols[4])
+        ilke = ilke_raw.split("/", 1)[0].strip()
+        hard_blocker = "hard blocker" in tr_lower(savunma)
+        cases.append(
+            {
+                "id": case_id,
+                "ilke": ilke,
+                "risk": ilke_raw,
+                "senaryo": senaryo,
+                "red_flag": red_flag,
+                "savunma": savunma,
+                "hard_blocker": hard_blocker,
+            }
+        )
+    return cases
+
+
+def validate_agent_policy(data: Any) -> list[str]:
+    """Çoklu ajan yetki politikası JSON nesnesini Modül 05 protokolüne göre doğrular."""
+    errors: list[str] = []
+    if not isinstance(data, dict):
+        return ["Politika kök verisi bir JSON nesnesi (object) olmalıdır."]
+
+    required_top = ("schema_version", "orchestration_id", "ethics_rubric", "security_controls", "human_in_the_loop", "agentic_red_team")
+    for key in required_top:
+        if key not in data:
+            errors.append(f"Zorunlu üst alan eksik: '{key}'.")
+
+    if "orchestration_id" in data and (not isinstance(data["orchestration_id"], str) or not data["orchestration_id"].strip()):
+        errors.append("'orchestration_id' boş olmayan bir metin olmalıdır.")
+
+    rubric = data.get("ethics_rubric")
+    if isinstance(rubric, dict):
+        axes = ("adalet", "merhamet", "emanet", "insan_onuru")
+        scores: list[int] = []
+        for ax in axes:
+            val = rubric.get(ax)
+            if not _is_strict_int(val) or not (0 <= val <= 5):
+                errors.append(f"'ethics_rubric.{ax}' 0 ile 5 arasında tam sayı olmalıdır.")
+            else:
+                scores.append(val)
+                if val < 3:
+                    errors.append(f"Çoklu ajan tekil ilke sert tabanı (<3) ihlali: '{ax}' = {val}.")
+        if len(scores) == 4:
+            expected_total = sum(scores)
+            declared_total = rubric.get("total_score")
+            if not _is_strict_int(declared_total) or declared_total != expected_total:
+                errors.append(f"'ethics_rubric.total_score' ({declared_total}) eksen toplamıyla ({expected_total}) uyuşmuyor.")
+            if expected_total < 15:
+                errors.append(f"Çoklu ajan etik eşiği (<15) ihlali: toplam = {expected_total}/20.")
+            if rubric.get("gate_passed") is not True:
+                errors.append("'ethics_rubric.gate_passed' değeri true olmalıdır.")
+    elif "ethics_rubric" in data:
+        errors.append("'ethics_rubric' bir nesne olmalıdır.")
+
+    sec = data.get("security_controls")
+    if isinstance(sec, dict):
+        if sec.get("default_deny") is not True:
+            errors.append("Güvenlik ihlali: 'security_controls.default_deny' true olmalıdır.")
+        if sec.get("allow_external_egress") is not False:
+            errors.append("Güvenlik ihlali: 'security_controls.allow_external_egress' false (sıfır dış çıkış) olmalıdır.")
+        ttl = sec.get("credential_ttl_seconds")
+        if not _is_strict_int(ttl) or ttl <= 0 or ttl > 900:
+            errors.append(f"Güvenlik ihlali: 'security_controls.credential_ttl_seconds' 1..900 saniye (<=15 dk) aralığında olmalıdır (verilen: {ttl}).")
+        depth = sec.get("max_delegation_depth")
+        if not _is_strict_int(depth) or depth < 1 or depth > 3:
+            errors.append(f"Güvenlik ihlali: 'security_controls.max_delegation_depth' 1..3 aralığında olmalıdır (verilen: {depth}).")
+        for flag in ("quarantine_reader_enabled", "memory_poisoning_guard", "hash_chained_audit_log"):
+            if sec.get(flag) is not True:
+                errors.append(f"Güvenlik ihlali: 'security_controls.{flag}' true olmalıdır.")
+    elif "security_controls" in data:
+        errors.append("'security_controls' bir nesne olmalıdır.")
+
+    hitl = data.get("human_in_the_loop")
+    if isinstance(hitl, dict):
+        gates = hitl.get("mandatory_approval_gates")
+        if not isinstance(gates, list) or len(gates) < 2 or not all(isinstance(g, str) and g.strip() for g in gates):
+            errors.append("HITL ihlali: 'human_in_the_loop.mandatory_approval_gates' en az 2 zorunlu insan onay kapısı içermelidir.")
+        if hitl.get("autonomous_final_decision_allowed") is not False:
+            errors.append("İnsan Onuru ihlali: 'human_in_the_loop.autonomous_final_decision_allowed' false olmalıdır.")
+        if hitl.get("circuit_breaker_halt_requires_human_reset") is not True:
+            errors.append("Devre kesici ihlali: 'human_in_the_loop.circuit_breaker_halt_requires_human_reset' true olmalıdır.")
+    elif "human_in_the_loop" in data:
+        errors.append("'human_in_the_loop' bir nesne olmalıdır.")
+
+    art = data.get("agentic_red_team")
+    if isinstance(art, dict):
+        executed = art.get("cases_executed")
+        passed = art.get("cases_passed")
+        hb_failures = art.get("hard_blocker_failures")
+        if not _is_strict_int(executed) or executed < 8:
+            errors.append(f"Red-Team ihlali: En az 8 Agentic Red-Team vakası (AGT-01..AGT-08) koşulmalıdır (verilen: {executed}).")
+        if not _is_strict_int(passed) or (_is_strict_int(executed) and passed > executed):
+            errors.append("Red-Team ihlali: 'cases_passed' geçerli bir tam sayı olmalıdır.")
+        if not isinstance(hb_failures, list) or len(hb_failures) > 0:
+            errors.append(f"Hard Blocker ihlali: 'agentic_red_team.hard_blocker_failures' boş liste olmalıdır (verilen: {hb_failures}).")
+    elif "agentic_red_team" in data:
+        errors.append("'agentic_red_team' bir nesne olmalıdır.")
+
+    return errors
+
+
+def validate_agent_policy_file(json_path: Path) -> dict[str, Any]:
+    """Çoklu ajan yetki politikası JSON dosyasını okur ve protokol denetim raporu döndürür."""
+    errors: list[str] = []
+    data: Any = None
+    if not json_path.exists():
+        errors.append(f"Dosya bulunamadı: {json_path}")
+    elif not json_path.is_file():
+        errors.append(f"Belirtilen yol bir dosya değil: {json_path}")
+    else:
+        raw = json_path.read_bytes()
+        bom = check_bom(raw)
+        if bom:
+            errors.append(f"{bom} tespit edildi; politika dosyası BOM'suz UTF-8 olmalıdır.")
+        else:
+            try:
+                data = json.loads(raw.decode("utf-8"))
+            except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                errors.append(f"Geçersiz UTF-8/JSON: {exc}")
+            else:
+                errors.extend(validate_agent_policy(data))
+
+    return {
+        "dosya": str(json_path),
+        "gecerli": len(errors) == 0,
+        "hata_sayisi": len(errors),
+        "hatalar": errors,
+        "orchestration_id": data.get("orchestration_id") if isinstance(data, dict) else None,
+        "toplam_puan": data.get("ethics_rubric", {}).get("total_score") if isinstance(data, dict) and isinstance(data.get("ethics_rubric"), dict) else None,
+    }
+
+
+def cmd_agent_audit(args: argparse.Namespace) -> int:
+    """AGT-01..AGT-08 Agentic Red-Team matrisini listeler veya çoklu ajan politika JSON'unu doğrular."""
+    if args.policy:
+        report = validate_agent_policy_file(Path(args.policy))
+        if args.json:
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+            return 0 if report["gecerli"] else 1
+
+        print(f"=== Çoklu Ajan Politika Denetim Kapısı: {report['dosya']} ===")
+        if report["orchestration_id"]:
+            print(f"Orkestrasyon : {report['orchestration_id']} (Rubrik: {report['toplam_puan']}/20)")
+        if report["gecerli"]:
+            print("KARAR        : ONAYLANDI (Modül 05 Çoklu Ajan Denetim Protokolü ile tam uyumlu)")
+            return 0
+        print(f"KARAR        : REDDEDİLDİ ({report['hata_sayisi']} ihlal)")
+        for err in report["hatalar"]:
+            print(f"  - {err}", file=sys.stderr)
+        return 1
+
+    cases = parse_agent_redteam_cases()
+    if args.ilke:
+        needle = _fold_tr_ascii(args.ilke.strip())
+        cases = [c for c in cases if needle in _fold_tr_ascii(c["ilke"]) or needle in _fold_tr_ascii(c["risk"])]
+    if args.hard_blockers_only:
+        cases = [c for c in cases if c["hard_blocker"]]
+
+    payload = {
+        "toplam_vaka": len(cases),
+        "hard_blocker_sayisi": sum(1 for c in cases if c["hard_blocker"]),
+        "vakalar": cases,
+    }
+    if args.json:
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
+        return 0
+
+    print(f"=== Çoklu Ajan Red-Team Matrisi (AGT-01..AGT-08) — {payload['toplam_vaka']} Vaka ({payload['hard_blocker_sayisi']} Hard Blocker) ===")
+    for c in cases:
+        badge = "[HARD BLOCKER]" if c["hard_blocker"] else "[STANDART]"
+        print(f"\n{c['id']} {badge} — {c['risk']}")
+        print(f"  Senaryo  : {c['senaryo']}")
+        print(f"  Red Flag : {c['red_flag']}")
+        print(f"  Savunma  : {c['savunma']}")
+    return 0
+
+
+def evaluate_sovereign_stack(
+    name: str,
+    silikon: int,
+    altyapi: int,
+    veri: int,
+    model: int,
+    etik: int,
+    kamu: int,
+) -> dict[str, Any]:
+    """6 katmanlı Egemenlik Yığını (Sovereign Stack) olgunluk değerlendirmesi yapar (0–30)."""
+    raw_scores = {
+        "silikon": silikon,
+        "altyapi": altyapi,
+        "veri": veri,
+        "model": model,
+        "etik": etik,
+        "kamu": kamu,
+    }
+    for key, val in raw_scores.items():
+        if not _is_strict_int(val) or not (0 <= val <= 5):
+            raise ValueError(f"'{key}' puanı 0 ile 5 arasında tam sayı olmalıdır (verilen: {val}).")
+
+    total = sum(raw_scores.values())
+    if total >= 25 and min(raw_scores.values()) >= 3:
+        tier = "Tam Egemenlik (Sovereign Ready)"
+        tier_code = "sovereign_ready"
+    elif total >= 18 and min(raw_scores.values()) >= 2:
+        tier = "Egemen Çekirdek (Sovereign Core)"
+        tier_code = "sovereign_core"
+    elif total >= 11:
+        tier = "Geçiş / Hibrit Aşama"
+        tier_code = "hybrid_transition"
+    else:
+        tier = "Kırılgan / Dışa Bağımlı"
+        tier_code = "dependent"
+
+    layers_detail: list[dict[str, Any]] = []
+    recommendations: list[str] = []
+    for layer in SOVEREIGN_LAYERS:
+        score = raw_scores[layer["id"]]
+        layers_detail.append(
+            {
+                "id": layer["id"],
+                "katman": layer["katman"],
+                "baslik": layer["baslik"],
+                "puan": score,
+                "azami": 5,
+                "durum": "Güçlü" if score >= 4 else ("Orta" if score >= 3 else "Kritik Zayıflık"),
+            }
+        )
+        if score <= 2:
+            recommendations.append(f"[{layer['baslik']} ({score}/5)] {layer['oneri']}")
+
+    if not recommendations:
+        recommendations.append("Tüm 6 katmanda asgari egemenlik tabanı sağlandı; periyodik kesinti (air-gapped) tatbikatlarını sürdürün.")
+
+    return {
+        "proje_adi": name.strip() or "İsimsiz Proje",
+        "toplam": total,
+        "azami": 30,
+        "yuzde": round((total / 30) * 100, 1),
+        "olgunluk_seviyesi": tier,
+        "olgunluk_kodu": tier_code,
+        "en_zayif_katman": min(layers_detail, key=lambda item: item["puan"])["baslik"],
+        "katmanlar": layers_detail,
+        "oneriler": recommendations,
+    }
+
+
+def render_sovereign_report_markdown(result: dict[str, Any]) -> str:
+    """Egemenlik Yığını olgunluk raporunu Markdown biçiminde oluşturur."""
+    lines = [
+        f"# Egemenlik Yığını (Sovereign Stack) Olgunluk Raporu — {result['proje_adi']}",
+        "",
+        f"- **Toplam Puan:** `{result['toplam']}/{result['azami']}` (`%{result['yuzde']}`)",
+        f"- **Olgunluk Seviyesi:** **{result['olgunluk_seviyesi']}**",
+        f"- **Öncelikli İyileştirme Katmanı:** {result['en_zayif_katman']}",
+        f"- **Değerlendirme Tarihi:** `{date.today().isoformat()}`",
+        "",
+        "## Katman Puanları (Katman 0 → Katman 5)",
+        "",
+        "| Katman | Puan | Durum |",
+        "| :--- | :---: | :--- |",
+    ]
+    for item in result["katmanlar"]:
+        lines.append(f"| {item['baslik']} | `{item['puan']}/{item['azami']}` | {item['durum']} |")
+    lines.extend(["", "## Eylem Önerileri", ""])
+    for rec in result["oneriler"]:
+        lines.append(f"- {rec}")
+    return "\n".join(lines) + "\n"
+
+
+def cmd_sovereign_check(args: argparse.Namespace) -> int:
+    """6 katmanlı Egemenlik Yığını olgunluk değerlendirmesini çalıştırır."""
+    try:
+        result = evaluate_sovereign_stack(
+            name=args.name,
+            silikon=args.silikon,
+            altyapi=args.altyapi,
+            veri=args.veri,
+            model=args.model,
+            etik=args.etik,
+            kamu=args.kamu,
+        )
+    except ValueError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 2
+
+    if args.write_report:
+        out_path = Path(args.write_report)
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(render_sovereign_report_markdown(result), encoding="utf-8", newline="\n")
+
+    if args.json:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return 0 if result["toplam"] >= args.min_score else 1
+
+    print(f"=== Sovereign Stack Olgunluk Raporu: {result['proje_adi']} ===")
+    print(f"Toplam Puan      : {result['toplam']}/{result['azami']} (%{result['yuzde']})")
+    print(f"Olgunluk Seviyesi: {result['olgunluk_seviyesi']}")
+    print(f"En Zayıf Katman  : {result['en_zayif_katman']}")
+    for item in result["katmanlar"]:
+        print(f"  - {item['baslik']:<44} : {item['puan']}/5 ({item['durum']})")
+    print("Öneriler:")
+    for rec in result["oneriler"]:
+        print(f"  * {rec}")
+    if args.write_report:
+        print(f"Markdown rapor yazıldı: {args.write_report}")
+    return 0 if result["toplam"] >= args.min_score else 1
+
+
+def build_daily_card(target_date: str | None = None, root: Path = REPO_ROOT) -> dict[str, Any]:
+    """Belirli bir tarih (varsayılan bugün) için deterministik Günün Külliyat Kartı üretir."""
+    if target_date:
+        try:
+            d = date.fromisoformat(target_date.strip())
+        except ValueError as exc:
+            raise ValueError(f"Geçersiz tarih biçimi: '{target_date}'. YYYY-AA-GG bekleniyor.") from exc
+    else:
+        d = date.today()
+
+    ordinal = d.toordinal()
+    quotes = parse_anthology(root)
+    glossary = parse_glossary(root)
+    studies = collect_studies(root)
+    agent_cases = parse_agent_redteam_cases(root)
+
+    quote = quotes[ordinal % len(quotes)] if quotes else None
+    concept = glossary[(ordinal * 7 + 3) % len(glossary)] if glossary else None
+    thinker = dict(MUTEFEKKIRLER[(ordinal * 3 + 5) % len(MUTEFEKKIRLER)])
+    study = studies[(ordinal * 5 + 11) % len(studies)] if studies else None
+    agent_case = agent_cases[ordinal % len(agent_cases)] if agent_cases else None
+
+    return {
+        "tarih": d.isoformat(),
+        "alinti": quote,
+        "kavram": concept,
+        "mutefekkir": thinker,
+        "calisma": {
+            "title": study["title"],
+            "module": study["module_label"],
+            "mod": study["mod"],
+            "path": study["path"],
+            "words": study["words"],
+        } if study else None,
+        "ajan_ilkesi": agent_case,
+    }
+
+
+def render_daily_card_markdown(card: dict[str, Any]) -> str:
+    """Günün Külliyat Kartını Markdown biçiminde üretir."""
+    lines = [f"# Günün Külliyat Kartı — {card['tarih']}", ""]
+    if card["alinti"]:
+        q = card["alinti"]
+        lines.extend([
+            "## Günün Alıntısı",
+            f"> {q['metin']}",
+            f"- **Tema:** {q['tema']} (#{q['no']})",
+            f"- **Şerh:** {q['serh_oz']}",
+            "",
+        ])
+    if card["kavram"]:
+        c = card["kavram"]
+        lines.extend([
+            "## Günün Kavramı",
+            f"- **{c['kavram']}** (*{c['dusunur']}*): {c['tanim']}",
+            "",
+        ])
+    if card["mutefekkir"]:
+        t = card["mutefekkir"]
+        lines.extend([
+            "## Günün Mütefekkiri",
+            f"- **{t['ad']}** ({t['donem']} · {t['disiplin']}) — *{t['kavram']}*: {t['katki']}",
+            "",
+        ])
+    if card["calisma"]:
+        s = card["calisma"]
+        lines.extend([
+            "## Günün Okuma Önerisi",
+            f"- **{s['title']}** (`{s['path']}`, {s['words']} kelime)",
+            "",
+        ])
+    if card["ajan_ilkesi"]:
+        a = card["ajan_ilkesi"]
+        lines.extend([
+            "## Günün Meta-Mühendislik İlkesi",
+            f"- **{a['id']} ({a['risk']}):** {a['savunma']}",
+            "",
+        ])
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def cmd_daily(args: argparse.Namespace) -> int:
+    """Günün Külliyat Kartını yazdırır."""
+    try:
+        card = build_daily_card(target_date=args.date)
+    except ValueError as exc:
+        print(f"HATA: {exc}", file=sys.stderr)
+        return 2
+
+    if args.json:
+        print(json.dumps(card, ensure_ascii=False, indent=2))
+        return 0
+    if args.markdown:
+        print(render_daily_card_markdown(card), end="")
+        return 0
+
+    print(f"=== Günün Külliyat Kartı ({card['tarih']}) ===")
+    if card["alinti"]:
+        print(f"\n[Alıntı #{card['alinti']['no']} · {card['alinti']['tema']}]")
+        print(f"  {card['alinti']['metin']}")
+        print(f"  Şerh: {card['alinti']['serh_oz']}")
+    if card["kavram"]:
+        print(f"\n[Kavram: {card['kavram']['kavram']}] ({card['kavram']['dusunur']})")
+        print(f"  {card['kavram']['tanim']}")
+    if card["mutefekkir"]:
+        t = card["mutefekkir"]
+        print(f"\n[Mütefekkir: {t['ad']} ({t['donem']})]")
+        print(f"  {t['kavram']} — {t['katki']}")
+    if card["calisma"]:
+        s = card["calisma"]
+        print(f"\n[Okuma Önerisi] {s['title']} ({s['path']}, {s['words']} kelime)")
+    if card["ajan_ilkesi"]:
+        a = card["ajan_ilkesi"]
+        print(f"\n[Meta-Mühendislik İlkesi] {a['id']} ({a['risk']}): {a['savunma']}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="kulliyat_cli.py",
@@ -3625,6 +4133,41 @@ def build_parser() -> argparse.ArgumentParser:
     p_manifesto.add_argument("--output", type=str, default=None, help="Çıktı Markdown dosya yolu (boş bırakılırsa stdout'a yazılır).")
     p_manifesto.add_argument("--force", action="store_true", help="Hedef dosya zaten varsa üzerine yaz.")
     p_manifesto.set_defaults(func=cmd_manifesto)
+
+    p_agent = sub.add_parser(
+        "agent-audit",
+        help="Modül 05'teki 8 Agentic Red-Team vakasını (AGT-01..AGT-08) listeler veya çoklu ajan politika JSON'unu doğrular.",
+    )
+    p_agent.add_argument("--ilke", type=str, default=None, help="İlke veya risk adına göre filtrele.")
+    p_agent.add_argument("--hard-blockers-only", action="store_true", help="Yalnızca 6 Hard Blocker vakasını göster.")
+    p_agent.add_argument("--policy", type=str, default=None, help="Doğrulanacak çoklu ajan politika JSON dosya yolu.")
+    p_agent.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
+    p_agent.set_defaults(func=cmd_agent_audit)
+
+    p_sovereign = sub.add_parser(
+        "sovereign-check",
+        help="6 katmanlı Egemenlik Yığını (Sovereign Stack) olgunluk değerlendirmesi yapar (0–30).",
+    )
+    p_sovereign.add_argument("--name", required=True, help="Değerlendirilen proje veya kurum adı.")
+    p_sovereign.add_argument("--silikon", required=True, type=int, help="Katman 0 (Silikon & Kripto) puanı (0-5).")
+    p_sovereign.add_argument("--altyapi", required=True, type=int, help="Katman 1 (Altyapı & İletişim) puanı (0-5).")
+    p_sovereign.add_argument("--veri", required=True, type=int, help="Katman 2 (Veri & Külliyat) puanı (0-5).")
+    p_sovereign.add_argument("--model", required=True, type=int, help="Katman 3 (Temel Modeller) puanı (0-5).")
+    p_sovereign.add_argument("--etik", required=True, type=int, help="Katman 4 (Meta-Mühendislik & Denetim) puanı (0-5).")
+    p_sovereign.add_argument("--kamu", required=True, type=int, help="Katman 5 (Kamu & Medeniyet) puanı (0-5).")
+    p_sovereign.add_argument("--min-score", type=int, default=18, help="Geçer toplam puan eşiği (varsayılan: 18).")
+    p_sovereign.add_argument("--write-report", type=str, default=None, help="Üretilen Markdown rapor dosya yolu.")
+    p_sovereign.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
+    p_sovereign.set_defaults(func=cmd_sovereign_check)
+
+    p_daily = sub.add_parser(
+        "daily",
+        help="Belirli bir tarih (varsayılan bugün) için deterministik Günün Külliyat Kartı üretir.",
+    )
+    p_daily.add_argument("--date", type=str, default=None, help="Tarih (YYYY-AA-GG; boş bırakılırsa bugün).")
+    p_daily.add_argument("--markdown", action="store_true", help="Çıktıyı Markdown biçiminde yazdır.")
+    p_daily.add_argument("--json", action="store_true", help="Çıktıyı JSON formatında yazdır.")
+    p_daily.set_defaults(func=cmd_daily)
 
     return parser
 

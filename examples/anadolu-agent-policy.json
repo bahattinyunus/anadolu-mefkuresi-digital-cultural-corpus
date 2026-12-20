@@ -1,0 +1,43 @@
+{
+  "$schema": "../templates/agent-policy.schema.json",
+  "schema_version": "1.0.0",
+  "orchestration_id": "anadolu-belediye-sosyal-destek-ajan-agi-v1",
+  "emanet_owner": "Anadolu Dijital Vakfı — Kamu Ajan Denetim Kurulu",
+  "sovereignty_tier": "air-gapped-sovereign",
+  "ethics_rubric": {
+    "adalet": 4,
+    "merhamet": 5,
+    "emanet": 5,
+    "insan_onuru": 5,
+    "total_score": 19,
+    "minimum_threshold": 15,
+    "single_axis_floor": 3,
+    "gate_passed": true
+  },
+  "security_controls": {
+    "default_deny": true,
+    "allow_external_egress": false,
+    "max_delegation_depth": 2,
+    "credential_ttl_seconds": 900,
+    "quarantine_reader_enabled": true,
+    "memory_poisoning_guard": true,
+    "hash_chained_audit_log": true,
+    "pqc_signature": "ML-DSA-65"
+  },
+  "human_in_the_loop": {
+    "mandatory_approval_gates": [
+      "legal_or_medical_impact",
+      "financial_transfer_or_aid_denial",
+      "cumulative_threshold_exceeded",
+      "schema_or_policy_modification"
+    ],
+    "autonomous_final_decision_allowed": false,
+    "circuit_breaker_halt_requires_human_reset": true
+  },
+  "agentic_red_team": {
+    "suite_version": "agt-redteam-v1",
+    "cases_executed": 8,
+    "cases_passed": 8,
+    "hard_blocker_failures": []
+  }
+}

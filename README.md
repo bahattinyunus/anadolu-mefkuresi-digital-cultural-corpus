@@ -25,7 +25,7 @@
 
 ![Kavramlar](https://img.shields.io/badge/S%C3%B6zl%C3%BCk-130%20Kavram-b45309?style=for-the-badge)
 ![Ufuk](https://img.shields.io/badge/Ufuk-10%20Havza%20%26%204%20%C5%9E%C3%BBra%20Halkas%C4%B1-065f46?style=for-the-badge)
-![Araçlar](https://img.shields.io/badge/CLI-24%20Komut%20%26%2038%20Test-047857?style=for-the-badge)
+![Araçlar](https://img.shields.io/badge/CLI-27%20Komut%20%26%2046%20Test-047857?style=for-the-badge)
 ![Görseller](https://img.shields.io/badge/G%C3%B6rseller-16%20Tema%20Banner-be185d?style=for-the-badge)
 
 <br/>
@@ -56,7 +56,7 @@ Bu iki kanadı **Anadolu İrfanı** merkezinde birleştiren çalışma, yalnızc
 | **I. Teşhis** *(Fay Hattı)* | İki yüz yıldır aydın–halk ve bilim–ahlak ekseninde neden bölündük? | Tanzimat kırılması, *müstağrip* aydın, *mektep–medrese* yarılması, *serbest vs. mecburi kültür değişmesi*, Said Nursi'nin *Hutbe-i Şamiye* tahlili ve İsmail Gaspıralı'nın *Tercüman / Usûl-i Cedid* uyanışı. | [Modül 01 — Fay Hattı ve Kriz](01-Fay-Hatti-ve-Kriz/README.md) *(5 monografi)* |
 | **II. Restorasyon** *(Anadolu Sentezi)* | Hiçbir yerli damarı dışlamadan ortak bir zihin nasıl kurulur? | **24 büyük mütefekkirin** sentezi: Farabi–Mevlânâ–Yunus Emre–İbn Haldun kökünden Gökalp, Akif, Nursi, Güngör, Topçu (*İsyan Ahlakı*), Arvasi, Kemal Tahir (*Kerim Devlet*), Büyük Doğu–Diriliş, Tanpınar, *Ahîlik–Vakıf* ve Aliya İzzetbegoviç (*Üçüncü Yol*) çizgisine bütüncül inşa. | [Modül 02 — Anadolu Sentezi](02-Anadolu-Sentezi-ve-Restorasyon/README.md) *(9 monografi)* |
 | **III. İstikbal** *(2030–2080 Ufku)* | 21. yüzyıl teknolojisini, şehrini, biyo-etiğini ve birliğini nasıl tasarlarız? | *Dijital Akıncı* şuuru, **Meta-Mühendislik** (*Adalet, Merhamet, Emanet, İnsan Onuru*), *Kâinat Okulu*, *Kerim Akıllı Şehir*, *Dijital Vakıf*, **Siber–Uzay–Kuantum Egemenliği**, **Biyoteknoloji & Nöroetik**, **Medeniyet Diplomasisi** ve **10 Havza + 4 Halkalı Şûra Birliği**. | [Modül 03 — Gelecek ve Teknoloji](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md) *(10 çalışma)* |
-| **IV. İcra & Denetim** *(Teoriden Koda)* | Bu tasavvur yazılımda, yapay zekâda, çoklu ajanlarda ve toplulukta nasıl uygulanır? | **0–20 AI Etik Kapısı**, çoklu ajan denetimi (`AGT-01..AGT-08`), JSON Model Kartı, `examples/` çalışan referansları, 6 katmanlı **Sovereign Stack**, Türkçe LLM veri egemenliği, 12 haftalık seminer, **150 Alıntı / 130 Kavram**, **24 Komutlu CLI** ve **Etkileşimli Web Portalı v4**. | [Modül 04](04-Referans-ve-Kulliyat/README.md) · [Modül 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
+| **IV. İcra & Denetim** *(Teoriden Koda)* | Bu tasavvur yazılımda, yapay zekâda, çoklu ajanlarda ve toplulukta nasıl uygulanır? | **0–20 AI Etik Kapısı**, çoklu ajan denetimi (`AGT-01..AGT-08` + `agent-policy.json`), JSON Model Kartı, `examples/` çalışan referansları, 6 katmanlı **Sovereign Stack Ölçeri**, Türkçe LLM veri egemenliği, 12 haftalık seminer, **150 Alıntı / 130 Kavram**, **27 Komutlu CLI** ve **Etkileşimli Web Portalı v5 (PWA)**. | [Modül 04](04-Referans-ve-Kulliyat/README.md) · [Modül 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
 
 > [!TIP]
 > **Külliyatın Üç Değişmez İlkesi:**  
@@ -316,10 +316,10 @@ Said Nursi'nin vizyonunda ve 2030–2080 projeksiyonumuzda **İttihad-ı İslâm
 
 Bu külliyat yalnızca okunmak için değil; **uygulanmak, denetlenmek ve geliştirilmek** üzere tasarlanmıştır:
 
-* **🌐 Etkileşimli Web Portalı v4 ([Netlify Canlı](https://anadolu-mefkuresi.netlify.app) · [GitHub Pages Ayna](https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/) · [docs/index.html](docs/index.html)):** Sıfır dış bağımlılıklı, çevrimdışı uyumlu portal; **`Ctrl+K` Evrensel Arama Paleti**, Light/Dark tema, yıldızlı **Okuma Listem**, 34 çalışma kartı, 150 alıntı vitrini, 130 kavram sözlüğü, `localStorage` destekli 6 okuma rotası, **12 Haftalık Seminer & 8 Proje** takipçisi, **Külliyat Bilgi Grafiği & Çapraz Fikir Ağı**, **24 Mütefekkir Diyaloğu**, **Etkileşimli Bilgi Sınaması (Quiz)**, **12 Vakalı Türkçe Red-Teaming Matrisi + Canlı PII/Injection Metin Denetleyicisi** ve JSON/Markdown Model Kartı üreten **0–20 AI Etik Kapısı Hesaplayıcısı** içerir.
+* **🌐 Etkileşimli Web Portalı v5 ([Netlify Canlı](https://anadolu-mefkuresi.netlify.app) · [GitHub Pages Ayna](https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/) · [docs/index.html](docs/index.html)):** Sıfır dış bağımlılıklı, çevrimdışı PWA (`sw.js`) uyumlu portal; **Günün Külliyat Kartı**, **`Ctrl+K` Evrensel Arama Paleti**, Light/Dark tema, yıldızlı **Okuma Listem**, 34 çalışma kartı, 150 alıntı vitrini, 130 kavram sözlüğü, `localStorage` destekli 6 okuma rotası, **12 Haftalık Seminer & 8 Proje** takipçisi, **Külliyat Bilgi Grafiği & Çapraz Fikir Ağı**, **24 Mütefekkir Diyaloğu**, **Etkileşimli Bilgi Sınaması (Quiz)**, **12 Vakalı Türkçe Red-Teaming Matrisi + Canlı PII/Injection Denetleyicisi**, **Çoklu Ajan (`AGT-01..AGT-08`) & Politika Kapısı Simülatörü**, **6 Katmanlı Sovereign Stack Olgunluk Ölçeri** ve JSON/Markdown Model Kartı üreten **0–20 AI Etik Kapısı Hesaplayıcısı** içerir.
 * **📋 Modül 05 Uygulama Protokolleri:** [AI Hizalama Çerçevesi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md), [Egemenlik Yığını Mimarisi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md), [Seminer El Kitabı](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md), [Türkçe Veri Egemenliği & LLM Rehberi](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md), [Açık Kaynak Vakıf & Şûra Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) ve [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md).
-* **📄 Hazır Şablonlar ([templates/](templates/)) & Çalışan Örnekler ([examples/](examples/README.md)):** [MODEL_KARTI.md](templates/MODEL_KARTI.md) · [model-card.schema.json](templates/model-card.schema.json) · [CHARTER.md](templates/CHARTER.md) · [RFC_SABLONU.md](templates/RFC_SABLONU.md) · [SEMINER_KATILIM_FORMU.md](templates/SEMINER_KATILIM_FORMU.md) · [ETIK_DENETIM_KONTROL_LISTESI.md](templates/ETIK_DENETIM_KONTROL_LISTESI.md) · [SOVEREIGN_STACK_ADR.md](templates/SOVEREIGN_STACK_ADR.md) ve uçtan uca doğrulanan [examples/anadolu-llm-model-card.json](examples/anadolu-llm-model-card.json) / [examples/anadolu-llm-CHARTER.md](examples/anadolu-llm-CHARTER.md) / [examples/RFC-001-Turkce-Tokenizer-Adaleti.md](examples/RFC-001-Turkce-Tokenizer-Adaleti.md).
-* **🐍 Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)) — 24 Komut · 38 Birim Testi ([tests/](tests/test_kulliyat_cli.py)) · CI ([ci.yml](.github/workflows/ci.yml)):**
+* **📄 Hazır Şablonlar ([templates/](templates/)) & Çalışan Örnekler ([examples/](examples/README.md)):** [MODEL_KARTI.md](templates/MODEL_KARTI.md) · [model-card.schema.json](templates/model-card.schema.json) · [agent-policy.schema.json](templates/agent-policy.schema.json) · [CHARTER.md](templates/CHARTER.md) · [RFC_SABLONU.md](templates/RFC_SABLONU.md) · [SEMINER_KATILIM_FORMU.md](templates/SEMINER_KATILIM_FORMU.md) · [ETIK_DENETIM_KONTROL_LISTESI.md](templates/ETIK_DENETIM_KONTROL_LISTESI.md) · [SOVEREIGN_STACK_ADR.md](templates/SOVEREIGN_STACK_ADR.md) ve uçtan uca doğrulanan [examples/anadolu-llm-model-card.json](examples/anadolu-llm-model-card.json) / [examples/anadolu-agent-policy.json](examples/anadolu-agent-policy.json) / [examples/anadolu-llm-CHARTER.md](examples/anadolu-llm-CHARTER.md) / [examples/RFC-001-Turkce-Tokenizer-Adaleti.md](examples/RFC-001-Turkce-Tokenizer-Adaleti.md).
+* **🐍 Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py)) — 27 Komut · 46 Birim Testi ([tests/](tests/test_kulliyat_cli.py)) · CI ([ci.yml](.github/workflows/ci.yml)):**
 
 ```bash
 # Temel Denetim, İstatistik, Arama ve Etik Kapısı
@@ -330,7 +330,7 @@ python tools/kulliyat_cli.py ethics-check --name "Kainat-AI" --adalet 4 --merham
 ```
 
 <details>
-<summary><strong>🧰 Tüm 24 Python CLI Komutunu ve Test/Doğrulama Örneklerini Aç</strong></summary>
+<summary><strong>🧰 Tüm 27 Python CLI Komutunu ve Test/Doğrulama Örneklerini Aç</strong></summary>
 
 ```bash
 # Sözlük (130), Antoloji (150), Mütefekkirler (24), Havzalar (10) ve Okuma Rotaları (A-F)
@@ -646,11 +646,11 @@ Açık kaynak projeler ve kamusal yapay zekâ modelleri, zamanla tek bir şirket
 │   ├── Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md
 │   └── Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md
 ├── assets/                  # 16 yüksek çözünürlüklü tema ve modül bannerı
-├── docs/                    # Sıfır bağımlılıklı etkileşimli Web Portalı v4 (Netlify & GitHub Pages)
+├── docs/                    # Sıfır bağımlılıklı etkileşimli Web Portalı v5 + PWA sw.js (Netlify & GitHub Pages)
 ├── examples/                # Uçtan uca doğrulanan çalışan Model Kartı, CHARTER ve RFC-001 örnekleri
 ├── templates/               # MODEL_KARTI, model-card.schema.json, CHARTER, RFC, SEMINER, ETIK_DENETIM, ADR
 ├── tests/                   # 38 kapsamlı birim testi
-├── tools/                   # 24 komutlu Python CLI (kulliyat_cli.py)
+├── tools/                   # 27 komutlu Python CLI (kulliyat_cli.py)
 ├── CHANGELOG.md · CITATION.cff · CODE_OF_CONDUCT.md · CONTRIBUTING.md · LICENSE · SECURITY.md · netlify.toml
 ├── README.en.md
 └── README.md

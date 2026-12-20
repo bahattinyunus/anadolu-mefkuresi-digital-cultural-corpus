@@ -4,6 +4,22 @@ Bu dosya, **Anadolu Mefkuresi ve Medeniyet Restorasyonu** külliyatındaki kayda
 
 Biçim, [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) ilkelerini esas alır ve bu deponun `git log` geçmişine bire bir sadık kalır.
 
+## [2026-12-20] — Külliyat v5: 27 Komutlu CLI (70x+ Hız Optimizasyonu), Çoklu Ajan & Sovereign Stack Laboratuvarları ve Çevrimdışı PWA
+
+### Eklendi
+- **3 yeni Python CLI komutu (24 → 27 komut) & 46 birim testi (`tests/test_kulliyat_cli.py`):**
+  - `agent-audit`: Modül 05'teki 8 Agentic Red-Team vakasını (`AGT-01..AGT-08`, 6 Hard Blocker) ayrıştırır ve `--policy <json>` ile çoklu ajan yetki politikası JSON sözleşmelerini CI kapısında doğrular.
+  - `sovereign-check`: 6 katmanlı Egemenlik Yığını (*Sovereign Stack*, Katman 0–5, `0–30` puan) olgunluk değerlendirmesi, olgunluk seviyesi tespiti ve Markdown rapor üretimi (`--write-report`).
+  - `daily`: Herhangi bir tarih için deterministik **Günün Külliyat Kartı** (1 alıntı, 1 kavram, 1 mütefekkir, 1 okuma önerisi, 1 ajan güvenliği ilkesi — `--json` ve `--markdown` destekli).
+- **Yeni Şablon & Çalışan Referans Örnek:** [templates/agent-policy.schema.json](templates/agent-policy.schema.json) ve [examples/anadolu-agent-policy.json](examples/anadolu-agent-policy.json) eklendi; CI hattına (`ci.yml`) bağlandı.
+- **Web Portalı v5 Laboratuvarları ([docs/index.html](docs/index.html)) & Çevrimdışı PWA ([docs/sw.js](docs/sw.js)):**
+  - `schema_version: 5` portal veri seti (`agent_redteam_cases` + `sovereign_layers`).
+  - **Günün Külliyat Kartı** (`#gunun-karti`), **Çoklu Ajan Denetim & Etkileşimli Politika Kapısı Simülatörü** (`#ajan-denetim`, `AGT-01..AGT-08` filtreli + indirilebilir `agent-policy.json`) ve **6 Katmanlı Sovereign Stack Olgunluk Ölçeri** (`#egemenlik-olcer`).
+  - Çevrimdışı erişim için sıfır bağımlılıklı PWA Service Worker (`docs/sw.js`) ve `site-check` v5 doğrulaması.
+
+### İyileştirildi
+- **CLI Performans Optimizasyonu (`tools/kulliyat_cli.py`):** `_resolve_repo_relative` ve `_has_ignored_part` fonksiyonlarındaki tekrarlayan dosya sistemi `Path.resolve()` çağrıları saf sözcüksel yol normalizasyonuna (`os.path.normpath` + `os.path.relpath`) dönüştürülerek antoloji/sözlük ayrıştırma hızı **70x+ artırıldı**.
+
 ## [2026-12-13] — 34 Monografi (130.000+ Kelime), 24 Komutlu CLI, Çalışan Örnekler ve Web Portalı v4 Laboratuvarları
 
 ### Eklendi

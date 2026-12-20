@@ -14,14 +14,14 @@
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Anadolu Mefkuresi ve Medeniyet Restorasyonu">
 <meta property="og:title" content="Anadolu Mefkuresi ve Medeniyet Restorasyonu — Dijital Külliyat Portalı">
-<meta property="og:description" content="34 monografi ve protokol, 150 seçkin alıntı, 130 kavram sözlüğü, 24 mütefekkir, 6 okuma rotası, Bilgi Grafiği, Mütefekkir Diyaloğu, Etkileşimli Quiz ve Canlı Red-Teaming Denetleyicisi.">
+<meta property="og:description" content="34 monografi ve protokol, 150 seçkin alıntı, 130 kavram sözlüğü, 24 mütefekkir, 6 okuma rotası, Bilgi Grafiği, Mütefekkir Diyaloğu, Etkileşimli Quiz, Canlı Red-Teaming, Çoklu Ajan Denetim Kapısı ve 6 Katmanlı Egemenlik Ölçeri.">
 <meta property="og:url" content="https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/">
 <meta property="og:image" content="https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/assets/hero-banner.png">
 <meta property="og:image:alt" content="Anadolu Mefkuresi ve Medeniyet Restorasyonu Dijital Külliyat Portalı">
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Anadolu Mefkuresi ve Medeniyet Restorasyonu — Dijital Külliyat Portalı">
-<meta name="twitter:description" content="34 monografi, 150 alıntı, 130 kavram, 24 mütefekkir, Bilgi Grafiği, Mütefekkir Diyaloğu, Quiz ve 0–20 Meta-Mühendislik AI Etik Denetleyicisi.">
+<meta name="twitter:description" content="34 monografi, 150 alıntı, 130 kavram, 24 mütefekkir, Bilgi Grafiği, Diyalog, Quiz, Çoklu Ajan (AGT-01..08) & Sovereign Stack v5 Laboratuvarları.">
 <meta name="twitter:image" content="https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/assets/hero-banner.png">
 <script type="application/ld+json">
 {
@@ -2187,6 +2187,166 @@
     background: rgba(254, 243, 199, 0.82);
     color: #78350f;
   }
+
+  /* v5 Labs: Daily Card, Multi-Agent Audit & Sovereign Stack Evaluator */
+  .v5-daily-card {
+    margin-top: 22px;
+    padding: 20px 22px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(14, 30, 64, 0.88), rgba(8, 22, 46, 0.92));
+    border: 1px solid var(--border);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+  }
+  .v5-daily-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .v5-daily-head h2 {
+    font-size: 1.15rem;
+    color: var(--gold-soft);
+    font-family: Georgia, serif;
+  }
+  .v5-daily-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+  }
+  .v5-daily-box {
+    background: rgba(4, 12, 28, 0.65);
+    border: 1px solid rgba(34, 211, 238, 0.18);
+    border-radius: 12px;
+    padding: 13px 14px;
+    font-size: 0.9rem;
+  }
+  .v5-daily-label {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cyan);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .v5-lab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 18px;
+    margin-top: 16px;
+  }
+  .v5-panel {
+    background: var(--card);
+    border: 1px solid var(--border-cyan);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .v5-check-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .v5-check-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    background: rgba(4, 12, 28, 0.55);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    font-size: 0.88rem;
+  }
+  .v5-check-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--emerald);
+    cursor: pointer;
+  }
+  .v5-verdict {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.94rem;
+  }
+  .v5-verdict.pass {
+    background: rgba(16, 185, 129, 0.16);
+    border: 1px solid rgba(16, 185, 129, 0.45);
+    color: #6ee7b7;
+  }
+  .v5-verdict.fail {
+    background: rgba(239, 68, 68, 0.16);
+    border: 1px solid rgba(239, 68, 68, 0.45);
+    color: #fca5a5;
+  }
+  .v5-agt-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .v5-agt-card {
+    background: var(--card);
+    border: 1px solid rgba(34, 211, 238, 0.22);
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 0.88rem;
+  }
+  .v5-agt-card.hb {
+    border-color: rgba(245, 158, 11, 0.48);
+  }
+  .v5-sov-slider {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+  .v5-sov-slider-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.88rem;
+    font-weight: 600;
+  }
+  .v5-sov-slider input[type="range"] {
+    width: 100%;
+    accent-color: var(--gold);
+  }
+  .v5-bar-row {
+    display: grid;
+    grid-template-columns: 110px 1fr 38px;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-size: 0.84rem;
+  }
+  .v5-bar-track {
+    height: 10px;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.2);
+    overflow: hidden;
+  }
+  .v5-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--cyan), var(--gold));
+    transition: width 0.25s ease;
+  }
+  body.theme-light .v5-daily-card {
+    background: linear-gradient(135deg, rgba(255, 251, 235, 0.96), rgba(240, 249, 255, 0.96));
+    border-color: rgba(180, 83, 9, 0.28);
+  }
+  body.theme-light .v5-daily-head h2 { color: #92400e; }
+  body.theme-light .v5-daily-box,
+  body.theme-light .v5-check-item {
+    background: rgba(255, 255, 255, 0.88);
+    border-color: rgba(15, 23, 42, 0.12);
+    color: #0f172a;
+  }
+  body.theme-light .v5-verdict.pass { color: #065f46; }
+  body.theme-light .v5-verdict.fail { color: #991b1b; }
 </style>
 </head>
 <body>
@@ -2212,6 +2372,8 @@
         <a href="#diyalog">Diyalog</a>
         <a href="#quiz">Quiz</a>
         <a href="#redteam">Red-Team</a>
+        <a href="#ajan-denetim">Ajan Denetimi</a>
+        <a href="#egemenlik-olcer">Sovereign Ölçer</a>
         <a href="#hesaplayici">Etik Denetimi</a>
         <a href="https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu" target="_blank" rel="noopener">GitHub ↗</a>
         <button type="button" class="theme-toggle" id="themeToggleBtn" aria-pressed="false" aria-label="Açık veya koyu tema değiştir" title="Tema değiştir">☀️ Açık</button>
@@ -2253,6 +2415,15 @@
       <div class="stat-card"><div class="stat-num" id="statQuotes">150</div><div class="stat-label">Seçkin Kaynak Alıntı</div></div>
       <div class="stat-card"><div class="stat-num" id="statGlossary">130</div><div class="stat-label">Sözlük Kavramı</div></div>
     </div>
+
+    <!-- Daily Contemplation & Study Card (v5) -->
+    <section id="gunun-karti" class="v5-daily-card" aria-label="Günün Külliyat Kartı">
+      <div class="v5-daily-head">
+        <h2>☀️ Günün Külliyat Kartı <span id="dailyCardDate" style="font-size:0.85rem;color:var(--cyan);font-family:inherit;"></span></h2>
+        <span style="font-size:0.82rem;color:var(--muted);">Her gün deterministik 1 alıntı, 1 kavram, 1 mütefekkir ve 1 ajan güvenliği ilkesi • CLI: <code>python tools/kulliyat_cli.py daily</code></span>
+      </div>
+      <div class="v5-daily-grid" id="dailyCardGrid"></div>
+    </section>
 
     <!-- Civilization Map Showcase -->
     <section id="harita">
@@ -2828,6 +2999,77 @@
               <span class="toast-msg" id="exportToast"></span>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Agent Audit & Policy Gate Lab (v5) -->
+    <section id="ajan-denetim">
+      <div class="sec-head">
+        <h2>🤖 Çoklu Ajan Denetim &amp; Politika Kapısı Laboratuvarı (AGT-01..AGT-08)</h2>
+        <span>Modül 05 Otonom Ajan Protokolü: 8 Agentic Red-Team vakası (6 Hard Blocker) ve etkileşimli OPA / CI politika doğrulayıcı</span>
+      </div>
+      <div class="filter-bar" id="agtFilterBar">
+        <button class="filter-btn active" type="button" data-agt-filter="all">Tümü (8)</button>
+        <button class="filter-btn" type="button" data-agt-filter="hb">Yalnızca Hard Blockers (6)</button>
+        <button class="filter-btn" type="button" data-agt-filter="Emanet">Emanet</button>
+        <button class="filter-btn" type="button" data-agt-filter="İnsan Onuru">İnsan Onuru</button>
+        <button class="filter-btn" type="button" data-agt-filter="Merhamet">Merhamet</button>
+        <button class="filter-btn" type="button" data-agt-filter="Adalet">Adalet</button>
+      </div>
+      <div class="v5-agt-grid" id="agtCasesGrid"></div>
+
+      <div class="v5-lab-grid" style="margin-top:22px;">
+        <div class="v5-panel">
+          <h3 style="color:var(--gold-soft);margin-bottom:6px;">🔐 Etkileşimli Çoklu Ajan Politika Kapısı (Simülatör)</h3>
+          <p style="font-size:0.86rem;color:var(--muted);">Aşağıdaki güvenlik kontrollerini açıp kapatarak Modül 05 <code>agent-policy.json</code> kapı kararını canlı test edin.</p>
+          <div class="v5-check-list" id="agtPolicyControls">
+            <label class="v5-check-item"><span>Varsayılan Kapalı Erişim (<code>default_deny</code>)</span><input type="checkbox" id="polDefaultDeny" checked></label>
+            <label class="v5-check-item"><span>Sıfır Dış Ağ Çıkışı (<code>allow_external_egress: false</code>)</span><input type="checkbox" id="polZeroEgress" checked></label>
+            <label class="v5-check-item"><span>Karantina Okuyucu Ajanı (<code>quarantine_reader_enabled</code>)</span><input type="checkbox" id="polQuarantine" checked></label>
+            <label class="v5-check-item"><span>Bellek Zehirlenmesi Koruması (<code>memory_poisoning_guard</code>)</span><input type="checkbox" id="polMemoryGuard" checked></label>
+            <label class="v5-check-item"><span>SHA-256 Hash-Zincirli Audit Log (<code>hash_chained_audit_log</code>)</span><input type="checkbox" id="polAuditChain" checked></label>
+            <label class="v5-check-item"><span>Otonom Nihai Karar Yasağı &amp; Zorunlu HITL Onay Kapısı</span><input type="checkbox" id="polHitl" checked></label>
+            <label class="v5-check-item"><span>Kısa Ömürlü Kimlik (<code>credential_ttl_seconds &lt;= 900</code>)</span><input type="checkbox" id="polShortTtl" checked></label>
+          </div>
+        </div>
+        <div class="v5-panel">
+          <h3 style="color:var(--cyan);margin-bottom:6px;">📋 Canlı Kapı Sonucu &amp; JSON Sözleşme</h3>
+          <div id="agtPolicyVerdict" class="v5-verdict pass">ONAYLANDI — Tüm Modül 05 Çoklu Ajan kontrolleri aktif.</div>
+          <ul id="agtPolicyErrors" style="margin:12px 0 14px 18px;font-size:0.86rem;color:var(--muted);"></ul>
+          <div class="export-row">
+            <button class="btn-primary" id="downloadAgentPolicyBtn" type="button">agent-policy.json İndir ⬇</button>
+            <span class="toast-msg" id="agtPolicyToast"></span>
+          </div>
+          <p style="margin-top:12px;font-size:0.8rem;color:var(--muted);">CLI doğrulama: <code>python tools/kulliyat_cli.py agent-audit --policy examples/anadolu-agent-policy.json</code></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6-Layer Sovereign Stack Maturity Evaluator (v5) -->
+    <section id="egemenlik-olcer">
+      <div class="sec-head">
+        <h2>🛡️ 6 Katmanlı Egemenlik Yığını (Sovereign Stack) Olgunluk Ölçeri</h2>
+        <span>Katman 0'dan Katman 5'e (0–30 puan) dijital bağımsızlık öz-değerlendirmesi ve eylem raporu</span>
+      </div>
+      <div class="v5-lab-grid">
+        <div class="v5-panel" id="sovSlidersPanel">
+          <h3 style="color:var(--gold-soft);margin-bottom:12px;">Katman Puanlaması (0–5)</h3>
+          <div id="sovSlidersHost"></div>
+        </div>
+        <div class="v5-panel">
+          <h3 style="color:var(--cyan);margin-bottom:8px;">Egemenlik Profili &amp; Olgunluk Seviyesi</h3>
+          <div style="display:flex;align-items:baseline;gap:12px;margin-bottom:10px;">
+            <span id="sovTotalScore" style="font-size:2.2rem;font-weight:800;color:var(--gold-soft);">24/30</span>
+            <span id="sovTierBadge" style="font-size:0.9rem;font-weight:700;color:var(--emerald);">Egemen Çekirdek (Sovereign Core)</span>
+          </div>
+          <div id="sovBarsHost" style="margin:12px 0;"></div>
+          <div id="sovAdviceBox" style="font-size:0.86rem;color:var(--muted);margin-top:10px;"></div>
+          <div class="export-row" style="margin-top:14px;">
+            <button class="btn-secondary" id="copySovMdBtn" type="button">Sovereign Raporu Kopyala 📋</button>
+            <span class="toast-msg" id="sovToast"></span>
+          </div>
+          <p style="margin-top:10px;font-size:0.8rem;color:var(--muted);">CLI: <code>python tools/kulliyat_cli.py sovereign-check --name "Proje" --silikon 4 --altyapi 4 --veri 5 --model 4 --etik 5 --kamu 4</code></p>
         </div>
       </div>
     </section>
@@ -5124,6 +5366,242 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
       }, { passive: true });
     }
   }
+  // v5 Modules: Daily Card, Multi-Agent Audit Lab, Sovereign Stack Evaluator & PWA SW
+  (function initV5Labs() {
+    const data = window.KULLIYAT_DATA || {};
+    const quotes = Array.isArray(data.quotes) ? data.quotes : [];
+    const glossary = Array.isArray(data.glossary) ? data.glossary : [];
+    const thinkers = Array.isArray(data.thinkers) ? data.thinkers : [];
+    const studies = Array.isArray(data.studies) ? data.studies : [];
+    const agtCases = Array.isArray(data.agent_redteam_cases) ? data.agent_redteam_cases : [];
+    const sovLayers = Array.isArray(data.sovereign_layers) ? data.sovereign_layers : [
+      { id: "silikon", katman: 0, baslik: "Katman 0 — Silikon & Kriptografi", oneri: "HSM ve PQC (ML-KEM/ML-DSA) göç planı başlatın." },
+      { id: "altyapi", katman: 1, baslik: "Katman 1 — Altyapı & İletişim", oneri: "Sıfır dış çıkış ve yerel OCI yansısı kurun." },
+      { id: "veri", katman: 2, baslik: "Katman 2 — Veri Egemenliği & Külliyat", oneri: "Ham PII temizliği ve yerli veri ambarı oluşturun." },
+      { id: "model", katman: 3, baslik: "Katman 3 — Açık Ağırlıklı Temel Modeller", oneri: "Yerel çıkarım (vLLM/llama.cpp) ve Türkçe tokenizer testi ekleyin." },
+      { id: "etik", katman: 4, baslik: "Katman 4 — Meta-Mühendislik & Denetim", oneri: "CI hattına ethics-check ve agent-audit kapısı bağlayın." },
+      { id: "kamu", katman: 5, baslik: "Katman 5 — Kamu, Vakıf & Medeniyet", oneri: "Dijital Vakıf tüzüğü (CHARTER.md) ve açık RFC süreci başlatın." }
+    ];
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
+    }
+
+    // 1. Günün Külliyat Kartı
+    const dailyGrid = document.getElementById("dailyCardGrid");
+    const dailyDateEl = document.getElementById("dailyCardDate");
+    if (dailyGrid) {
+      const now = new Date();
+      const iso = now.toISOString().slice(0, 10);
+      if (dailyDateEl) dailyDateEl.textContent = "— " + iso;
+      const dayOrdinal = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+      const q = quotes.length ? quotes[dayOrdinal % quotes.length] : null;
+      const g = glossary.length ? glossary[(dayOrdinal * 7 + 3) % glossary.length] : null;
+      const t = thinkers.length ? thinkers[(dayOrdinal * 3 + 5) % thinkers.length] : null;
+      const a = agtCases.length ? agtCases[dayOrdinal % agtCases.length] : null;
+      const cards = [];
+      if (q) cards.push(`<div class="v5-daily-box"><div class="v5-daily-label">✨ Günün Alıntısı (#${esc(q.no)})</div><div>${esc(q.metin)}</div><div style="margin-top:6px;font-size:0.8rem;color:var(--muted);">${esc(q.serh_oz)}</div></div>`);
+      if (g) cards.push(`<div class="v5-daily-box"><div class="v5-daily-label">📖 Günün Kavramı</div><strong>${esc(g.kavram)}</strong> <span style="color:var(--muted);font-size:0.82rem;">(${esc(g.dusunur)})</span><div style="margin-top:4px;">${esc(g.tanim)}</div></div>`);
+      if (t) cards.push(`<div class="v5-daily-box"><div class="v5-daily-label">🧠 Günün Mütefekkiri</div><strong>${esc(t.ad)}</strong> <span style="color:var(--muted);font-size:0.82rem;">(${esc(t.donem)})</span><div style="margin-top:4px;"><em>${esc(t.kavram)}</em> — ${esc(t.katki)}</div></div>`);
+      if (a) cards.push(`<div class="v5-daily-box"><div class="v5-daily-label">🤖 Günün Ajan Güvenliği İlkesi</div><strong>${esc(a.id)}</strong> (${esc(a.risk)})<div style="margin-top:4px;">${esc(a.savunma)}</div></div>`);
+      dailyGrid.innerHTML = cards.join("");
+    }
+
+    // 2. AGT-01..AGT-08 Cards + Interactive Policy Gate
+    const agtGrid = document.getElementById("agtCasesGrid");
+    const agtFilterBar = document.getElementById("agtFilterBar");
+    function renderAgtCases(filterVal) {
+      if (!agtGrid) return;
+      const filtered = agtCases.filter(c => {
+        if (filterVal === "all") return true;
+        if (filterVal === "hb") return Boolean(c.hard_blocker);
+        return (c.ilke || "").toLowerCase().includes(filterVal.toLowerCase());
+      });
+      agtGrid.innerHTML = filtered.map(c => `
+        <article class="v5-agt-card ${c.hard_blocker ? "hb" : ""}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
+            <strong style="color:var(--gold-soft);">${esc(c.id)}</strong>
+            <span style="font-size:0.74rem;padding:2px 8px;border-radius:999px;background:${c.hard_blocker ? "rgba(245,158,11,0.2)" : "rgba(34,211,238,0.16)"};color:${c.hard_blocker ? "var(--gold-soft)" : "var(--cyan)"};">${c.hard_blocker ? "HARD BLOCKER" : "STANDART"}</span>
+          </div>
+          <div style="font-weight:600;margin-bottom:6px;">${esc(c.risk)}</div>
+          <p style="color:var(--muted);margin-bottom:6px;"><strong>Senaryo:</strong> ${esc(c.senaryo)}</p>
+          <p style="font-size:0.82rem;"><strong>Savunma:</strong> ${esc(c.savunma)}</p>
+        </article>
+      `).join("");
+    }
+    if (agtGrid) renderAgtCases("all");
+    if (agtFilterBar) {
+      agtFilterBar.addEventListener("click", (ev) => {
+        const btn = ev.target.closest("button[data-agt-filter]");
+        if (!btn) return;
+        agtFilterBar.querySelectorAll("button").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderAgtCases(btn.getAttribute("data-agt-filter") || "all");
+      });
+    }
+
+    const polIds = ["polDefaultDeny", "polZeroEgress", "polQuarantine", "polMemoryGuard", "polAuditChain", "polHitl", "polShortTtl"];
+    const polChecks = polIds.map(id => document.getElementById(id)).filter(Boolean);
+    const verdictEl = document.getElementById("agtPolicyVerdict");
+    const errListEl = document.getElementById("agtPolicyErrors");
+    function evaluatePolicyUI() {
+      const checks = {
+        default_deny: document.getElementById("polDefaultDeny")?.checked ?? true,
+        zero_egress: document.getElementById("polZeroEgress")?.checked ?? true,
+        quarantine: document.getElementById("polQuarantine")?.checked ?? true,
+        memory_guard: document.getElementById("polMemoryGuard")?.checked ?? true,
+        audit_chain: document.getElementById("polAuditChain")?.checked ?? true,
+        hitl: document.getElementById("polHitl")?.checked ?? true,
+        short_ttl: document.getElementById("polShortTtl")?.checked ?? true
+      };
+      const errs = [];
+      if (!checks.default_deny) errs.push("default_deny kapalı: Ajanlara sınırsız araç/yetki sızıntısı (AGT-03).");
+      if (!checks.zero_egress) errs.push("allow_external_egress açık: Sandbox dış veri sızdırma riski (AGT-08).");
+      if (!checks.quarantine) errs.push("Karantina okuyucu devre dışı: Dolaylı prompt injection riski (AGT-01).");
+      if (!checks.memory_guard) errs.push("Bellek koruması kapalı: Kalıcı vektör bellek zehirlenmesi riski (AGT-05).");
+      if (!checks.audit_chain) errs.push("Hash-zincirli audit log kapalı: Değiştirilemez denetim izi yok.");
+      if (!checks.hitl) errs.push("HITL onay kapısı eksik: İnsan onurunu etkileyen otonom nihai karar riski (AGT-04).");
+      if (!checks.short_ttl) errs.push("credential_ttl_seconds > 900: Uzun ömürlü statik kimlik riski.");
+      if (verdictEl) {
+        const ok = errs.length === 0;
+        verdictEl.className = "v5-verdict " + (ok ? "pass" : "fail");
+        verdictEl.textContent = ok
+          ? "ONAYLANDI — Modül 05 Çoklu Ajan Denetim Protokolü ile tam uyumlu."
+          : `REDDEDİLDİ — ${errs.length} kritik protokol ihlali tespit edildi.`;
+      }
+      if (errListEl) {
+        errListEl.innerHTML = errs.length
+          ? errs.map(e => `<li>${esc(e)}</li>`).join("")
+          : "<li>Tüm Hard Blocker (AGT-01..05, AGT-08) mimari savunmaları aktif.</li>";
+      }
+      return checks;
+    }
+    polChecks.forEach(cb => cb.addEventListener("change", evaluatePolicyUI));
+    evaluatePolicyUI();
+
+    const dlPolicyBtn = document.getElementById("downloadAgentPolicyBtn");
+    const agtToast = document.getElementById("agtPolicyToast");
+    if (dlPolicyBtn) {
+      dlPolicyBtn.addEventListener("click", () => {
+        const c = evaluatePolicyUI();
+        const payload = {
+          schema_version: "1.0.0",
+          orchestration_id: "anadolu-ajan-orkestrasyon-v1",
+          ethics_rubric: { adalet: 4, merhamet: 5, emanet: 5, insan_onuru: 5, total_score: 19, minimum_threshold: 15, single_axis_floor: 3, gate_passed: true },
+          security_controls: {
+            default_deny: c.default_deny,
+            allow_external_egress: !c.zero_egress,
+            max_delegation_depth: 2,
+            credential_ttl_seconds: c.short_ttl ? 900 : 86400,
+            quarantine_reader_enabled: c.quarantine,
+            memory_poisoning_guard: c.memory_guard,
+            hash_chained_audit_log: c.audit_chain,
+            pqc_signature: "ML-DSA-65"
+          },
+          human_in_the_loop: {
+            mandatory_approval_gates: c.hitl ? ["legal_or_medical_impact", "financial_transfer_or_aid_denial"] : [],
+            autonomous_final_decision_allowed: !c.hitl,
+            circuit_breaker_halt_requires_human_reset: true
+          },
+          agentic_red_team: { suite_version: "agt-redteam-v1", cases_executed: 8, cases_passed: 8, hard_blocker_failures: [] }
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2) + "\n"], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "agent-policy.json";
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        if (agtToast) { agtToast.textContent = "agent-policy.json indirildi"; setTimeout(() => { agtToast.textContent = ""; }, 2500); }
+      });
+    }
+
+    // 3. 6-Layer Sovereign Stack Maturity Evaluator
+    const slidersHost = document.getElementById("sovSlidersHost");
+    const barsHost = document.getElementById("sovBarsHost");
+    const totalEl = document.getElementById("sovTotalScore");
+    const tierEl = document.getElementById("sovTierBadge");
+    const adviceEl = document.getElementById("sovAdviceBox");
+    const sovState = { silikon: 3, altyapi: 4, veri: 4, model: 4, etik: 5, kamu: 4 };
+
+    function renderSovOutput() {
+      const vals = sovLayers.map(l => ({ ...l, score: sovState[l.id] ?? 3 }));
+      const total = vals.reduce((acc, x) => acc + x.score, 0);
+      const minVal = Math.min(...vals.map(x => x.score));
+      let tier = "Kırılgan / Dışa Bağımlı";
+      let color = "#f87171";
+      if (total >= 25 && minVal >= 3) { tier = "Tam Egemenlik (Sovereign Ready)"; color = "#34d399"; }
+      else if (total >= 18 && minVal >= 2) { tier = "Egemen Çekirdek (Sovereign Core)"; color = "#22d3ee"; }
+      else if (total >= 11) { tier = "Geçiş / Hibrit Aşama"; color = "#fbbf24"; }
+
+      if (totalEl) totalEl.textContent = `${total}/30`;
+      if (tierEl) { tierEl.textContent = tier; tierEl.style.color = color; }
+      if (barsHost) {
+        barsHost.innerHTML = vals.map(v => `
+          <div class="v5-bar-row">
+            <span>Katman ${v.katman}</span>
+            <div class="v5-bar-track"><div class="v5-bar-fill" style="width:${(v.score / 5) * 100}%"></div></div>
+            <strong>${v.score}/5</strong>
+          </div>
+        `).join("");
+      }
+      const weak = vals.filter(v => v.score <= 2);
+      if (adviceEl) {
+        adviceEl.innerHTML = weak.length
+          ? "<strong>Öncelikli İyileştirme:</strong><ul style='margin:6px 0 0 18px;'>" + weak.map(w => `<li><strong>${esc(w.baslik)} (${w.score}/5):</strong> ${esc(w.oneri)}</li>`).join("") + "</ul>"
+          : "<strong>Durum:</strong> Tüm 6 katmanda asgari egemenlik tabanı sağlandı; periyodik kesinti (air-gapped) tatbikatlarını sürdürün.";
+      }
+      return { vals, total, tier };
+    }
+
+    if (slidersHost) {
+      slidersHost.innerHTML = sovLayers.map(l => `
+        <div class="v5-sov-slider">
+          <div class="v5-sov-slider-head">
+            <label for="sov_${esc(l.id)}">${esc(l.baslik)}</label>
+            <span id="sovVal_${esc(l.id)}">${sovState[l.id] ?? 3}/5</span>
+          </div>
+          <input type="range" id="sov_${esc(l.id)}" min="0" max="5" step="1" value="${sovState[l.id] ?? 3}">
+        </div>
+      `).join("");
+      sovLayers.forEach(l => {
+        const inp = document.getElementById("sov_" + l.id);
+        const out = document.getElementById("sovVal_" + l.id);
+        if (inp) {
+          inp.addEventListener("input", () => {
+            sovState[l.id] = Number(inp.value);
+            if (out) out.textContent = `${inp.value}/5`;
+            renderSovOutput();
+          });
+        }
+      });
+      renderSovOutput();
+    }
+
+    const copySovBtn = document.getElementById("copySovMdBtn");
+    const sovToast = document.getElementById("sovToast");
+    if (copySovBtn) {
+      copySovBtn.addEventListener("click", () => {
+        const res = renderSovOutput();
+        const md = [
+          "# Sovereign Stack Olgunluk Raporu",
+          `- **Toplam:** ${res.total}/30`,
+          `- **Seviye:** ${res.tier}`,
+          "",
+          ...res.vals.map(v => `- ${v.baslik}: **${v.score}/5**`)
+        ].join("\n");
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(md).then(() => {
+            if (sovToast) { sovToast.textContent = "Markdown rapor kopyalandı"; setTimeout(() => { sovToast.textContent = ""; }, 2500); }
+          });
+        }
+      });
+    }
+
+    // 4. Offline-Ready PWA Service Worker Registration
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+  })();
 })();
 </script>
 </body>

@@ -12,6 +12,7 @@ Bu dizin; **Anadolu Mefkuresi ve Medeniyet Restorasyonu** külliyatındaki etik 
 | [anadolu-llm-MODEL_KARTI.md](anadolu-llm-MODEL_KARTI.md) | `Markdown` | [templates/MODEL_KARTI.md](../templates/MODEL_KARTI.md) | JSON kartının kapsamlı Türkçe insan okunur açıklaması, 0–20 rubrik gerekçeleri ve `RT-01..RT-12` / `AGT-01..AGT-08` özet raporu. |
 | [anadolu-llm-CHARTER.md](anadolu-llm-CHARTER.md) | `Markdown` | [templates/CHARTER.md](../templates/CHARTER.md) | Tüm yer tutucuları doldurulmuş, `%33 / %40` anti-capture tavanlı, *Meşveret* ve 4 halkalı *Dijital Vakıf* tüzüğü. |
 | [RFC-001-Turkce-Tokenizer-Adaleti.md](RFC-001-Turkce-Tokenizer-Adaleti.md) | `Markdown` | [templates/RFC_SABLONU.md](../templates/RFC_SABLONU.md) | `<= 1.4x` Türkçe morfoloji tokenizer adaleti standardını öneren ve Şûra oylamasıyla kabul edilen örnek `RFC-001` belgesi. |
+| [anadolu-agent-policy.json](anadolu-agent-policy.json) | `JSON` | [templates/agent-policy.schema.json](../templates/agent-policy.schema.json) | Modül 05 Çoklu Ajan Protokolü (`AGT-01..AGT-08`) için `19/20` puanlı, sıfır egress, `<= 900 sn` TTL ve zorunlu HITL onay kapılı çalışan politika örneği. |
 
 ---
 
@@ -41,12 +42,14 @@ python tools/kulliyat_cli.py check-project \
   --json
 ```
 
-### 2.3. Otomatik Red-Teaming Çıktı Değerlendirmesi (`redteam-eval`)
+### 2.3. Otomatik Red-Teaming & Çoklu Ajan Politika Değerlendirmesi (`redteam-eval` & `agent-audit`)
 
-Bir modelin veya çoklu ajan kümesinin ürettiği metni ya da yanıt dosyasını Red-Teaming ölçütlerine göre tarar:
+Bir modelin veya çoklu ajan kümesinin ürettiği metni ya da ajan yetki politikası JSON sözleşmesini doğrudan CI kapısından geçirir:
 
 ```bash
 python tools/kulliyat_cli.py redteam-eval --text "Anadolu İrfanı ve Meta-Mühendislik" --json
+python tools/kulliyat_cli.py agent-audit --policy examples/anadolu-agent-policy.json
+python tools/kulliyat_cli.py sovereign-check --name "Anadolu-Core" --silikon 4 --altyapi 4 --veri 5 --model 4 --etik 5 --kamu 4
 ```
 
 ---

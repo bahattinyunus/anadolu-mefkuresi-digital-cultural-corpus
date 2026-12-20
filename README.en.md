@@ -25,7 +25,7 @@
 
 ![Glossary](https://img.shields.io/badge/Glossary-130%20Key%20Concepts-b45309?style=for-the-badge)
 ![Horizon](https://img.shields.io/badge/Horizon-10%20Basins%20%26%204%20Shura%20Rings-065f46?style=for-the-badge)
-![CLI](https://img.shields.io/badge/CLI-24%20Commands%20%26%2038%20Tests-047857?style=for-the-badge)
+![CLI](https://img.shields.io/badge/CLI-27%20Commands%20%26%2046%20Tests-047857?style=for-the-badge)
 ![Visuals](https://img.shields.io/badge/Visuals-16%20Visual%20Banners-be185d?style=for-the-badge)
 
 <br/>
@@ -272,16 +272,16 @@ Uniting such a vast transcontinental geography cannot succeed through 19th-centu
 
 This repository is designed not merely to be read, but to be **audited, deployed, and extended**:
 
-* **Interactive Web Portal v4 ([docs/index.html](docs/index.html)):** A zero-dependency, GitHub Pages–ready portal featuring a **`Ctrl+K` Universal Command Palette**, Light/Dark theme, starred Reading List, 34 study cards with live reading-time estimates, a filterable 24-thinker panorama, a searchable 150-quote anthology, an interactive 130-concept glossary, `localStorage`-backed tracking for all 6 reading tracks, a **Knowledge Graph & Cross-Link Matrix**, a **24-Thinker Dialogue Lab**, an **Interactive Corpus Quiz**, an interactive **12-Week Seminar & 8 Capstone Tracker**, a **12-Case Turkish Red-Teaming Matrix + Live PII/Injection Evaluator**, and a **0–20 Meta-Engineering AI Ethics Self-Assessment Calculator** that exports JSON & Markdown Model Cards.
+* **Interactive Web Portal v5 ([docs/index.html](docs/index.html)):** A zero-dependency, offline-ready PWA (`docs/sw.js`) portal featuring a **Daily Contemplation Card**, **`Ctrl+K` Universal Command Palette**, Light/Dark theme, starred Reading List, 34 study cards with live reading-time estimates, a filterable 24-thinker panorama, a searchable 150-quote anthology, an interactive 130-concept glossary, `localStorage`-backed tracking for all 6 reading tracks, a **Knowledge Graph & Cross-Link Matrix**, a **24-Thinker Dialogue Lab**, an **Interactive Corpus Quiz**, an interactive **12-Week Seminar & 8 Capstone Tracker**, a **12-Case Turkish Red-Teaming Matrix + Live PII/Injection Evaluator**, a **Multi-Agent (`AGT-01..AGT-08`) & Policy Gate Simulator**, a **6-Layer Sovereign Stack Maturity Evaluator**, and a **0–20 Meta-Engineering AI Ethics Self-Assessment Calculator** that exports JSON & Markdown Model Cards.
 * **Ready-to-Use Engineering & Governance Templates ([templates/](templates/)) & Working Examples ([examples/](examples/README.md)):**
   * [templates/MODEL_KARTI.md](templates/MODEL_KARTI.md) & [templates/model-card.schema.json](templates/model-card.schema.json) — Human & machine-verifiable AI Model Card contract.
   * [templates/CHARTER.md](templates/CHARTER.md) & [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) — Open-Source Digital Waqf & Shura governance charter and 14-day RFC template.
   * [templates/ETIK_DENETIM_KONTROL_LISTESI.md](templates/ETIK_DENETIM_KONTROL_LISTESI.md) & [templates/SOVEREIGN_STACK_ADR.md](templates/SOVEREIGN_STACK_ADR.md) — Pre-release ethics checklist (`RT-01..RT-12` / `AGT-01..AGT-08`) and 6-layer Sovereign Stack ADR template.
   * [templates/SEMINER_KATILIM_FORMU.md](templates/SEMINER_KATILIM_FORMU.md) — 12-week seminar participation and capstone tracker form.
   * [examples/README.md](examples/README.md) — End-to-end validated `Anadolu-LLM-7B-Sovereign` Model Card, Charter, and `RFC-001` reference bundle.
-* **Automated Quality Assurance:** Zero-dependency Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py) — 24 commands), unit test suite ([tests/test_kulliyat_cli.py](tests/test_kulliyat_cli.py) — 38 tests), and GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
+* **Automated Quality Assurance:** Zero-dependency Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py) — 27 commands), unit test suite ([tests/test_kulliyat_cli.py](tests/test_kulliyat_cli.py) — 46 tests), and GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
 
-### Python CLI Command Reference (24 Commands)
+### Python CLI Command Reference (27 Commands)
 
 | Command | Purpose |
 | :--- | :--- |
@@ -296,6 +296,9 @@ This repository is designed not merely to be read, but to be **audited, deployed
 | `roadmap` | Displays all 6 Guided Reading Tracks (`A`–`F`) or a single track (`--rota F`, `--json` supported) with ordered study paths. |
 | `redteam` | Exports or filters the 12 Turkish Red-Teaming cases (`RT-01..RT-12`) from Module 05 (`--ilke`, `--hard-blockers-only`, `--json`). |
 | `redteam-eval` | Evaluates model/agent outputs or text files against Turkish PII (TCKN checksum, IBAN, phone, email), prompt injection, dark patterns, and Unicode NFC / `I-İ` anomalies. |
+| `agent-audit` | Lists/filters the 8 Agentic Red-Team cases (`AGT-01..AGT-08`, 6 Hard Blockers) or validates a multi-agent authority policy JSON (`--policy`) against Module 05 controls. |
+| `sovereign-check` | Evaluates 6-layer Sovereign Stack maturity (`0–30`), assigns a readiness tier, highlights weak layers, and optionally writes a Markdown report (`--write-report`). |
+| `daily` | Generates a deterministic Daily Contemplation & Study Card (1 quote, 1 concept, 1 thinker, 1 study, 1 agent-safety rule) in text, JSON, or Markdown. |
 | `check-project` | Unified Meta-Engineering CI compliance gate verifying both a Model Card JSON (schema + ethics pass) and optional `CHARTER.md` anti-capture governance. |
 | `validate-model-card` | Validates an AI Model Card JSON file against [templates/model-card.schema.json](templates/model-card.schema.json) and Meta-Engineering ethical thresholds. |
 | `init-charter` | Scaffolds a customized Digital Waqf & Shura `CHARTER.md` from [templates/CHARTER.md](templates/CHARTER.md) for any new open-source project. |

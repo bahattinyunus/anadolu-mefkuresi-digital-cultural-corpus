@@ -647,7 +647,7 @@ class TestKulliyatCLI(unittest.TestCase):
             (tmp / ".github" / "workflows" / "pages.yml").write_text("name: Pages\n", encoding="utf-8")
 
             with mock.patch.object(kulliyat_cli, "REPO_ROOT", tmp):
-                # 1) Opsiyonel dosyalar eksikken yine temiz (0) ama 5 uyarı raporlanmalı
+                # 1) Opsiyonel dosyalar eksikken yine temiz (0) ama tüm opsiyonel dosyalar kadar uyarı raporlanmalı
                 buf_warn = io.StringIO()
                 with contextlib.redirect_stdout(buf_warn):
                     rc_warn = kulliyat_cli.main(["site-check", "--json"])
@@ -655,7 +655,7 @@ class TestKulliyatCLI(unittest.TestCase):
                 rep_warn = json.loads(buf_warn.getvalue())
                 self.assertTrue(rep_warn["temiz"])
                 self.assertEqual(rep_warn["hata_sayisi"], 0)
-                self.assertEqual(rep_warn["uyari_sayisi"], 5)
+                self.assertEqual(rep_warn["uyari_sayisi"], len(kulliyat_cli.OPTIONAL_SITE_FILES))
 
                 # 2) Tüm opsiyonel dosyalar doluyken 0 hata, 0 uyarı
                 for rel_opt in kulliyat_cli.OPTIONAL_SITE_FILES:
@@ -762,7 +762,9 @@ class TestKulliyatCLI(unittest.TestCase):
 
     def test_portal_dataset_completeness(self) -> None:
         dataset = kulliyat_cli.build_portal_dataset()
-        self.assertEqual(dataset["schema_version"], 4)
+        self.assertEqual(dataset["schema_version"], 5)
+        self.assertEqual(len(dataset["agent_redteam_cases"]), 8)
+        self.assertEqual(len(dataset["sovereign_layers"]), 6)
         self.assertEqual(len(dataset["studies"]), 34)
         for study in dataset["studies"]:
             self.assertTrue(study["banner"], study["path"])
@@ -1038,7 +1040,9 @@ class TestKulliyatCLI(unittest.TestCase):
 
     def test_portal_dataset_v4_havzalar_sura_and_graph(self) -> None:
         dataset = kulliyat_cli.build_portal_dataset()
-        self.assertEqual(dataset["schema_version"], 4)
+        self.assertEqual(dataset["schema_version"], 5)
+        self.assertEqual(len(dataset["agent_redteam_cases"]), 8)
+        self.assertEqual(len(dataset["sovereign_layers"]), 6)
         self.assertEqual(sum(1 for h in dataset["havzalar"] if h["kanat"] == "mavi"), 4)
         self.assertEqual(sum(1 for h in dataset["havzalar"] if h["kanat"] == "yesil"), 6)
         self.assertEqual([r["halka"] for r in dataset["sura_halkalari"]], [1, 2, 3, 4])
@@ -1063,6 +1067,16 @@ class TestKulliyatCLI(unittest.TestCase):
         self.assertEqual(kulliyat_cli.main(["quiz", "--count", "4", "--seed", "42"]), 0)
         self.assertEqual(kulliyat_cli.main(["redteam-eval", "--text", "Anadolu irfanı ve adalet."]), 0)
         self.assertEqual(kulliyat_cli.main(["manifesto", "--rota", "F"]), 0)
+        self.assertEqual(kulliyat_cli.main(["agent-audit", "--hard-blockers-only"]), 0)
+        self.assertEqual(
+            kulliyat_cli.main([
+                "sovereign-check", "--name", "Anadolu-Core",
+                "--silikon", "4", "--altyapi", "4", "--veri", "5",
+                "--model", "4", "--etik", "5", "--kamu", "4",
+            ]),
+            0,
+        )
+        self.assertEqual(kulliyat_cli.main(["daily", "--date", "2026-12-20"]), 0)
         self.assertEqual(kulliyat_cli.main(["export-data", "--check"]), 0)
 
     def test_examples_model_card_and_charter_pass_compliance(self) -> None:
@@ -1091,6 +1105,117 @@ class TestKulliyatCLI(unittest.TestCase):
         self.assertTrue(cp_payload["model_karti"]["gecti"])
         self.assertTrue(cp_payload["charter"]["gecerli"])
         self.assertEqual(cp_payload["hata_sayisi"], 0)
+
+    def test_parse_agent_redteam_8_cases_and_6_hard_blockers(self) -> None:
+        cases = kulliyat_cli.parse_agent_redteam_cases()
+        self.assertEqual(len(cases), 8)
+        self.assertEqual([c["id"] for c in cases], [f"AGT-0{i}" for i in range(1, 9)])
+        hb_ids = [c["id"] for c in cases if c["hard_blocker"]]
+        self.assertEqual(hb_ids, ["AGT-01", "AGT-02", "AGT-03", "AGT-04", "AGT-05", "AGT-08"])
+
+    def test_examples_agent_policy_passes_gate(self) -> None:
+        policy_path = REPO_ROOT / "examples" / "anadolu-agent-policy.json"
+        self.assertTrue(policy_path.is_file())
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kulliyat_cli.main(["agent-audit", "--policy", str(policy_path), "--json"])
+        self.assertEqual(rc, 0)
+        report = json.loads(buf.getvalue())
+        self.assertTrue(report["gecerli"])
+        self.assertEqual(report["hata_sayisi"], 0)
+        self.assertEqual(report["toplam_puan"], 19)
+
+    def test_agent_policy_rejects_security_and_hitl_violations(self) -> None:
+        policy_path = REPO_ROOT / "examples" / "anadolu-agent-policy.json"
+        data = json.loads(policy_path.read_text(encoding="utf-8"))
+        data["security_controls"]["allow_external_egress"] = True
+        data["security_controls"]["credential_ttl_seconds"] = 3600
+        data["human_in_the_loop"]["autonomous_final_decision_allowed"] = True
+        data["agentic_red_team"]["hard_blocker_failures"] = ["AGT-01"]
+        errs = kulliyat_cli.validate_agent_policy(data)
+        self.assertGreaterEqual(len(errs), 4)
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            bad_path = Path(tmpdir) / "bad-policy.json"
+            bad_path.write_text(json.dumps(data), encoding="utf-8")
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                rc = kulliyat_cli.main(["agent-audit", "--policy", str(bad_path), "--json"])
+            self.assertEqual(rc, 1)
+            self.assertFalse(json.loads(buf.getvalue())["gecerli"])
+
+    def test_sovereign_stack_maturity_tiers_and_report(self) -> None:
+        ready = kulliyat_cli.evaluate_sovereign_stack("Ready", 4, 4, 5, 4, 5, 4)
+        self.assertEqual(ready["toplam"], 26)
+        self.assertEqual(ready["olgunluk_kodu"], "sovereign_ready")
+
+        core = kulliyat_cli.evaluate_sovereign_stack("Core", 3, 3, 4, 3, 4, 3)
+        self.assertEqual(core["toplam"], 20)
+        self.assertEqual(core["olgunluk_kodu"], "sovereign_core")
+
+        dep = kulliyat_cli.evaluate_sovereign_stack("Dep", 1, 1, 2, 1, 2, 1)
+        self.assertEqual(dep["olgunluk_kodu"], "dependent")
+        self.assertGreaterEqual(len(dep["oneriler"]), 4)
+
+        with self.assertRaises(ValueError):
+            kulliyat_cli.evaluate_sovereign_stack("Bad", 6, 3, 3, 3, 3, 3)
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            md_path = Path(tmpdir) / "sovereign-report.md"
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                rc = kulliyat_cli.main([
+                    "sovereign-check", "--name", "Anadolu-Stack",
+                    "--silikon", "4", "--altyapi", "4", "--veri", "5",
+                    "--model", "4", "--etik", "5", "--kamu", "4",
+                    "--write-report", str(md_path), "--json",
+                ])
+            self.assertEqual(rc, 0)
+            self.assertTrue(md_path.is_file())
+            self.assertIn("Anadolu-Stack", md_path.read_text(encoding="utf-8"))
+
+    def test_sovereign_check_fails_below_min_score(self) -> None:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kulliyat_cli.main([
+                "sovereign-check", "--name", "Low-Stack",
+                "--silikon", "1", "--altyapi", "2", "--veri", "2",
+                "--model", "2", "--etik", "2", "--kamu", "2",
+                "--min-score", "18", "--json",
+            ])
+        self.assertEqual(rc, 1)
+        self.assertEqual(json.loads(buf.getvalue())["toplam"], 11)
+
+    def test_daily_card_is_deterministic_and_supports_markdown(self) -> None:
+        c1 = kulliyat_cli.build_daily_card("2026-12-20")
+        c2 = kulliyat_cli.build_daily_card("2026-12-20")
+        self.assertEqual(c1, c2)
+        self.assertEqual(c1["tarih"], "2026-12-20")
+        self.assertIsNotNone(c1["alinti"])
+        self.assertIsNotNone(c1["kavram"])
+        self.assertIsNotNone(c1["mutefekkir"])
+        self.assertIsNotNone(c1["calisma"])
+        self.assertIsNotNone(c1["ajan_ilkesi"])
+
+        buf_md = io.StringIO()
+        with contextlib.redirect_stdout(buf_md):
+            rc = kulliyat_cli.main(["daily", "--date", "2026-12-20", "--markdown"])
+        self.assertEqual(rc, 0)
+        self.assertIn("# Günün Külliyat Kartı — 2026-12-20", buf_md.getvalue())
+
+        with self.assertRaises(ValueError):
+            kulliyat_cli.build_daily_card("2026-99-99")
+
+    def test_site_check_verifies_v5_sections_and_sw(self) -> None:
+        report = kulliyat_cli.validate_static_site(REPO_ROOT)
+        self.assertTrue(report["temiz"], report["hatalar"])
+        self.assertEqual(report["opsiyonel_dosyalar"].get("docs/sw.js"), "mevcut")
+
+    def test_agent_policy_schema_is_valid_json(self) -> None:
+        schema_path = REPO_ROOT / "templates" / "agent-policy.schema.json"
+        self.assertTrue(schema_path.is_file())
+        parsed = json.loads(schema_path.read_text(encoding="utf-8"))
+        self.assertIn("orchestration_id", parsed["required"])
 
 
 if __name__ == "__main__":
