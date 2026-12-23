@@ -14,14 +14,14 @@
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Anadolu Mefkuresi ve Medeniyet Restorasyonu">
 <meta property="og:title" content="Anadolu Mefkuresi ve Medeniyet Restorasyonu — Dijital Külliyat Portalı">
-<meta property="og:description" content="34 monografi ve protokol, 150 seçkin alıntı, 130 kavram sözlüğü, 24 mütefekkir, 6 okuma rotası, Bilgi Grafiği, Mütefekkir Diyaloğu, Etkileşimli Quiz, Canlı Red-Teaming, Çoklu Ajan Denetim Kapısı ve 6 Katmanlı Egemenlik Ölçeri.">
+<meta property="og:description" content="35 monografi ve protokol, 150 seçkin alıntı, 130 kavram sözlüğü, 24 mütefekkir, 6 okuma rotası, Bilgi Grafiği, Mütefekkir Diyaloğu, Etkileşimli Quiz, Canlı Red-Teaming, Çoklu Ajan Denetim Kapısı, 6 Katmanlı Egemenlik Ölçeri, Açık Veri Gözlemevi (41 ülke World Bank), Akademik Arşiv (OpenAlex/arXiv) ve Türkçe AI Kataloğu (Hugging Face).">
 <meta property="og:url" content="https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/">
 <meta property="og:image" content="https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/assets/hero-banner.png">
 <meta property="og:image:alt" content="Anadolu Mefkuresi ve Medeniyet Restorasyonu Dijital Külliyat Portalı">
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Anadolu Mefkuresi ve Medeniyet Restorasyonu — Dijital Külliyat Portalı">
-<meta name="twitter:description" content="34 monografi, 150 alıntı, 130 kavram, 24 mütefekkir, Bilgi Grafiği, Diyalog, Quiz, Çoklu Ajan (AGT-01..08) & Sovereign Stack v5 Laboratuvarları.">
+<meta name="twitter:description" content="35 monografi, 150 alıntı, 130 kavram, 24 mütefekkir, Açık Veri Gözlemevi (41 ülke), Akademik Arşiv (OpenAlex/arXiv), Türkçe AI Kataloğu (HF) & Sovereign Stack v6.">
 <meta name="twitter:image" content="https://bahattinyunus.github.io/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu/assets/hero-banner.png">
 <script type="application/ld+json">
 {
@@ -2347,6 +2347,140 @@
   }
   body.theme-light .v5-verdict.pass { color: #065f46; }
   body.theme-light .v5-verdict.fail { color: #991b1b; }
+
+  /* v6 Open Data Observatory, Scholarly Archive & Turkish AI Catalog */
+  .v6-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .v6-kpi-card {
+    background: var(--card);
+    border: 1px solid rgba(34, 211, 238, 0.28);
+    border-radius: 12px;
+    padding: 14px 16px;
+    text-align: center;
+  }
+  .v6-kpi-num {
+    font-family: Georgia, serif;
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--gold-soft);
+    line-height: 1.2;
+  }
+  .v6-kpi-label {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  .v6-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  .v6-controls input,
+  .v6-controls select {
+    padding: 9px 12px;
+    border-radius: 9px;
+    border: 1px solid rgba(34, 211, 238, 0.28);
+    background: rgba(10, 22, 48, 0.85);
+    color: var(--white);
+    font-size: 0.88rem;
+    outline: none;
+  }
+  .v6-controls input { flex: 1; min-width: 220px; }
+  .v6-table-wrap {
+    overflow-x: auto;
+    background: var(--card);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 14px;
+  }
+  .v6-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.86rem;
+  }
+  .v6-table th,
+  .v6-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+    text-align: left;
+  }
+  .v6-table th {
+    color: var(--cyan);
+    font-weight: 700;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    background: rgba(4, 9, 22, 0.55);
+  }
+  .v6-table tr:last-child td { border-bottom: 0; }
+  .v6-pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+  }
+  .v6-pill.mavi { background: rgba(34, 211, 238, 0.16); color: var(--cyan); }
+  .v6-pill.yesil { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; }
+  .v6-pill.oa { background: rgba(245, 158, 11, 0.16); color: var(--gold-soft); }
+  .v6-bar {
+    display: inline-block;
+    height: 7px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #0891b2, #f59e0b);
+    vertical-align: middle;
+    margin-right: 6px;
+  }
+  .v6-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 14px;
+  }
+  .v6-card {
+    background: var(--card);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .v6-card:hover { border-color: var(--cyan); }
+  .v6-meta-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.76rem;
+    color: var(--muted);
+  }
+  .v6-llm-banner {
+    margin-top: 16px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, rgba(16, 185, 129, 0.1), rgba(34, 211, 238, 0.1));
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    font-size: 0.88rem;
+  }
+  body.theme-light .v6-controls input,
+  body.theme-light .v6-controls select {
+    background: #fff;
+    color: #0f172a;
+    border-color: rgba(15, 23, 42, 0.2);
+  }
+  body.theme-light .v6-table th {
+    background: rgba(15, 23, 42, 0.05);
+    color: #0369a1;
+  }
+  body.theme-light .v6-kpi-num { color: #b45309; }
+  body.theme-light .v6-pill.yesil { color: #047857; }
+  body.theme-light .v6-pill.mavi { color: #0369a1; }
+  body.theme-light .v6-pill.oa { color: #92400e; }
 </style>
 </head>
 <body>
@@ -2374,6 +2508,9 @@
         <a href="#redteam">Red-Team</a>
         <a href="#ajan-denetim">Ajan Denetimi</a>
         <a href="#egemenlik-olcer">Sovereign Ölçer</a>
+        <a href="#veri-gozlemevi">Veri Gözlemevi</a>
+        <a href="#akademik-arsiv">Akademik Arşiv</a>
+        <a href="#turkce-ai-katalog">TR AI Kataloğu</a>
         <a href="#hesaplayici">Etik Denetimi</a>
         <a href="https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu" target="_blank" rel="noopener">GitHub ↗</a>
         <button type="button" class="theme-toggle" id="themeToggleBtn" aria-pressed="false" aria-label="Açık veya koyu tema değiştir" title="Tema değiştir">☀️ Açık</button>
@@ -2387,7 +2524,7 @@
     <div class="cmd-modal">
       <div class="cmd-head">
         <span style="color:var(--cyan);font-size:1.1rem;">🔍</span>
-        <input type="search" id="cmdInput" class="cmd-input" placeholder="34 çalışma, 24 mütefekkir, 130 kavram, 150 alıntı, 10 havza, 12 seminer haftası veya 12 Red-Team vakası ara..." autocomplete="off">
+        <input type="search" id="cmdInput" class="cmd-input" placeholder="35 çalışma, 24 mütefekkir, 130 kavram, 150 alıntı, 41 ülke, 120 akademik yayın, 90 HF AI kaynağı ara..." autocomplete="off">
         <button type="button" id="cmdCloseBtn" class="cmd-kbd" style="cursor:pointer;">ESC</button>
       </div>
       <div class="cmd-results" id="cmdResults"></div>
@@ -2411,7 +2548,7 @@
     <!-- Stats -->
     <div class="stats-grid">
       <div class="stat-card"><div class="stat-num" id="statModules">5</div><div class="stat-label">Ana Modül Katmanı</div></div>
-      <div class="stat-card"><div class="stat-num" id="statStudies">34</div><div class="stat-label">Monografi &amp; Protokol</div></div>
+      <div class="stat-card"><div class="stat-num" id="statStudies">35</div><div class="stat-label">Monografi &amp; Protokol</div></div>
       <div class="stat-card"><div class="stat-num" id="statQuotes">150</div><div class="stat-label">Seçkin Kaynak Alıntı</div></div>
       <div class="stat-card"><div class="stat-num" id="statGlossary">130</div><div class="stat-label">Sözlük Kavramı</div></div>
     </div>
@@ -3074,6 +3211,89 @@
       </div>
     </section>
 
+    <!-- Open Data Observatory (v6) -->
+    <section id="veri-gozlemevi">
+      <div class="sec-head">
+        <h2>📊 Açık Veri Gözlemevi &amp; 10 Havza Ampirik Atlası (v6)</h2>
+        <span>World Bank API v2 verileriyle Mavi Zırh + Yeşil Ruh (41 egemen ülke) makro, dijital ve Ar-Ge göstergeleri</span>
+      </div>
+      <div class="v6-kpi-grid" id="v6KpiGrid"></div>
+      <div class="v6-controls">
+        <button type="button" class="tab-btn active" data-hz-kanat="tumu">Tümü (41)</button>
+        <button type="button" class="tab-btn" data-hz-kanat="mavi">🛡️ Mavi Zırh</button>
+        <button type="button" class="tab-btn" data-hz-kanat="yesil">🌿 Yeşil Ruh</button>
+        <select id="v6HavzaFilter" aria-label="Havza filtresi">
+          <option value="">Tüm Havzalar</option>
+        </select>
+        <select id="v6HavzaSort" aria-label="Sıralama ölçütü">
+          <option value="pop">Sırala: Nüfus</option>
+          <option value="gdp">Sırala: GSYH (ABD$)</option>
+          <option value="gdp_pc">Sırala: Kişi Başı GSYH</option>
+          <option value="internet">Sırala: İnternet (%)</option>
+          <option value="rd">Sırala: Ar-Ge (% GSYH)</option>
+          <option value="area_km2">Sırala: Yüzölçümü (km²)</option>
+        </select>
+      </div>
+      <div class="v6-table-wrap">
+        <table class="v6-table">
+          <thead>
+            <tr>
+              <th>Ülke</th>
+              <th>Kanat</th>
+              <th>Havza</th>
+              <th>Nüfus</th>
+              <th>GSYH</th>
+              <th>Kişi Başı</th>
+              <th>İnternet</th>
+              <th>Ar-Ge</th>
+            </tr>
+          </thead>
+          <tbody id="v6CountriesBody"></tbody>
+        </table>
+      </div>
+      <p style="margin-top:8px;font-size:0.8rem;color:var(--muted);">CLI: <code>python tools/kulliyat_cli.py havza-data --kanat mavi --sort rd</code> • Ham veri: <code>data/havza_ulke_verileri.json</code></p>
+    </section>
+
+    <!-- Scholarly Archive: OpenAlex + arXiv (v6) -->
+    <section id="akademik-arsiv">
+      <div class="sec-head">
+        <h2>🎓 Akademik Arşiv — OpenAlex &amp; arXiv</h2>
+        <span id="v6BibSummary">Yüksek atıflı hakemli çalışmalar ve Sovereign Stack ön baskı makaleleri</span>
+      </div>
+      <div class="v6-controls">
+        <input id="v6BibSearch" type="search" placeholder="Başlık, yazar, dergi veya tema ara (ör. Farabi, Ibn Khaldun, prompt injection, ML-KEM)..." aria-label="Akademik arşivde ara">
+        <select id="v6BibSource" aria-label="Kaynak filtresi">
+          <option value="all">Tüm Kaynaklar</option>
+          <option value="openalex">OpenAlex</option>
+          <option value="arxiv">arXiv</option>
+        </select>
+        <select id="v6BibModule" aria-label="Modül filtresi">
+          <option value="">Tüm Modüller</option>
+          <option value="01">Modül 01</option>
+          <option value="02">Modül 02</option>
+          <option value="03">Modül 03</option>
+          <option value="05">Modül 05</option>
+        </select>
+      </div>
+      <div class="v6-grid" id="v6BibGrid"></div>
+      <p style="margin-top:8px;font-size:0.8rem;color:var(--muted);">CLI: <code>python tools/kulliyat_cli.py bibliography "Farabi" --min-citations 50</code> • Tam arşiv: <code>data/akademik_bibliyografya.json</code> &amp; <code>data/arxiv_arastirmalar.json</code></p>
+    </section>
+
+    <!-- Turkish Open AI Ecosystem Catalog (v6) -->
+    <section id="turkce-ai-katalog">
+      <div class="sec-head">
+        <h2>🤖 Türkçe Açık AI Kataloğu (Hugging Face) &amp; LLM Külliyatı</h2>
+        <span id="v6AiSummary">Açık ağırlıklı Türkçe/çokdilli modeller, veri setleri ve deterministik JSONL külliyatı</span>
+      </div>
+      <div class="v6-controls">
+        <button type="button" class="tab-btn active" data-ai-tab="models">Modeller</button>
+        <button type="button" class="tab-btn" data-ai-tab="datasets">Veri Setleri</button>
+        <input id="v6AiSearch" type="search" placeholder="Model/veri seti adı, kurum veya görev ara (ör. whisper, bert, turkish, sentiment)..." aria-label="Türkçe AI kataloğunda ara">
+      </div>
+      <div class="v6-grid" id="v6AiGrid"></div>
+      <div class="v6-llm-banner" id="v6LlmBanner"></div>
+    </section>
+
     <footer>
       <div>Anadolu Mefkuresi ve Medeniyet Restorasyonu • Açık Kaynak Medeniyet &amp; Meta-Mühendislik Külliyatı</div>
       <div>CLI: <code>python tools/kulliyat_cli.py audit</code> • Lisans: MIT</div>
@@ -3146,7 +3366,8 @@ const MODULES = [
   { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Seminer ve Fikir Halkası El Kitabı", desc:"12 haftalık kolaylaştırıcı çalışma föyleri ve rubrikli 8 mühendislik projesi.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md" },
   { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Türkçe Veri Egemenliği ve Külliyat LLM Rehberi", desc:"Eklemeli morfoloji, tokenizer vergisi, OCR/normalizasyon, PII temizliği ve atıf doğrulamalı RAG.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md" },
   { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü", desc:"RFC yaşam döngüsü, anti-capture Şûra Meclisi, etik lisanslama ve şeffaf hazine tüzüğü.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md" },
-  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü", desc:"Least Privilege, sandbox, kriptografik audit trail, 0–20 ajan rubriği ve AGT-01..AGT-08 vakaları.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md" }
+  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü", desc:"Least Privilege, sandbox, kriptografik audit trail, 0–20 ajan rubriği ve AGT-01..AGT-08 vakaları.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md" },
+  { mod:"05", tag:"05 • Uygulama Atölyesi", title:"Açık Veri Gözlemevi ve Ampirik Külliyat Protokolü", desc:"7 kaynaklı açık veri hattı, 41 ülke World Bank özeti, 471 OpenAlex, 179 arXiv, 220 HF Türkçe AI kaynağı ve JSONL LLM külliyatı.", path:"05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md" }
 ];
 
 const FALLBACK_QUOTES = [
@@ -4290,16 +4511,22 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
       return;
     }
 
-    tbody.innerHTML = matched.map(m => `
+    const extLinks = (window.KULLIYAT_DATA && window.KULLIYAT_DATA.external_observatory && window.KULLIYAT_DATA.external_observatory.thinker_links) || {};
+    tbody.innerHTML = matched.map(m => {
+      const xl = extLinks[m.id] || {};
+      const extraBadges = [];
+      if (xl.tr_wiki_url) extraBadges.push(`<a href="${escapeHtml(xl.tr_wiki_url)}" target="_blank" rel="noopener" style="font-size:0.78rem;color:var(--cyan);">Wiki</a>`);
+      if (xl.wikidata_url) extraBadges.push(`<a href="${escapeHtml(xl.wikidata_url)}" target="_blank" rel="noopener" style="font-size:0.78rem;color:var(--emerald);">${escapeHtml(xl.wikidata_id || "WD")}</a>`);
+      return `
       <tr>
         <td><strong>${escapeHtml(m.ad)}</strong></td>
         <td style="white-space:nowrap;color:var(--muted);">${escapeHtml(m.donem)}</td>
         <td>${escapeHtml(m.disiplin)}</td>
         <td><em>${escapeHtml(m.kavram)}</em></td>
         <td>${escapeHtml(m.katki)}</td>
-        <td style="white-space:nowrap;"><a href="${escapeHtml(base + m.calisma)}" target="_blank" rel="noopener">Monografi ↗</a></td>
-      </tr>
-    `).join("");
+        <td style="white-space:nowrap;"><a href="${escapeHtml(base + m.calisma)}" target="_blank" rel="noopener">Monografi ↗</a>${extraBadges.length ? `<div style="margin-top:3px;display:flex;gap:8px;">${extraBadges.join(" · ")}</div>` : ""}</td>
+      </tr>`;
+    }).join("");
   }
 
   if (input) {
@@ -4372,6 +4599,35 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
     sub: (p.acceptance_gate || p.summary || "").replace(/\*/g, "").slice(0, 110),
     url: "#seminer",
     haystack: trFold(`proje ${p.no} ${p.title} ${p.summary} ${p.acceptance_gate}`),
+  }));
+  const extObs = data.external_observatory || {};
+  ((extObs.havza_empirical || {}).countries || []).forEach(c => index.push({
+    type: `Ülke (${c.iso3})`,
+    title: c.name,
+    sub: `${c.kanat_adi} • ${c.havza_ad} • Başkent: ${c.capital || "—"}`,
+    url: "#veri-gozlemevi",
+    haystack: trFold(`${c.iso3} ${c.name} ${c.havza_ad} ${c.kanat_adi} ${c.capital || ""}`),
+  }));
+  ((extObs.scholarly_highlights || {}).items || []).forEach(w => index.push({
+    type: (w.source || "Yayın").toUpperCase(),
+    title: w.title,
+    sub: `${(w.authors || []).slice(0, 2).join(", ")} • ${w.year || ""} • M${w.module || ""}`,
+    url: w.url || "#akademik-arsiv",
+    haystack: trFold(`${w.title} ${(w.authors || []).join(" ")} ${w.venue || ""} ${w.theme || ""}`),
+  }));
+  ((extObs.turkish_ai_catalog || {}).models || []).forEach(m => index.push({
+    type: "HF Model",
+    title: m.id,
+    sub: `↓${Number(m.downloads || 0).toLocaleString("tr-TR")} • ${m.task || "model"} • ${m.license || ""}`,
+    url: m.url || "#turkce-ai-katalog",
+    haystack: trFold(`${m.id} ${m.author || ""} ${m.task || ""} ${m.license || ""}`),
+  }));
+  ((extObs.turkish_ai_catalog || {}).datasets || []).forEach(d => index.push({
+    type: "HF Veri",
+    title: d.id,
+    sub: `↓${Number(d.downloads || 0).toLocaleString("tr-TR")} • ${d.license || ""}`,
+    url: d.url || "#turkce-ai-katalog",
+    haystack: trFold(`${d.id} ${d.author || ""} ${d.license || ""}`),
   }));
   (data.havzalar || []).forEach(h => {
     const hName = h.havza || h.ad || "";
@@ -5601,6 +5857,162 @@ document.getElementById("copyMdBtn").addEventListener("click", () => {
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
       navigator.serviceWorker.register("./sw.js").catch(() => {});
     }
+
+    // 5. v6 Open Data Observatory, Scholarly Archive & Turkish AI Catalog
+    (function initV6Observatory() {
+      const obs = data.external_observatory || {};
+      const msum = obs.manifest_summary || {};
+      const hemp = obs.havza_empirical || {};
+      const sch = obs.scholarly_highlights || {};
+      const ai = obs.turkish_ai_catalog || {};
+      const llm = obs.llm_corpus_stats || {};
+      const tot = ((hemp.summary || {}).kanatlar || {}).toplam || {};
+
+      const kpiGrid = document.getElementById("v6KpiGrid");
+      if (kpiGrid) {
+        const kpis = [
+          { num: hemp.country_count || 0, label: "Ampirik Ülke (World Bank)" },
+          { num: tot.toplam_nufus ? (tot.toplam_nufus / 1e9).toFixed(2) + " Mr" : "—", label: "Toplam Nüfus (10 Havza)" },
+          { num: tot.toplam_gsyh_usd ? "$" + (tot.toplam_gsyh_usd / 1e12).toFixed(2) + "T" : "—", label: "Toplam GSYH (ABD$)" },
+          { num: (sch.openalex_total || 0) + " + " + (sch.arxiv_total || 0), label: "OpenAlex + arXiv Yayını" },
+          { num: (ai.model_total || 0) + " / " + (ai.dataset_total || 0), label: "HF Türkçe Model / Veri" },
+          { num: (llm.jsonl_records || 0) + " / " + (llm.benchmark_items || 0), label: "JSONL Satır / Benchmark" }
+        ];
+        kpiGrid.innerHTML = kpis.map(k => `<div class="v6-kpi-card"><div class="v6-kpi-num">${esc(k.num)}</div><div class="v6-kpi-label">${esc(k.label)}</div></div>`).join("");
+      }
+
+      // 5a. 10 Havza & 41 Ülke Atlası
+      const countries = Array.isArray(hemp.countries) ? hemp.countries : [];
+      const tbody = document.getElementById("v6CountriesBody");
+      const hzSelect = document.getElementById("v6HavzaFilter");
+      const sortSelect = document.getElementById("v6HavzaSort");
+      let activeKanat = "tumu";
+      if (hzSelect) {
+        const uniq = [];
+        const seen = new Set();
+        countries.forEach(c => {
+          if (c.havza_id && !seen.has(c.havza_id)) {
+            seen.add(c.havza_id);
+            uniq.push({ id: c.havza_id, ad: c.havza_ad });
+          }
+        });
+        hzSelect.innerHTML = `<option value="">Tüm Havzalar (${uniq.length})</option>` + uniq.map(h => `<option value="${esc(h.id)}">${esc(h.ad)}</option>`).join("");
+      }
+      function fmtPop(v) { return typeof v === "number" ? (v >= 1e6 ? (v / 1e6).toFixed(1) + "M" : v.toLocaleString("tr-TR")) : "—"; }
+      function fmtGdp(v) { return typeof v === "number" ? (v >= 1e12 ? "$" + (v / 1e12).toFixed(2) + "T" : "$" + (v / 1e9).toFixed(1) + "B") : "—"; }
+      function renderCountries() {
+        if (!tbody) return;
+        const hzVal = hzSelect ? hzSelect.value : "";
+        const sortKey = sortSelect ? sortSelect.value : "pop";
+        let rows = countries.filter(c => (activeKanat === "tumu" || c.kanat === activeKanat) && (!hzVal || c.havza_id === hzVal));
+        rows.sort((a, b) => (Number(b[sortKey] || -1)) - (Number(a[sortKey] || -1)));
+        tbody.innerHTML = rows.map(c => {
+          const netW = typeof c.internet === "number" ? Math.max(4, Math.min(60, Math.round(c.internet * 0.6))) : 0;
+          return `<tr>
+            <td><strong>${esc(c.name)}</strong> <span style="color:var(--muted);font-size:0.76rem;">(${esc(c.iso3)})</span></td>
+            <td><span class="v6-pill ${esc(c.kanat)}">${esc(c.kanat_adi)}</span></td>
+            <td style="font-size:0.8rem;color:var(--muted);">${esc(c.havza_ad)}</td>
+            <td>${fmtPop(c.pop)}</td>
+            <td>${fmtGdp(c.gdp)}</td>
+            <td>${typeof c.gdp_pc === "number" ? "$" + Math.round(c.gdp_pc).toLocaleString("tr-TR") : "—"}</td>
+            <td style="white-space:nowrap;">${typeof c.internet === "number" ? `<span class="v6-bar" style="width:${netW}px"></span>%${c.internet.toFixed(1)}` : "—"}</td>
+            <td>${typeof c.rd === "number" ? "%" + c.rd.toFixed(2) : "—"}</td>
+          </tr>`;
+        }).join("");
+      }
+      document.querySelectorAll("[data-hz-kanat]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("[data-hz-kanat]").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          activeKanat = btn.getAttribute("data-hz-kanat") || "tumu";
+          renderCountries();
+        });
+      });
+      if (hzSelect) hzSelect.addEventListener("change", renderCountries);
+      if (sortSelect) sortSelect.addEventListener("change", renderCountries);
+      renderCountries();
+
+      // 5b. Scholarly Archive (OpenAlex + arXiv)
+      const bibItems = Array.isArray(sch.items) ? sch.items : [];
+      const bibGrid = document.getElementById("v6BibGrid");
+      const bibSearch = document.getElementById("v6BibSearch");
+      const bibSrc = document.getElementById("v6BibSource");
+      const bibMod = document.getElementById("v6BibModule");
+      const bibSum = document.getElementById("v6BibSummary");
+      if (bibSum) {
+        bibSum.textContent = `Tam arşiv: ${sch.openalex_total || 0} OpenAlex (${sch.openalex_oa_total || 0} açık erişim) + ${sch.arxiv_total || 0} arXiv • Portalda öne çıkan ${bibItems.length} kayıt`;
+      }
+      function renderBib() {
+        if (!bibGrid) return;
+        const q = (bibSearch?.value || "").toLowerCase().trim();
+        const src = bibSrc?.value || "all";
+        const mod = bibMod?.value || "";
+        const filtered = bibItems.filter(it => {
+          if (src !== "all" && it.source !== src) return false;
+          if (mod && it.module !== mod) return false;
+          if (q && !`${it.title} ${(it.authors || []).join(" ")} ${it.venue || ""} ${it.theme || ""}`.toLowerCase().includes(q)) return false;
+          return true;
+        }).slice(0, 24);
+        bibGrid.innerHTML = filtered.length ? filtered.map(it => `
+          <article class="v6-card">
+            <div class="v6-meta-row">
+              <span class="v6-pill ${it.source === "arxiv" ? "mavi" : "oa"}">${esc((it.source || "").toUpperCase())} • M${esc(it.module || "")}</span>
+              <span>${esc(it.year || "")}${it.source === "openalex" ? " • Atıf: " + esc(it.cited || 0) : ""}</span>
+            </div>
+            <div style="font-weight:700;font-size:0.9rem;color:var(--white);">${esc(it.title)}</div>
+            <div style="font-size:0.8rem;color:var(--muted);">${esc((it.authors || []).join(", "))}${it.venue ? " — " + esc(it.venue) : ""}</div>
+            <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;">
+              <span style="color:var(--muted);">${esc(it.theme || "")}</span>
+              ${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">Kaynağa Git ↗</a>` : ""}
+            </div>
+          </article>
+        `).join("") : `<div style="color:var(--muted);padding:12px;">Filtreye uygun akademik yayın bulunamadı.</div>`;
+      }
+      if (bibSearch) bibSearch.addEventListener("input", renderBib);
+      if (bibSrc) bibSrc.addEventListener("change", renderBib);
+      if (bibMod) bibMod.addEventListener("change", renderBib);
+      renderBib();
+
+      // 5c. Turkish Open AI Ecosystem Catalog (HF)
+      const aiGrid = document.getElementById("v6AiGrid");
+      const aiSearch = document.getElementById("v6AiSearch");
+      const aiSum = document.getElementById("v6AiSummary");
+      const llmBanner = document.getElementById("v6LlmBanner");
+      let activeAiTab = "models";
+      if (aiSum) aiSum.textContent = `${ai.model_total || 0} Türkçe açık ağırlıklı model & ${ai.dataset_total || 0} açık veri seti (Hugging Face Hub)`;
+      if (llmBanner) {
+        llmBanner.innerHTML = `<strong>🧬 Deterministik Türkçe LLM Eğitim Külliyatı:</strong> <code>data/kulliyat_llm_egitim_verisi.jsonl</code> (<strong>${llm.jsonl_records || 0}</strong> NFC-normalize talimat kaydı) • <code>data/kulliyat_kavram_benchmark.json</code> (<strong>${llm.benchmark_items || 0}</strong> test maddesi) • Doğrulanan Wikidata QID: <strong>${llm.wikidata_verified || 0}/24</strong> • Open Library Kitap: <strong>${llm.openlibrary_books_total || 0}</strong>`;
+      }
+      function renderAi() {
+        if (!aiGrid) return;
+        const srcList = activeAiTab === "datasets" ? (ai.datasets || []) : (ai.models || []);
+        const q = (aiSearch?.value || "").toLowerCase().trim();
+        const filtered = srcList.filter(it => !q || `${it.id} ${it.author || ""} ${it.task || ""} ${it.license || ""}`.toLowerCase().includes(q)).slice(0, 24);
+        aiGrid.innerHTML = filtered.length ? filtered.map(it => `
+          <article class="v6-card">
+            <div class="v6-meta-row">
+              <span class="v6-pill ${activeAiTab === "datasets" ? "yesil" : "mavi"}">${activeAiTab === "datasets" ? "VERİ SETİ" : esc(it.task || "MODEL")}</span>
+              <span>${esc(it.license || "açık")}</span>
+            </div>
+            <div style="font-weight:700;font-size:0.88rem;word-break:break-word;color:var(--white);">${esc(it.id)}</div>
+            <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:0.8rem;color:var(--muted);">
+              <span>↓ ${Number(it.downloads || 0).toLocaleString("tr-TR")} • ♥ ${Number(it.likes || 0).toLocaleString("tr-TR")}</span>
+              ${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">HF ↗</a>` : ""}
+            </div>
+          </article>
+        `).join("") : `<div style="color:var(--muted);padding:12px;">Aramayla eşleşen kayıt bulunamadı.</div>`;
+      }
+      document.querySelectorAll("[data-ai-tab]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("[data-ai-tab]").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          activeAiTab = btn.getAttribute("data-ai-tab") || "models";
+          renderAi();
+        });
+      });
+      if (aiSearch) aiSearch.addEventListener("input", renderAi);
+      renderAi();
+    })();
   })();
 })();
 </script>

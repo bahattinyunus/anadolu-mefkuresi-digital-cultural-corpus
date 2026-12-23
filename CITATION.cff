@@ -5,7 +5,7 @@ title: "Anadolu Mefkuresi ve Medeniyet Restorasyonu"
 authors:
   - family-names: "Yunus"
     given-names: "Bahattin"
-date-released: "2026-12-13"
+date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/bahattinyunus/Anadolu-Mefkuresi-ve-Medeniyet-Restorasyonu"
 url: "https://anadolu-mefkuresi.netlify.app"
@@ -15,9 +15,13 @@ abstract: >-
   uygulama protokollerini (0–20 AI etik hizalama, RT-01..RT-12 ve çoklu ajan
   AGT-01..AGT-08 güvenlik denetimleri, Türkçe veri egemenliği, 6 katmanlı
   Sovereign Stack ve NIST PQC mimarisi, açık kaynak Dijital Vakıf/Şûra yönetişimi,
-  Kâinat Okulu seminer müfredatı, çalışan referans örnekler ve ADR/kontrol listesi
-  şablonları) bir araya getiren açık kaynaklı külliyat, etkileşimli web portalı
-  ve 24 komutlu sıfır bağımlılıklı Python CLI denetim paketidir.
+  Kâinat Okulu seminer müfredatı, çalışan referans örnekler, ADR/kontrol listesi
+  şablonları ve 6 kamuya açık API'den derlenen SHA-256 mühürlü Açık Veri Gözlemevi
+  — 41 ülke World Bank göstergeleri, 24/24 Wikidata mütefekkir profili, 189 Open
+  Library eseri, 471 OpenAlex yayını, 179 arXiv ön baskısı, 220 Hugging Face
+  Türkçe AI kaynağı, 571 JSONL LLM eğitim kaydı ve 60 maddelik Türkçe kavram
+  benchmark'ı) bir araya getiren açık kaynaklı külliyat, etkileşimli Web Portalı v6
+  ve 32 komutlu sıfır bağımlılıklı Python CLI denetim paketidir.
 keywords:
   - Anadolu Mefkuresi
   - Medeniyet Restorasyonu

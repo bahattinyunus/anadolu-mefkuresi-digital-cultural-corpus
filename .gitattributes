@@ -1,0 +1,6 @@
+# SHA-256 ve deterministik --check doğrulamalarının Windows/Linux arasında birebir eşleşmesi için LF zorunludur.
+data/*.json text eol=lf
+data/*.jsonl text eol=lf
+data/*.csv text eol=lf
+docs/kulliyat-data.json text eol=lf
+docs/kulliyat-data.js text eol=lf

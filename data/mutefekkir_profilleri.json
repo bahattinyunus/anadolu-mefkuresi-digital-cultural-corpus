@@ -1,0 +1,3277 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T09:54:56+00:00",
+  "sources": [
+    {
+      "name": "Wikipedia REST API (TR/EN)",
+      "url": "https://tr.wikipedia.org/api/rest_v1/",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "name": "Wikidata API",
+      "url": "https://www.wikidata.org/",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "Open Library Search API",
+      "url": "https://openlibrary.org/",
+      "license": "CC0-1.0 / Open"
+    }
+  ],
+  "thinker_count": 24,
+  "wikidata_verified_count": 24,
+  "total_openlibrary_books": 189,
+  "profiles": [
+    {
+      "id": "ibn-haldun",
+      "ad": "İbn Haldun",
+      "wikidata_id": "Q9294",
+      "tr_wiki": {
+        "title": "İbn Haldun",
+        "description": "Arap tarihçi, düşünür ve sosyolog (1332–1406)",
+        "extract": "İbn Haldun, modern tarihyazımının, sosyolojinin ve iktisadın öncülerinden kabul edilen 14. yüzyıl düşünürü, devlet adamı ve tarihçisidir. Ayrıca İslam aleminde Liberalizm ilkelerini kitaplarında bulunduran ilk Müslüman düşünür. Köklü bir aileden geldiği için iyi bir eğitim aldı. Tunus ve Fas'ta devlet görevlerinde bulunduktan sonra Gırnata ve Mısır'da çalıştı. Kuzey Afrika'nın o dönem istikrarsız ve entrikalarla dolu siyasal yaşamı 2 yıl hapiste yatmasına neden oldu. Bedevi kabilelerini çok iyi tanımasından dolayı aranan bir devlet adamı ve danışman oldu. Mısır'da 6 defa Maliki kadılığı yaptı. Şam'ı işgal eden Timur ile görüşmesi bir fatih i…",
+        "url": "https://tr.wikipedia.org/wiki/%C4%B0bn_Haldun",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/TCCKhaldun.jpg/330px-TCCKhaldun.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q9294"
+      },
+      "en_wiki": {
+        "title": "Ibn Khaldun",
+        "description": "Arab Islamic scholar, historian and philosopher (1332–1406)",
+        "extract": "Ibn Khaldūn was an Arab Tunisian scholar, historian, philosopher, and sociologist. He is widely acknowledged to be one of the greatest social scientists of the Middle Ages, and is considered by a number of scholars to be the father of historiography, sociology, economics, and demography studies.",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Khaldun",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg/330px-Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q9294"
+      },
+      "wikidata": {
+        "id": "Q9294",
+        "url": "https://www.wikidata.org/wiki/Q9294",
+        "label_tr": "İbn Haldun",
+        "label_en": "Ibn Khaldun",
+        "description_tr": "Arap tarihçi, düşünür ve sosyolog (1332–1406)",
+        "description_en": "historiographer and historian",
+        "birth_year": 1332,
+        "death_year": 1406
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "The Muqaddimah, an introduction to history",
+          "authors": [
+            "Ibn Khaldūn",
+            "عبد الرحمن ابن خلدون Abdel Rahman Ibn Khaldun"
+          ],
+          "first_publish_year": 1858,
+          "edition_count": 54,
+          "publishers": [],
+          "languages": [
+            "ind",
+            "ara",
+            "urd",
+            "ger"
+          ],
+          "url": "https://openlibrary.org/works/OL1597257W"
+        },
+        {
+          "title": "Ibn Khaldun",
+          "authors": [
+            "Aziz Al-Azmeh"
+          ],
+          "first_publish_year": 1990,
+          "edition_count": 8,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL8089655W"
+        },
+        {
+          "title": "The Epistemology of Ibn Khaldun",
+          "authors": [
+            "Zaid Ahmad"
+          ],
+          "first_publish_year": 2003,
+          "edition_count": 7,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL20799945W"
+        },
+        {
+          "title": "Al-Muqaddima",
+          "authors": [
+            "Ibn Khaldūn"
+          ],
+          "first_publish_year": 1905,
+          "edition_count": 5,
+          "publishers": [],
+          "languages": [
+            "fre",
+            "mul",
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL12144021W"
+        },
+        {
+          "title": "Ibn Khaldun",
+          "authors": [
+            "Robert Irwin"
+          ],
+          "first_publish_year": 2018,
+          "edition_count": 3,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL19741306W"
+        },
+        {
+          "title": "Ibn Khaldun",
+          "authors": [
+            "Ibn Ibn Khaldun",
+            "Gabriel Martinez-Gros"
+          ],
+          "first_publish_year": 2023,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL35720735W"
+        },
+        {
+          "title": "Muqqadimah Ibn-e-Khaldun",
+          "authors": [
+            "Muhammed ibn Khaldun"
+          ],
+          "first_publish_year": null,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL17315547W"
+        },
+        {
+          "title": "Ibn Khaldūn",
+          "authors": [
+            "ʻAzīz ʻAẓmah"
+          ],
+          "first_publish_year": 1993,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL24432261W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ahmet-cevdet-pasa",
+      "ad": "Ahmet Cevdet Paşa",
+      "wikidata_id": "Q401209",
+      "tr_wiki": {
+        "title": "Ahmed Cevdet Paşa",
+        "description": "Osmanlı devlet adamı (1822 – 1895)",
+        "extract": "Ahmed Cevdet Paşa veya Lofçalı Ahmed Cevdet Paşa, Osmanlı Devleti'nde on dokuzuncu asırda yetişen Türk devlet ve ilim adamı, tarihçi, hukukçu ve şairdir. Beş defa adliye, üç defa eğitim, üç defa vakıflar, bir defa içişleri ve bir defa da ticaret ve ziraat bakanlığı yapmış bir devlet adamıdır. Devrinde hazırlanan kanunların ve kurulan kurumların büyük kısmı onun elinden çıkmıştı.",
+        "url": "https://tr.wikipedia.org/wiki/Ahmed_Cevdet_Pa%C5%9Fa",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Cevdet_pasa.jpg/330px-Cevdet_pasa.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q401209"
+      },
+      "en_wiki": {
+        "title": "Ahmed Cevdet Pasha",
+        "description": "Ottoman statesman (1822–1895)",
+        "extract": "Ahmed Cevdet Pasha was an Ottoman scholar, intellectual, bureaucrat, administrator, and historian who was a prominent figure in the Tanzimat reforms of the Ottoman Empire. He was the head of the Mecelle commission that codified Islamic law for the first time in response to the Westernization of law. He is often regarded as a pioneer in the codification of a civil law based on the European legal system. The Mecelle remained intact in several modern Arab states in the early and mid-20th-century. In addition to Turkish, he was proficient in Arabic, Persian, French and Bulgarian. He wrote numerous books on history, law, grammar, linguistics, log…",
+        "url": "https://en.wikipedia.org/wiki/Ahmed_Cevdet_Pasha",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Cevdet_pasa.jpg/330px-Cevdet_pasa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q401209"
+      },
+      "wikidata": {
+        "id": "Q401209",
+        "url": "https://www.wikidata.org/wiki/Q401209",
+        "label_tr": "Ahmet Cevdet Paşa",
+        "label_en": "Ahmet Cevdet Pasha",
+        "description_tr": "Osmanlı devlet adamı (1822 – 1895)",
+        "description_en": "Ottoman statesman (1822-1895)",
+        "birth_year": 1822,
+        "death_year": 1895
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Aḥmed Cevdet Paşa ve zamāni",
+          "authors": [
+            "Fāṭima 'Alīye"
+          ],
+          "first_publish_year": 1913,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "ota"
+          ],
+          "url": "https://openlibrary.org/works/OL15429429W"
+        },
+        {
+          "title": "Ahmed Cevdet Paşa Semineri",
+          "authors": [
+            "Ahmed Cevdet Paşa Semineri ((1985 Istanbul, Turkey)"
+          ],
+          "first_publish_year": 1986,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL12654687W"
+        },
+        {
+          "title": "Ahmed Cevdet Paşa ve Mecelle",
+          "authors": [
+            "Ahmet Şimşirgil"
+          ],
+          "first_publish_year": 2008,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL19825133W"
+        },
+        {
+          "title": "Ahmed Cevdet Paşa ve zemanı",
+          "authors": [
+            "Fatma Âliye"
+          ],
+          "first_publish_year": 1916,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "ota"
+          ],
+          "url": "https://openlibrary.org/works/OL23293822W"
+        },
+        {
+          "title": "Ahmed Cevdet Paşa",
+          "authors": [
+            "Âli Ölmezoğlu"
+          ],
+          "first_publish_year": 2002,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL11702816W"
+        },
+        {
+          "title": "Ahmed Cevdet Paşa ve zamanı",
+          "authors": [
+            "Fatma Âliye"
+          ],
+          "first_publish_year": 1994,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23571786W"
+        },
+        {
+          "title": "Egitimci Yonuyle Ahmed Cevdet Pasa",
+          "authors": [
+            "Mustafa Gündüz"
+          ],
+          "first_publish_year": 2012,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26404411W"
+        },
+        {
+          "title": "Aḥmed Cevdet Paşa ve zamāni",
+          "authors": [
+            "Fāṭima 'Alīye"
+          ],
+          "first_publish_year": 1913,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "ota"
+          ],
+          "url": "https://openlibrary.org/works/OL12641372W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "yusuf-akcura",
+      "ad": "Yusuf Akçura",
+      "wikidata_id": "Q735399",
+      "tr_wiki": {
+        "title": "Yusuf Akçura",
+        "description": "Türk tarihçi (1876 – 1935)",
+        "extract": "Yusuf Akçura veya Kazanlı Yusuf Akçura, , Türk yazar ve siyasetçi. Türkçülük akımının önde gelen temsilcilerindendir. Tatar Türkü'dür.",
+        "url": "https://tr.wikipedia.org/wiki/Yusuf_Ak%C3%A7ura",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Yusuf_akcuraa.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "wikibase_item": "Q735399"
+      },
+      "en_wiki": {
+        "title": "Yusuf Akçura",
+        "description": "Turkish politician, writer and ideologist of ethnic Tatar origin (1876–1935)",
+        "extract": "Yusuf Akçura was a prominent Turkish politician, writer and ideologist of ethnic Volga Tatar origin. He developed into a prominent ideologue and advocate of Pan-Turkism during the early republican period, whose writings became widely read and who became one of the leading university professors in Istanbul.",
+        "url": "https://en.wikipedia.org/wiki/Yusuf_Ak%C3%A7ura",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Ak%C3%A7urao%C4%9Flu_Yusuf_Bey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "wikibase_item": "Q735399"
+      },
+      "wikidata": {
+        "id": "Q735399",
+        "url": "https://www.wikidata.org/wiki/Q735399",
+        "label_tr": "Yusuf Akçura",
+        "label_en": "Yusuf Akçura",
+        "description_tr": "Türk tarihçi (1876 – 1935)",
+        "description_en": "Turkish historian and writer (1876–1935)",
+        "birth_year": 1876,
+        "death_year": 1935
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Yusuf Akçura",
+          "authors": [
+            "Orhan Çakmak"
+          ],
+          "first_publish_year": 2002,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23865233W"
+        },
+        {
+          "title": "Cumhuriyet döneminde Yusuf Akçura",
+          "authors": [
+            "Gürhan Kat"
+          ],
+          "first_publish_year": 2010,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL22607676W"
+        },
+        {
+          "title": "Üç Tarz-ı Siyaset",
+          "authors": [
+            "Yusuf Akçura"
+          ],
+          "first_publish_year": 2019,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26164563W"
+        },
+        {
+          "title": "Yusuf Akçura",
+          "authors": [
+            "Ahmet Temir"
+          ],
+          "first_publish_year": 1987,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL4611843W"
+        },
+        {
+          "title": "Yusuf Akcura'nin hayati",
+          "authors": [
+            "Muharrem Feyzi Togay"
+          ],
+          "first_publish_year": 1944,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL12114929W"
+        },
+        {
+          "title": "Aux origines du nationalisme turc",
+          "authors": [
+            "François Georgeon"
+          ],
+          "first_publish_year": 1980,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "fre",
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL3227992W"
+        },
+        {
+          "title": "Üç tarz-ı siyaset",
+          "authors": [
+            "Recep Duymaz"
+          ],
+          "first_publish_year": 1995,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL19422140W"
+        },
+        {
+          "title": "Yusuf Akçura Kemalizmin ideoloğu",
+          "authors": [
+            "Kemal Şenoğlu"
+          ],
+          "first_publish_year": 2009,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23336026W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "cemil-meric",
+      "ad": "Cemil Meriç",
+      "wikidata_id": "Q6061599",
+      "tr_wiki": {
+        "title": "Cemil Meriç",
+        "description": "Türk çevirmen ve yazar (1916 – 1987)",
+        "extract": "Hüseyin Cemil Meriç, Türk yazar, çevirmen, düşünür ve sosyolog.",
+        "url": "https://tr.wikipedia.org/wiki/Cemil_Meri%C3%A7",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/tr/f/f8/CemilMeric.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "wikibase_item": "Q6061599"
+      },
+      "en_wiki": {
+        "title": "Cemil Meriç",
+        "description": "Turkish author and translator",
+        "extract": "Hüseyin Cemil Meriç was a Turkish writer and translator who wrote various articles in social sciences and contributed to Turkish literature with his twelve books in the twentieth century.",
+        "url": "https://en.wikipedia.org/wiki/Cemil_Meri%C3%A7",
+        "thumbnail_url": "",
+        "wikibase_item": "Q6061599"
+      },
+      "wikidata": {
+        "id": "Q6061599",
+        "url": "https://www.wikidata.org/wiki/Q6061599",
+        "label_tr": "Cemil Meriç",
+        "label_en": "Cemil Meriç",
+        "description_tr": "Türk çevirmen ve yazar (1916 – 1987)",
+        "description_en": "Turkish writer (1916–1987)",
+        "birth_year": 1916,
+        "death_year": 1987
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Bu ülke",
+          "authors": [
+            "Cemil Meriç"
+          ],
+          "first_publish_year": 1974,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1614789W"
+        },
+        {
+          "title": "Babam Cemil Meric",
+          "authors": [
+            "Ümit Meric"
+          ],
+          "first_publish_year": 2021,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26269084W"
+        },
+        {
+          "title": "Jurnal",
+          "authors": [
+            "Cemil Meriç"
+          ],
+          "first_publish_year": 1992,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1614783W"
+        },
+        {
+          "title": "Kültürden irfana",
+          "authors": [
+            "Cemil Meriç"
+          ],
+          "first_publish_year": 1986,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL10940499W"
+        },
+        {
+          "title": "Bilinmeyen Yönleriyle Cemil Meric",
+          "authors": [
+            "Mehmet Çagatay Özdemir"
+          ],
+          "first_publish_year": 2018,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26159450W"
+        },
+        {
+          "title": "Doğu ve Batı karşısında Cemil Meriç",
+          "authors": [
+            "Ahmet Turan Alkan"
+          ],
+          "first_publish_year": 1993,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL2613459W"
+        },
+        {
+          "title": "Düşüncenin gökkuşağı Cemil Meriç",
+          "authors": [
+            "Mustafa Armağan"
+          ],
+          "first_publish_year": 2001,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL2333048W"
+        },
+        {
+          "title": "Cemil Meriç",
+          "authors": [
+            "Mehmet Tekin"
+          ],
+          "first_publish_year": 1991,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL19209410W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ahmet-hamdi-tanpinar",
+      "ad": "Ahmet Hamdi Tanpınar",
+      "wikidata_id": "Q401875",
+      "tr_wiki": {
+        "title": "Ahmet Hamdi Tanpınar",
+        "description": "Türk şair, romancı, deneme yazarı, edebiyat tarihçisi, siyasetçi",
+        "extract": "Ahmet Hamdi Tanpınar ; Türk şair, romancı, deneme yazarı, edebiyat tarihçisi, siyasetçi ve akademisyendir.",
+        "url": "https://tr.wikipedia.org/wiki/Ahmet_Hamdi_Tanp%C4%B1nar",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ahmet_hamdi_tanpinar.jpg/330px-Ahmet_hamdi_tanpinar.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q401875"
+      },
+      "en_wiki": {
+        "title": "Ahmet Hamdi Tanpınar",
+        "description": "Turkish poet, novelist, literary scholar and essayist (1901–1962)",
+        "extract": "Ahmet Hamdi Tanpınar was a Turkish poet, novelist, literary scholar and essayist, widely regarded as one of the most important representatives of modernism in Turkish literature. In addition to his literary and academic career, Tanpınar was also a member of the Turkish Parliament between 1944 and 1946.",
+        "url": "https://en.wikipedia.org/wiki/Ahmet_Hamdi_Tanp%C4%B1nar",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ahmet_hamdi_tanpinar.jpg/330px-Ahmet_hamdi_tanpinar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q401875"
+      },
+      "wikidata": {
+        "id": "Q401875",
+        "url": "https://www.wikidata.org/wiki/Q401875",
+        "label_tr": "Ahmet Hamdi Tanpınar",
+        "label_en": "Ahmet Hamdi Tanpınar",
+        "description_tr": "Türk şair, romancı, deneme yazarı, edebiyat tarihçisi, siyasetçi",
+        "description_en": "Turkish poet, novelist, literary scholar and essayist (1901–1962)",
+        "birth_year": 1901,
+        "death_year": 1962
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Saatleri ayarlama enstitüsü",
+          "authors": [
+            "Ahmet Hamdi Tanpınar"
+          ],
+          "first_publish_year": 1961,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1018987W"
+        },
+        {
+          "title": "Ahmet Hamdi Tanpınar",
+          "authors": [
+            "Ahmet Hamdi Tanpınar"
+          ],
+          "first_publish_year": 1992,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1018993W"
+        },
+        {
+          "title": "Ahmet Hamdi Tanpinar (Secmeler)",
+          "authors": [
+            "Ahmet Hamdi Tanpinar"
+          ],
+          "first_publish_year": 1992,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL8911542W"
+        },
+        {
+          "title": "Huzur",
+          "authors": [
+            "Ahmet Hamdi Tanpınar"
+          ],
+          "first_publish_year": 1949,
+          "edition_count": 3,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1018994W"
+        },
+        {
+          "title": "Mind at Peace",
+          "authors": [
+            "Ahmet Hamdi Tanpinar"
+          ],
+          "first_publish_year": 2007,
+          "edition_count": 4,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL8911551W"
+        },
+        {
+          "title": "Huzur",
+          "authors": [
+            "Ahmet Hamdi Tanpinar"
+          ],
+          "first_publish_year": 1986,
+          "edition_count": 3,
+          "publishers": [],
+          "languages": [
+            "tur",
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL8911550W"
+        },
+        {
+          "title": "SAATLERİ AYARLAMA ENSTITUSU",
+          "authors": [
+            "AHMET HAMDI TANPINAR"
+          ],
+          "first_publish_year": 1987,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL26405671W"
+        },
+        {
+          "title": "The time regulation institute",
+          "authors": [
+            "Ahmet Hamdi Tanpınar"
+          ],
+          "first_publish_year": 2013,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL19704278W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ziya-gokalp",
+      "ad": "Ziya Gökalp",
+      "wikidata_id": "Q83275",
+      "tr_wiki": {
+        "title": "Ziya Gökalp",
+        "description": "Türk toplum bilimci ve yazar (1876–1924)",
+        "extract": "Ziya Gökalp, Türk yazar, sosyolog, şair ve siyasetçidir. Meclis-i Mebûsan'da ve Türkiye Büyük Millet Meclisinde milletvekilliği yapmıştır. \"Türkçülüğün babası\" olarak da anılır.",
+        "url": "https://tr.wikipedia.org/wiki/Ziya_G%C3%B6kalp",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ziya_G%C3%B6kalp-1.jpg/330px-Ziya_G%C3%B6kalp-1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q83275"
+      },
+      "en_wiki": {
+        "title": "Ziya Gökalp",
+        "description": "Turkish writer and journalist (1876–1924)",
+        "extract": "Mehmet Ziya Gökalp was a Turkish sociologist, writer, poet, and politician, considered the father of Turkish nationalism and the chief ideologist of Mustafa Kemal Atatürk. After the 1908 Young Turk Revolution that reinstated constitutionalism in the Ottoman Empire, he adopted the pen name Gökalp, which he retained for the rest of his life. As a sociologist, Ziya Gökalp was influential in the rejection of Islamism, pan-Islamism, and Ottomanism as ideological, cultural, and sociological identifiers. In a 1936 publication, sociologist Niyazi Berkes described Gökalp as \"the real founder of Turkish sociology, since he was not a mere translator or…",
+        "url": "https://en.wikipedia.org/wiki/Ziya_G%C3%B6kalp",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ziya_G%C3%B6kalp-1.jpg/330px-Ziya_G%C3%B6kalp-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q83275"
+      },
+      "wikidata": {
+        "id": "Q83275",
+        "url": "https://www.wikidata.org/wiki/Q83275",
+        "label_tr": "Ziya Gökalp",
+        "label_en": "Ziya Gökalp",
+        "description_tr": "Türk toplum bilimci ve yazar (1876–1924)",
+        "description_en": "Turkish sociologist and writer (1876–1924)",
+        "birth_year": 1876,
+        "death_year": 1924
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Türkçülüğün esasları",
+          "authors": [
+            "Ziya Gökalp"
+          ],
+          "first_publish_year": 1950,
+          "edition_count": 4,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1400285W"
+        },
+        {
+          "title": "Türkcülügün Esaslari",
+          "authors": [
+            "Ziya Gökalp"
+          ],
+          "first_publish_year": 2015,
+          "edition_count": 6,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL20784416W"
+        },
+        {
+          "title": "Ziya Gökalp",
+          "authors": [
+            "Ziya Gökalp"
+          ],
+          "first_publish_year": 1955,
+          "edition_count": 3,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL33514851W"
+        },
+        {
+          "title": "Ziya Gökalp",
+          "authors": [
+            "Korkut Tuna",
+            "İsmail Coşkun"
+          ],
+          "first_publish_year": 2011,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL32159364W"
+        },
+        {
+          "title": "Türk milliyetçiliğinin doğuşu ve Ziya Gökalp",
+          "authors": [
+            "Nevzat Kösoğlu"
+          ],
+          "first_publish_year": 2005,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL12702269W"
+        },
+        {
+          "title": "Ziya Gökalp",
+          "authors": [
+            "Ziya Gökalp"
+          ],
+          "first_publish_year": 1955,
+          "edition_count": 3,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1400286W"
+        },
+        {
+          "title": "Ziya Gökalp",
+          "authors": [
+            "Edebiyat Yayinevi"
+          ],
+          "first_publish_year": 1968,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL12168506W"
+        },
+        {
+          "title": "Ziya Gökalp",
+          "authors": [
+            "Hasan Tuncay"
+          ],
+          "first_publish_year": 1974,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL6412875W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "mumtaz-turhan",
+      "ad": "Mümtaz Turhan",
+      "wikidata_id": "Q6103180",
+      "tr_wiki": {
+        "title": "Mümtaz Turhan",
+        "description": "Türk sosyal psikolog (1908 – 1969)",
+        "extract": "Mümtaz Turhan,, Türk sosyal psikolog ve akademisyendir.",
+        "url": "https://tr.wikipedia.org/wiki/M%C3%BCmtaz_Turhan",
+        "thumbnail_url": "",
+        "wikibase_item": "Q6103180"
+      },
+      "en_wiki": {},
+      "wikidata": {
+        "id": "Q6103180",
+        "url": "https://www.wikidata.org/wiki/Q6103180",
+        "label_tr": "Mümtaz Turhan",
+        "label_en": "Mümtaz Turhan",
+        "description_tr": "Türk sosyal psikolog (1908 – 1969)",
+        "description_en": "Turkish psychologist (1908–1969)",
+        "birth_year": 1908,
+        "death_year": 1969
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Mümtaz Turhan",
+          "authors": [
+            "Yılmaz Özakpınar"
+          ],
+          "first_publish_year": 2002,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23865232W"
+        },
+        {
+          "title": "Türk milliyetçiliğinin büyük önderlerinden Prof. Dr. Mümtaz Turhan",
+          "authors": [
+            "Hasan Küçük"
+          ],
+          "first_publish_year": 1977,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL11962602W"
+        },
+        {
+          "title": "Mümtaz Turhan Bütün Eserleri",
+          "authors": [
+            "Mümtaz Turhan"
+          ],
+          "first_publish_year": 2019,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL26214475W"
+        },
+        {
+          "title": "Prof. Dr. Mümtaz Turhan",
+          "authors": [
+            "Selami Sönmez"
+          ],
+          "first_publish_year": 2015,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL32681633W"
+        },
+        {
+          "title": "Prof. Mümtaz Turhan'ın bütün eserleri",
+          "authors": [
+            "Mümtaz Turhan"
+          ],
+          "first_publish_year": 1980,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL4881598W"
+        },
+        {
+          "title": "Mümtaz Turhan ve batılılaşma meselesi",
+          "authors": [
+            "Yılmaz Özakpınar"
+          ],
+          "first_publish_year": 1995,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL2613287W"
+        },
+        {
+          "title": "Mümtaz Turhan ve batılılaşma meselesi",
+          "authors": [
+            "Yılmaz Özakpınar"
+          ],
+          "first_publish_year": 1995,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL38479841W"
+        },
+        {
+          "title": "Üniversite problemi",
+          "authors": [
+            "Mümtaz Turhan"
+          ],
+          "first_publish_year": 1967,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL10965693W"
+        }
+      ],
+      "warnings": [
+        "en_wiki: HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "id": "serif-mardin",
+      "ad": "Şerif Mardin",
+      "wikidata_id": "Q8082494",
+      "tr_wiki": {
+        "title": "Şerif Mardin",
+        "description": "Türk sosyal bilimci, yazar, öğretim üyesi",
+        "extract": "Şerif Mardin, Türk sosyolog ve siyaset bilimcisiydi.",
+        "url": "https://tr.wikipedia.org/wiki/%C5%9Eerif_Mardin",
+        "thumbnail_url": "",
+        "wikibase_item": "Q8082494"
+      },
+      "en_wiki": {
+        "title": "Şerif Mardin",
+        "description": "Turkish academic and sociologist (1927–2017)",
+        "extract": "Şerif Mardin was a prominent Turkish sociologist, political scientist, academic and thinker. In a 2008 publication, he was referred to as the \"doyen of Turkish sociology.\"",
+        "url": "https://en.wikipedia.org/wiki/%C5%9Eerif_Mardin",
+        "thumbnail_url": "",
+        "wikibase_item": "Q8082494"
+      },
+      "wikidata": {
+        "id": "Q8082494",
+        "url": "https://www.wikidata.org/wiki/Q8082494",
+        "label_tr": "Şerif Mardin",
+        "label_en": "Şerif Mardin",
+        "description_tr": "Türk sosyal bilimci, yazar, öğretim üyesi",
+        "description_en": "Turkish sociologist (1927–2017)",
+        "birth_year": 1927,
+        "death_year": 2017
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "The Genesis of Young Ottoman Thought",
+          "authors": [
+            "Serif Mardin"
+          ],
+          "first_publish_year": 1962,
+          "edition_count": 7,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL8512765W"
+        },
+        {
+          "title": "Oryantalizm-oksidentalizm ve Şerif Mardin",
+          "authors": [
+            "Alim Arlı"
+          ],
+          "first_publish_year": 2004,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL13265597W"
+        },
+        {
+          "title": "Religion, society, and modernity in Turkey",
+          "authors": [
+            "Şerif Mardin",
+            "Şerif Mardin"
+          ],
+          "first_publish_year": 1999,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL10368938W"
+        },
+        {
+          "title": "Türk modernleşmesi",
+          "authors": [
+            "Şerif Mardin"
+          ],
+          "first_publish_year": 1991,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL18947251W"
+        },
+        {
+          "title": "Şerif Mardin'e armağan",
+          "authors": [
+            "Ahmet F. Öncü"
+          ],
+          "first_publish_year": 2005,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23975114W"
+        },
+        {
+          "title": "Siyasal ve sosyal bilimler",
+          "authors": [
+            "Şerif Mardin"
+          ],
+          "first_publish_year": 1900,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL19388437W"
+        },
+        {
+          "title": "The genesis of young Ottoman thought",
+          "authors": [
+            "Şerif Mardin"
+          ],
+          "first_publish_year": 1962,
+          "edition_count": 3,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL41535W"
+        },
+        {
+          "title": "Yeni Osmanlı Düşüncesinin Doğuşu",
+          "authors": [
+            "Serif Mardin"
+          ],
+          "first_publish_year": 2004,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26369357W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "mehmet-akif-ersoy",
+      "ad": "Mehmet Akif Ersoy",
+      "wikidata_id": "Q316443",
+      "tr_wiki": {
+        "title": "Mehmet Âkif Ersoy",
+        "description": "Yazar",
+        "extract": "Mehmed Ragîf, daha sonra Mehmet Âkif Ersoy ; Türk şair, veteriner hekim, öğretmen ve siyasetçidir. Mehmet Âkif Ersoy, Türkiye Cumhuriyeti ve Kuzey Kıbrıs Türk Cumhuriyeti'nin (KKTC) ulusal marşı olan İstiklâl Marşı'nın yazarıdır.",
+        "url": "https://tr.wikipedia.org/wiki/Mehmet_%C3%82kif_Ersoy",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mehmet_%C3%82kif_Ersoy.png/330px-Mehmet_%C3%82kif_Ersoy.png?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q316443"
+      },
+      "en_wiki": {
+        "title": "Mehmet Akif Ersoy",
+        "description": "Turkish poet, writer, academic, politician (1873–1936)",
+        "extract": "Mehmet Akif Ersoy was a Turkish poet, writer, academic, politician, and the author of the Turkish National Anthem. Widely regarded as one of the premiere literary minds of his time, Ersoy is noted for his command of the Turkish language, as well as his patriotism and role in the Turkish War of Independence.",
+        "url": "https://en.wikipedia.org/wiki/Mehmet_Akif_Ersoy",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Mehmet_akif.jpg/330px-Mehmet_akif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q316443"
+      },
+      "wikidata": {
+        "id": "Q316443",
+        "url": "https://www.wikidata.org/wiki/Q316443",
+        "label_tr": "Mehmet Âkif Ersoy",
+        "label_en": "Mehmet Akif Ersoy",
+        "description_tr": "Yazar",
+        "description_en": "Turkish poet and writer (1873–1936)",
+        "birth_year": 1873,
+        "death_year": 1936
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Safahat",
+          "authors": [
+            "Mehmet Akif Ersoy"
+          ],
+          "first_publish_year": 1989,
+          "edition_count": 13,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL15773867W"
+        },
+        {
+          "title": "Ölümünün 50. yılında Mehmet Âkif Ersoy",
+          "authors": [
+            "Mehmet Âkif"
+          ],
+          "first_publish_year": 1986,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23028845W"
+        },
+        {
+          "title": "Mehmet Akif Ersoy",
+          "authors": [
+            "R. Ihsan Eliacik"
+          ],
+          "first_publish_year": 2015,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26407886W"
+        },
+        {
+          "title": "Mehmet Akif Ersoy",
+          "authors": [
+            "Akif Inan"
+          ],
+          "first_publish_year": 2021,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26223144W"
+        },
+        {
+          "title": "Ölümünün 50. yılında Mehmet Âkif Ersoy",
+          "authors": [],
+          "first_publish_year": 1986,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL38798267W"
+        },
+        {
+          "title": "Mehmet Âkif Ersoy",
+          "authors": [
+            "MITHAT CEMAL KUNTAY."
+          ],
+          "first_publish_year": 2018,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26159066W"
+        },
+        {
+          "title": "Mebus ve şair Mehmet Âkif Ersoy",
+          "authors": [
+            "Ömer Faruk Şerifoğlu"
+          ],
+          "first_publish_year": 2021,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL32066508W"
+        },
+        {
+          "title": "Aile Albümünden fotoğraflarla Mehmet Âkif Ersoy",
+          "authors": [
+            "Yusuf Çağlar"
+          ],
+          "first_publish_year": 2010,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL22409644W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "said-nursi",
+      "ad": "Bediüzzaman Said Nursi",
+      "wikidata_id": "Q198770",
+      "tr_wiki": {
+        "title": "Said Nursî",
+        "description": "Kürt asıllı Türk İslam âlimi (1877–1960)",
+        "extract": "Sait Okur, bilinen adıyla Said Nursî, Kürt asıllı Osmanlı ve sonradan Türk İslam âlimi, müfessir ve yazar. Dârü'l-Hikmeti'l-İslâmiye azalığı, Birinci Dünya Savaşı'nın Kafkasya Cephesi'nde milis alay kumandanlığı yapmıştır. İslam üzerine yazılmış ve 300 kadar ayeti tefsir eden Risale-i Nur isimli 50'den fazla dile çevrilen külliyatın yazarıdır.",
+        "url": "https://tr.wikipedia.org/wiki/Said_Nurs%C3%AE",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Said_Nursi_passport_photo_1918.jpg/330px-Said_Nursi_passport_photo_1918.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q198770"
+      },
+      "en_wiki": {
+        "title": "Said Nursi",
+        "description": "Kurdish scholar of Islam (1877–1960)",
+        "extract": "Said Nursi, known also as Said-i Kurdî, was a Kurdish scholar of Islam from Turkey who wrote the Risale-i Nur Collection, a body of Qur'anic commentary exceeding six thousand pages. His focus was on a revival of personal Islamic faith \"through study, self-reform and service of others\".",
+        "url": "https://en.wikipedia.org/wiki/Said_Nursi",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Said_Nursi_passport_photo_1918.jpg/330px-Said_Nursi_passport_photo_1918.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q198770"
+      },
+      "wikidata": {
+        "id": "Q198770",
+        "url": "https://www.wikidata.org/wiki/Q198770",
+        "label_tr": "Said Nursi",
+        "label_en": "Said Nursî",
+        "description_tr": "Kürt asıllı Türk İslam âlimi (1877–1960)",
+        "description_en": "Turkish Sunni Muslim theologian of Kurdish origin (1876-1960)",
+        "birth_year": 1877,
+        "death_year": 1960
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Risale-i nur",
+          "authors": [
+            "Said Nursî"
+          ],
+          "first_publish_year": 1978,
+          "edition_count": 13,
+          "publishers": [],
+          "languages": [
+            "tur",
+            "eng",
+            "kur",
+            "ara"
+          ],
+          "url": "https://openlibrary.org/works/OL1021343W"
+        },
+        {
+          "title": "Said Nursi",
+          "authors": [
+            "C. Turner"
+          ],
+          "first_publish_year": 2009,
+          "edition_count": 4,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL2517631W"
+        },
+        {
+          "title": "Bediüzzaman Said Nursi",
+          "authors": [
+            "Yavuz Bahadıroğlu"
+          ],
+          "first_publish_year": 1988,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL3874592W"
+        },
+        {
+          "title": "Introduction to Said Nursi",
+          "authors": [
+            "Ian S. Markham",
+            "Suendam Birinci Pirim"
+          ],
+          "first_publish_year": 2016,
+          "edition_count": 4,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL25190834W"
+        },
+        {
+          "title": "Gençlik rehberi",
+          "authors": [
+            "Said Nursi"
+          ],
+          "first_publish_year": 2006,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL26175618W"
+        },
+        {
+          "title": "Mektûbat",
+          "authors": [
+            "Said Nursî"
+          ],
+          "first_publish_year": 1958,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1021334W"
+        },
+        {
+          "title": "Risale-i nur 1.0",
+          "authors": [
+            "Said Nursi"
+          ],
+          "first_publish_year": 2001,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL33085189W"
+        },
+        {
+          "title": "Bediüzzaman Said Nursi",
+          "authors": [
+            "Suat ; Ak",
+            "Necip Fazil Kisakürek"
+          ],
+          "first_publish_year": 2009,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26283869W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "erol-gungor",
+      "ad": "Erol Güngör",
+      "wikidata_id": "Q5992878",
+      "tr_wiki": {
+        "title": "Erol Güngör",
+        "description": "Wikimedia anlam ayrımı sayfası",
+        "extract": "",
+        "url": "https://tr.wikipedia.org/wiki/Erol_G%C3%BCng%C3%B6r",
+        "thumbnail_url": "",
+        "wikibase_item": "Q5992878"
+      },
+      "en_wiki": {
+        "title": "Erol Güngör",
+        "description": "Turkish social psychologist (1938–1983)",
+        "extract": "Erol Güngör was a Turkish social psychologist and writer. His work focused on the socially derived nature of language, morality, and values. Güngör wrote extensively on nationalism and culture at a time when Turkey was attempting to develop a national democratic identity.",
+        "url": "https://en.wikipedia.org/wiki/Erol_G%C3%BCng%C3%B6r",
+        "thumbnail_url": "",
+        "wikibase_item": "Q4116180"
+      },
+      "wikidata": {
+        "id": "Q5992878",
+        "url": "https://www.wikidata.org/wiki/Q5992878",
+        "label_tr": "Erol Güngör",
+        "label_en": "Erol Güngör",
+        "description_tr": "Wikimedia anlam ayrımı sayfası",
+        "description_en": "Wikimedia disambiguation page",
+        "birth_year": null,
+        "death_year": null
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Kültür ocağında bir mütefekkir",
+          "authors": [],
+          "first_publish_year": 2009,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23348321W"
+        },
+        {
+          "title": "Tarihte Türkler",
+          "authors": [
+            "Erol Güngör"
+          ],
+          "first_publish_year": 1988,
+          "edition_count": 4,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL10748724W"
+        },
+        {
+          "title": "Erol Güngör",
+          "authors": [
+            "Cafer Vayni"
+          ],
+          "first_publish_year": 2002,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23865208W"
+        },
+        {
+          "title": "Erol Güngör",
+          "authors": [
+            "Murat Yılmaz"
+          ],
+          "first_publish_year": 2006,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL40460493W"
+        },
+        {
+          "title": "Erol Güngör",
+          "authors": [
+            "Adil Çiftçi"
+          ],
+          "first_publish_year": 2018,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL32583114W"
+        },
+        {
+          "title": "Kültür Değişmesi ve Milliyetçilik",
+          "authors": [
+            "Erol Güngör"
+          ],
+          "first_publish_year": 1980,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL26244598W"
+        },
+        {
+          "title": "Prof. Dr. Erol Güngör'ün anısına armağan",
+          "authors": [
+            "Erol Güngör"
+          ],
+          "first_publish_year": 1998,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23737950W"
+        },
+        {
+          "title": "Bozkirin mefkuresi Erol Güngör",
+          "authors": [
+            "TAHSIN YAZGAN"
+          ],
+          "first_publish_year": 2018,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26214485W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "nurettin-topcu",
+      "ad": "Nurettin Topçu",
+      "wikidata_id": "Q6102024",
+      "tr_wiki": {
+        "title": "Nurettin Topçu",
+        "description": "Türk yazar ve filozof (1909 – 1975)",
+        "extract": "Nurettin Topçu, Türk yazar, akademisyen ve fikir insanıdır.",
+        "url": "https://tr.wikipedia.org/wiki/Nurettin_Top%C3%A7u",
+        "thumbnail_url": "",
+        "wikibase_item": "Q6102024"
+      },
+      "en_wiki": {},
+      "wikidata": {
+        "id": "Q6102024",
+        "url": "https://www.wikidata.org/wiki/Q6102024",
+        "label_tr": "Nurettin Topçu",
+        "label_en": "Nurettin Topçu",
+        "description_tr": "Türk yazar ve filozof (1909 – 1975)",
+        "description_en": "Turkish writer and philosopher (1909–1975)",
+        "birth_year": 1909,
+        "death_year": 1975
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "PSIKOLOJI",
+          "authors": [
+            "NURETTIN TOPCU"
+          ],
+          "first_publish_year": 2016,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26405538W"
+        },
+        {
+          "title": "Nurettin Topçu",
+          "authors": [
+            "İsmail Kara"
+          ],
+          "first_publish_year": 2009,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23351229W"
+        },
+        {
+          "title": "Nurettin Topçu",
+          "authors": [
+            "Hüseyin Karaman"
+          ],
+          "first_publish_year": 2010,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL22411435W"
+        },
+        {
+          "title": "VAR OLMAK",
+          "authors": [
+            "NURETTIN TOPCU"
+          ],
+          "first_publish_year": 2016,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26405660W"
+        },
+        {
+          "title": "Nurettin Topçu'da din felsefesi",
+          "authors": [
+            "Mustafa Kök"
+          ],
+          "first_publish_year": 1995,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL3734545W"
+        },
+        {
+          "title": "SOSYOLOJI",
+          "authors": [
+            "NURETTIN TOPCU"
+          ],
+          "first_publish_year": 2016,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26405650W"
+        },
+        {
+          "title": "Anadolu'dan Hatiralarla Nurettin Topcu'nun Mektuplari",
+          "authors": [
+            "M. Orhan Okay"
+          ],
+          "first_publish_year": 2015,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26246810W"
+        },
+        {
+          "title": "Conformisme et révolte",
+          "authors": [
+            "Nurettin Topçu"
+          ],
+          "first_publish_year": 1934,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "fre"
+          ],
+          "url": "https://openlibrary.org/works/OL3875286W"
+        }
+      ],
+      "warnings": [
+        "en_wiki: HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "id": "seyyid-ahmet-arvasi",
+      "ad": "Seyyid Ahmet Arvasi",
+      "wikidata_id": "Q4696149",
+      "tr_wiki": {
+        "title": "Seyyid Ahmet Arvâsî",
+        "description": "",
+        "extract": "Ahmet Arvasî, Türk milliyetçisi toplumbilimci, pedagog ve yazar. Türk-İslam Ülküsü ideolojisini desteklemesiyle bilinir.",
+        "url": "https://tr.wikipedia.org/wiki/Seyyid_Ahmet_Arv%C3%A2s%C3%AE",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/AhmetArvasi.jpg/330px-AhmetArvasi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q4696149"
+      },
+      "en_wiki": {
+        "title": "Ahmet Arvasi",
+        "description": "Turkish writer and philosopher",
+        "extract": "Ahmet Arvasi, commonly known as Seyyid Ahmet Arvasi, was a Turkish writer and philosopher of Kurdish origin. He is known for expounding upon the ideology of the \"Turkish-Islamic Synthesis Doctrine\" and its effect on Turkey. He was born in Doğubeyazıt district of Ağrı, Turkey. His family is from Van Province. His father Seyyid Abdulhakim Arvasi (1865–1943) was a Sunni Islamic scholar during the late Ottoman and early Republic periods of Turkey.",
+        "url": "https://en.wikipedia.org/wiki/Ahmet_Arvasi",
+        "thumbnail_url": "",
+        "wikibase_item": "Q4696149"
+      },
+      "wikidata": {
+        "id": "Q4696149",
+        "url": "https://www.wikidata.org/wiki/Q4696149",
+        "label_tr": "Ahmet Arvas",
+        "label_en": "Seyyid Ahmet Arvâsî",
+        "description_tr": "",
+        "description_en": "Turkish philosopher and writer (1932–1988)",
+        "birth_year": 1932,
+        "death_year": 1988
+      },
+      "openlibrary_count": 5,
+      "openlibrary_books": [
+        {
+          "title": "Seyyid Ahmet Arvasi",
+          "authors": [
+            "Hakkı Öznur"
+          ],
+          "first_publish_year": 2002,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23865234W"
+        },
+        {
+          "title": "Seyyid Ahmet Arvasi ve Temel Fikirleri",
+          "authors": [
+            "Oguzhan Cengiz"
+          ],
+          "first_publish_year": 2019,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26214342W"
+        },
+        {
+          "title": "Türk Islam Ülküsü 1",
+          "authors": [
+            "Seyyid Ahmet Arvasi"
+          ],
+          "first_publish_year": 2015,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26260280W"
+        },
+        {
+          "title": "Turk Islam Ulkusu <br> I - II - III Cilt Takim",
+          "authors": [
+            "Seyyid Ahmet Arvasi"
+          ],
+          "first_publish_year": 2013,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26230673W"
+        },
+        {
+          "title": "Seyyid Şefik Arvasi",
+          "authors": [
+            "Veysel Aydeniz"
+          ],
+          "first_publish_year": 2013,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL32865981W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "kemal-tahir",
+      "ad": "Kemal Tahir",
+      "wikidata_id": "Q3299081",
+      "tr_wiki": {
+        "title": "Kemal Tahir",
+        "description": "Türk roman yazarı ve senarist (1910 – 1973)",
+        "extract": "Kemal Tahir, asıl adıyla İsmail Kemalettin Demir, Türk romancı, yazar ve senaristtir.",
+        "url": "https://tr.wikipedia.org/wiki/Kemal_Tahir",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/tr/e/e1/Kemal_Tahir_portre.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "wikibase_item": "Q3299081"
+      },
+      "en_wiki": {
+        "title": "Kemal Tahir",
+        "description": "Turkish novelist and intellectual (1910-1973)",
+        "extract": "Kemal Tahir was a prominent Turkish novelist and intellectual. Tahir spent 13 years of his life imprisoned for political reasons and wrote some of his best known novels during this time.",
+        "url": "https://en.wikipedia.org/wiki/Kemal_Tahir",
+        "thumbnail_url": "",
+        "wikibase_item": "Q3299081"
+      },
+      "wikidata": {
+        "id": "Q3299081",
+        "url": "https://www.wikidata.org/wiki/Q3299081",
+        "label_tr": "Kemal Tahir",
+        "label_en": "Kemal Tahir",
+        "description_tr": "Türk roman yazarı ve senarist (1910 – 1973)",
+        "description_en": "Turkish novelist (1910–1973)",
+        "birth_year": 1910,
+        "death_year": 1973
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Kemal Tahir'e mapusaneden mektuplar",
+          "authors": [
+            "Na z♯łm Hikmet",
+            "Nâzım Hikmet"
+          ],
+          "first_publish_year": 1968,
+          "edition_count": 4,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL11061375W"
+        },
+        {
+          "title": "Kurt kanunu",
+          "authors": [
+            "Kemal Tahir"
+          ],
+          "first_publish_year": 1969,
+          "edition_count": 3,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL10641810W"
+        },
+        {
+          "title": "Kurt kanunu",
+          "authors": [
+            "Kemal Tahir"
+          ],
+          "first_publish_year": 1969,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL27275691W"
+        },
+        {
+          "title": "Devlet ana",
+          "authors": [
+            "Kemal Tahir"
+          ],
+          "first_publish_year": 1967,
+          "edition_count": 3,
+          "publishers": [],
+          "languages": [
+            "eng",
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL10641808W"
+        },
+        {
+          "title": "Kemal Tahir'den Fatma İrfan'a mektuplar",
+          "authors": [
+            "Kemal Tahir"
+          ],
+          "first_publish_year": 1979,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1018408W"
+        },
+        {
+          "title": "Gerçeğin değişkenliği Kemal Tahir",
+          "authors": [
+            "Halit Refiğ"
+          ],
+          "first_publish_year": 2000,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL4691520W"
+        },
+        {
+          "title": "Kurt Kanunu",
+          "authors": [
+            "Kemal Tahir"
+          ],
+          "first_publish_year": 2019,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26371478W"
+        },
+        {
+          "title": "Kemal Tahir kaynakçası",
+          "authors": [
+            "İskender.* Özsoy"
+          ],
+          "first_publish_year": 1979,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL10988597W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "sabri-ulgener",
+      "ad": "Sabri F. Ülgener",
+      "wikidata_id": "Q6068088",
+      "tr_wiki": {
+        "title": "Sabri Ülgener",
+        "description": "Türk ekonomist ve sosyolog (1911 – 1983)",
+        "extract": "Sabri Fehmi Ülgener, Türk iktisat profesörü ve toplum bilimci.",
+        "url": "https://tr.wikipedia.org/wiki/Sabri_%C3%9Clgener",
+        "thumbnail_url": "",
+        "wikibase_item": "Q6068088"
+      },
+      "en_wiki": {},
+      "wikidata": {
+        "id": "Q6068088",
+        "url": "https://www.wikidata.org/wiki/Q6068088",
+        "label_tr": "Sabri Fehmi Ülgener",
+        "label_en": "Sabri Ülgener",
+        "description_tr": "Türk ekonomist ve sosyolog (1911 – 1983)",
+        "description_en": "Turkish economist (1911–1983)",
+        "birth_year": 1911,
+        "death_year": 1983
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Sabri F. Ülgener",
+          "authors": [
+            "Orhan Çakmak"
+          ],
+          "first_publish_year": 2003,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL12997286W"
+        },
+        {
+          "title": "Sabri Fehmi Ulgener",
+          "authors": [
+            "Murat Yilmaz"
+          ],
+          "first_publish_year": 2010,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL29251697W"
+        },
+        {
+          "title": "Sabri F. Ülgener",
+          "authors": [
+            "Ahmed Güner Sayar"
+          ],
+          "first_publish_year": 1998,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL2333109W"
+        },
+        {
+          "title": "Prof. Dr. Sabri F. Ülgener'e armağan",
+          "authors": [
+            "İstanbul Üniversitesi. İktisat Fakültesi",
+            "İktisat Fakültesi Mecmuası"
+          ],
+          "first_publish_year": 1987,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL45349003W"
+        },
+        {
+          "title": "Sabri F. Ülgener'de zihniyet analizi",
+          "authors": [
+            "Ahmet Özkiraz"
+          ],
+          "first_publish_year": 2000,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL5937471W"
+        },
+        {
+          "title": "Ülgener yazıları",
+          "authors": [
+            "Ahmed Güner Sayar"
+          ],
+          "first_publish_year": 2006,
+          "edition_count": 3,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL18648060W"
+        },
+        {
+          "title": "Makaleler",
+          "authors": [
+            "Sabri F. Ülgener"
+          ],
+          "first_publish_year": 2006,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL18684868W"
+        },
+        {
+          "title": "Bir Iktisatcinin Entellektuel Portresi",
+          "authors": [
+            "Sabri F. Ulgener"
+          ],
+          "first_publish_year": 2007,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26367816W"
+        }
+      ],
+      "warnings": [
+        "en_wiki: HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "id": "necip-fazil-kisakurek",
+      "ad": "Necip Fazıl Kısakürek",
+      "wikidata_id": "Q469840",
+      "tr_wiki": {
+        "title": "Necip Fazıl Kısakürek",
+        "description": "Türk şair ve yazar (1904–1983)",
+        "extract": "Necip Fazıl Kısakürek, gerçek adıyla Ahmet Necip Kısakürek, Türk şair, yazar ve düşünürdür. İlk şiirlerinde bireysel bunalımlar, metafizik sorgulamalar ve şehir yalnızlığı gibi temaları işlemiş, 1934 yılında tasavvufla tanıştıktan sonra düşünsel bir dönüşüm yaşayarak eserlerinde İslami ve mistik konulara ağırlık vermeye başlamıştır. Bu süreçte \"Büyük Doğu\" adını verdiği bir düşünce hareketi geliştirmiş; edebi kimliği ile ideolojik yönelimini birleştirmiştir. Uzun yıllar çıkardığı Büyük Doğu dergisi, İslamcı ve muhafazakâr fikirlerin yayılmasında önemli bir platform olmuştur. Siyasi ve tarihî incelemelerinde resmî tarih tezine karşı çıkarak;…",
+        "url": "https://tr.wikipedia.org/wiki/Necip_Faz%C4%B1l_K%C4%B1sak%C3%BCrek",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Necip_Faz%C4%B1l_K%C4%B1sak%C3%BCrek_2014-05-04_10-06_%28cropped%29.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "wikibase_item": "Q469840"
+      },
+      "en_wiki": {
+        "title": "Necip Fazıl Kısakürek",
+        "description": "Turkish poet, novelist, playwright, Islamist ideologue (1904–1983)",
+        "extract": "Ahmet Necip Fazıl Kısakürek was a Turkish poet, novelist, playwright, Islamist ideologue, and conspiracy theorist. He is also known simply by his initials NFK. He was noticed by the French philosopher Henri Bergson, who later became his teacher.",
+        "url": "https://en.wikipedia.org/wiki/Necip_Faz%C4%B1l_K%C4%B1sak%C3%BCrek",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Necip_Faz%C4%B1l_K%C4%B1sak%C3%BCrek_2014-05-04_10-06_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "wikibase_item": "Q469840"
+      },
+      "wikidata": {
+        "id": "Q469840",
+        "url": "https://www.wikidata.org/wiki/Q469840",
+        "label_tr": "Necip Fazıl Kısakürek",
+        "label_en": "Necip Fazıl Kısakürek",
+        "description_tr": "Türk şair ve yazar (1904–1983)",
+        "description_en": "Turkish novelist, playwright, and Islamist conspiracy theorist (1904–1983)",
+        "birth_year": 1904,
+        "death_year": 1983
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Necip Fazıl Kısakürek",
+          "authors": [
+            "Necip Fâzıl Kısakürek"
+          ],
+          "first_publish_year": 1993,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1614560W"
+        },
+        {
+          "title": "Ben terkisinde Necip Fazıl Kısakürek",
+          "authors": [
+            "Mustafa Durak"
+          ],
+          "first_publish_year": 2007,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL24119237W"
+        },
+        {
+          "title": "Necip Fazil Kisakürek",
+          "authors": [
+            "Ali Haydar Haksal"
+          ],
+          "first_publish_year": 2016,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26223047W"
+        },
+        {
+          "title": "O ve ben",
+          "authors": [
+            "Necip Fâzıl Kısakürek"
+          ],
+          "first_publish_year": 1974,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1614561W"
+        },
+        {
+          "title": "Necip Fazıl Kısakürek",
+          "authors": [
+            "Lütfü Şehsuvaroğlu"
+          ],
+          "first_publish_year": 2003,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23865209W"
+        },
+        {
+          "title": "Necip Fazıl",
+          "authors": [
+            "Ali Haydar Haksal"
+          ],
+          "first_publish_year": 2007,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL13774831W"
+        },
+        {
+          "title": "Mumin Kafir",
+          "authors": [
+            "Necip Fazıl Kısakürek"
+          ],
+          "first_publish_year": 2017,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26281603W"
+        },
+        {
+          "title": "Kafa Kâğıdı",
+          "authors": [
+            "Necip Fâzıl Kısakürek"
+          ],
+          "first_publish_year": 1984,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1614559W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "sezai-karakoc",
+      "ad": "Sezai Karakoç",
+      "wikidata_id": "Q1395090",
+      "tr_wiki": {
+        "title": "Sezai Karakoç",
+        "description": "Türk şair (1933–2021)",
+        "extract": "Ahmet Sezai Karakoç, Türk şair, yazar, düşünür ve siyasetçi.",
+        "url": "https://tr.wikipedia.org/wiki/Sezai_Karako%C3%A7",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/tr/d/d4/Sezai_Karako%C3%A7.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "wikibase_item": "Q1395090"
+      },
+      "en_wiki": {
+        "title": "Sezai Karakoç",
+        "description": "Turkish poet (1933–2021)",
+        "extract": "Ahmet Sezai Karakoç was a Turkish writer, thinker, community leader, and poet.",
+        "url": "https://en.wikipedia.org/wiki/Sezai_Karako%C3%A7",
+        "thumbnail_url": "",
+        "wikibase_item": "Q1395090"
+      },
+      "wikidata": {
+        "id": "Q1395090",
+        "url": "https://www.wikidata.org/wiki/Q1395090",
+        "label_tr": "Sezai Karakoç",
+        "label_en": "Sezai Karakoç",
+        "description_tr": "Türk şair (1933–2021)",
+        "description_en": "Turkish poet (1933–2021)",
+        "birth_year": 1933,
+        "death_year": 2021
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "İslam'ın Dirilişi",
+          "authors": [
+            "Sezai Karakoç"
+          ],
+          "first_publish_year": 2019,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26270155W"
+        },
+        {
+          "title": "Sezai Karakoç",
+          "authors": [
+            "Mahfuz Zariç"
+          ],
+          "first_publish_year": 2019,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL32606831W"
+        },
+        {
+          "title": "Dirilis Neslinin Amentusu",
+          "authors": [
+            "Sezai Karakoc"
+          ],
+          "first_publish_year": 2014,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26270150W"
+        },
+        {
+          "title": "Sanat ve düşünce dünyasında Sezai Karakoç",
+          "authors": [
+            "Şakir Diclehan"
+          ],
+          "first_publish_year": 1980,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL32692360W"
+        },
+        {
+          "title": "İnsanlığın dirilişi",
+          "authors": [
+            "Sezai Karakoç"
+          ],
+          "first_publish_year": 1977,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL3079259W"
+        },
+        {
+          "title": "Sezai Karakoç şiirinde metafizik vurgu",
+          "authors": [
+            "Münire Kevser Baş"
+          ],
+          "first_publish_year": 2011,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23239867W"
+        },
+        {
+          "title": "Sezai Karakoç",
+          "authors": [
+            "Ali Haydar Haksal"
+          ],
+          "first_publish_year": 2015,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL32684038W"
+        },
+        {
+          "title": "Sezai Karakoç eleğimsağmalarda gökanıtı",
+          "authors": [
+            "Ali Haydar Haksal"
+          ],
+          "first_publish_year": 2007,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL13774832W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "yahya-kemal-beyatli",
+      "ad": "Yahya Kemal Beyatlı",
+      "wikidata_id": "Q607246",
+      "tr_wiki": {
+        "title": "Yahya Kemal Beyatlı",
+        "description": "Türk siyasetçi, diplomat ve yazar (1884 – 1958)",
+        "extract": "Yahya Kemal Beyatlı, doğum adıyla Ahmed Agâh, Türk şair, mütefekkir, yazar, siyasetçi ve diplomattır.",
+        "url": "https://tr.wikipedia.org/wiki/Yahya_Kemal_Beyatl%C4%B1",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Yahya_Kemal_Bey.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "wikibase_item": "Q607246"
+      },
+      "en_wiki": {
+        "title": "Yahya Kemal Beyatlı",
+        "description": "Turkish poet, author, politician and diplomat (1884-1958)",
+        "extract": "Yahya Kemal Beyatlı, known by the pen name Yahya Kemal, was a Turkish poet, author, politician and diplomat.",
+        "url": "https://en.wikipedia.org/wiki/Yahya_Kemal_Beyatl%C4%B1",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Yahya_Kemal_%28Beyatl%C4%B1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "wikibase_item": "Q607246"
+      },
+      "wikidata": {
+        "id": "Q607246",
+        "url": "https://www.wikidata.org/wiki/Q607246",
+        "label_tr": "Yahya Kemal Beyatlı",
+        "label_en": "Yahya Kemal Beyatlı",
+        "description_tr": "Türk siyasetçi, diplomat ve yazar (1884 – 1958)",
+        "description_en": "Turkish statesperson (1884–1958)",
+        "birth_year": 1884,
+        "death_year": 1958
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Yahya Kemal Beyatlı",
+          "authors": [
+            "Muzaffer Uyguner"
+          ],
+          "first_publish_year": 1964,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL33514937W"
+        },
+        {
+          "title": "Ölümünün yirmibeşinci yılında Yahya Kemâl Beyatlı",
+          "authors": [
+            "Yahya Kemal",
+            "Şükrü Elçin",
+            "Muhtar Tevfikoğlu",
+            "Sadık K. Tural"
+          ],
+          "first_publish_year": 1983,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL22959074W"
+        },
+        {
+          "title": "Yahya Kemal Beyatli",
+          "authors": [
+            "Muzaffer Uyguner"
+          ],
+          "first_publish_year": 1964,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL3641344W"
+        },
+        {
+          "title": "Yahya Kemal Beyatlı",
+          "authors": [
+            "Kemal Bek"
+          ],
+          "first_publish_year": 2001,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL5983296W"
+        },
+        {
+          "title": "Yahya Kemal Beyatlı",
+          "authors": [
+            "Kâzım Yetiş"
+          ],
+          "first_publish_year": 2007,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL37246043W"
+        },
+        {
+          "title": "Yahya Kemal Beyatlı",
+          "authors": [
+            "Sermet Sami Uysal"
+          ],
+          "first_publish_year": 2004,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1019372W"
+        },
+        {
+          "title": "Doğumunun 100. yılında Yahya Kemal Beyatlı",
+          "authors": [],
+          "first_publish_year": 1984,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL38805276W"
+        },
+        {
+          "title": "Doğumunun yüzüncü yılında Yahya Kemal Beyatlı",
+          "authors": [
+            "Yahya Kemal"
+          ],
+          "first_publish_year": 1994,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23571881W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "turgut-cansever",
+      "ad": "Turgut Cansever",
+      "wikidata_id": "Q6028416",
+      "tr_wiki": {
+        "title": "Turgut Cansever",
+        "description": "Türk mimar (1920 – 2009)",
+        "extract": "Turgut Cansever, Türk mimar, şehir plancısı, düşünür. Dünyada üç kez Ağa Han Mimarlık Ödülü almış tek mimardır. \"Bilge Mimar\" da olarak anılır. Kent, imar, koruma alanlarında pek çok görev almış, Beyazıt Meydanı'nı tasarlamıştır. Türkiye'deki ilk sanat tarihi doktora tezinin sahibidir.",
+        "url": "https://tr.wikipedia.org/wiki/Turgut_Cansever",
+        "thumbnail_url": "",
+        "wikibase_item": "Q6028416"
+      },
+      "en_wiki": {
+        "title": "Turgut Cansever",
+        "description": "Turkish architect and city planner",
+        "extract": "Turgut Cansever was a prominent Turkish architect and city planner. He is the only architect to win the Aga Khan Award for Architecture three times. He is known as \"the wise architect.\" He played a significant role in urban planning, zoning, and protected area projects across various towns. He is credited with designing Beyazıt Square and authored the first doctoral thesis on art history in Turkey.",
+        "url": "https://en.wikipedia.org/wiki/Turgut_Cansever",
+        "thumbnail_url": "",
+        "wikibase_item": "Q6028416"
+      },
+      "wikidata": {
+        "id": "Q6028416",
+        "url": "https://www.wikidata.org/wiki/Q6028416",
+        "label_tr": "Turgut Cansever",
+        "label_en": "Turgut Cansever",
+        "description_tr": "Türk mimar (1920 – 2009)",
+        "description_en": "Turkish architect (1921–2009)",
+        "birth_year": 1921,
+        "death_year": 2009
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Sonsuz mekânın peşinde",
+          "authors": [
+            "Turgut Cansever"
+          ],
+          "first_publish_year": 2010,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL16768160W"
+        },
+        {
+          "title": "Turgut Cansever",
+          "authors": [
+            "Garanti Galeri"
+          ],
+          "first_publish_year": 2008,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL24147895W"
+        },
+        {
+          "title": "Turgut Cansever",
+          "authors": [
+            "Ugur Tanyeli"
+          ],
+          "first_publish_year": 2010,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL26375325W"
+        },
+        {
+          "title": "Turgut Cansever",
+          "authors": [
+            "Uğur Tanyeli"
+          ],
+          "first_publish_year": 2007,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL18816816W"
+        },
+        {
+          "title": "Mimar Sinan",
+          "authors": [
+            "Turgut Cansever"
+          ],
+          "first_publish_year": 2005,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1019889W"
+        },
+        {
+          "title": "Dünyayi Güzellestirmek - Turgut Cansever'le Konusmalar",
+          "authors": [
+            "Besir Ayvazoglu"
+          ],
+          "first_publish_year": 2020,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26242839W"
+        },
+        {
+          "title": "Ufkî Sehir - Turgut Cansever’in Izinde",
+          "authors": [
+            "Kolektif"
+          ],
+          "first_publish_year": 2016,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL26235150W"
+        },
+        {
+          "title": "İdrak ve inşa",
+          "authors": [
+            "Halil İbrahim Düzenli"
+          ],
+          "first_publish_year": 2009,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23348016W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "saban-teoman-durali",
+      "ad": "Şaban Teoman Duralı",
+      "wikidata_id": "Q6103543",
+      "tr_wiki": {
+        "title": "Teoman Duralı",
+        "description": "Türk filozof ve akademisyen (1947–2021)",
+        "extract": "Şaban Teoman Duralı, Türk filozof, mütefekkir ve akademisyendir. Felsefe tarihi, biyoloji felsefesi, dilbilim, siyaset felsefesi ve savaş felsefesi gibi alanlarda çok sayıda kitap ve makale yazmıştır. Erken Cumhuriyet döneminde seküler ve pozitivist temelli millî kimlik inşasına karşı eleştirel bir yaklaşım geliştiren önemli düşünürlerden biridir. İstanbul Üniversitesi'nde felsefe ve biyoloji eğitimi almıştır.",
+        "url": "https://tr.wikipedia.org/wiki/Teoman_Dural%C4%B1",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/tr/b/ba/Teoman_Dural%C4%B1.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "wikibase_item": "Q6103543"
+      },
+      "en_wiki": {
+        "title": "Teoman Duralı",
+        "description": "Turkish philosopher, thinker and academic (1947–2021)",
+        "extract": "Şaban Teoman Duralı was a Turkish philosopher, thinker and academic at the Department of Philosophy, Ibn Haldun University. He wrote many articles and books and was widely published in areas such as history of philosophy, history of biology, linguistics, political philosophy and the Philosophy of war.",
+        "url": "https://en.wikipedia.org/wiki/Teoman_Dural%C4%B1",
+        "thumbnail_url": "",
+        "wikibase_item": "Q6103543"
+      },
+      "wikidata": {
+        "id": "Q6103543",
+        "url": "https://www.wikidata.org/wiki/Q6103543",
+        "label_tr": "Teoman Duralı",
+        "label_en": "Teoman Duralı",
+        "description_tr": "Türk filozof ve akademisyen (1947–2021)",
+        "description_en": "Turkish philosopher (1947–2021)",
+        "birth_year": 1947,
+        "death_year": 2021
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Öyle Gecer Ki Zaman - Teoman Durali Kitabi",
+          "authors": [
+            "Teoman Durali"
+          ],
+          "first_publish_year": 2020,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL26262199W"
+        },
+        {
+          "title": "Teoman Duralı ile üç konu/şma",
+          "authors": [
+            "Teoman Duralı"
+          ],
+          "first_publish_year": 2002,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1787380W"
+        },
+        {
+          "title": "Teoman Durali'ya Armagan",
+          "authors": [],
+          "first_publish_year": 2010,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL26282920W"
+        },
+        {
+          "title": "Aristoteles'te bilim ve canlilar sorunu",
+          "authors": [
+            "Teoman Durali"
+          ],
+          "first_publish_year": 1995,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL9142561W"
+        },
+        {
+          "title": "Yeniçağ Avrupa medeniyetinden çağdaş İngiliz-Yahudi medeniyetine",
+          "authors": [
+            "Teoman Duralı"
+          ],
+          "first_publish_year": 1996,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1787381W"
+        },
+        {
+          "title": "Çağdaş küresel medeniyet",
+          "authors": [
+            "Teoman Duralı"
+          ],
+          "first_publish_year": 2000,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1787375W"
+        },
+        {
+          "title": "Canlılar sorununa giriş",
+          "authors": [
+            "Teoman Duralı"
+          ],
+          "first_publish_year": 1983,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL1787382W"
+        },
+        {
+          "title": "Cagdas kuresel medeniyet: Anlami, gelisimi, konumu",
+          "authors": [
+            "Şaban Teoman Duralı"
+          ],
+          "first_publish_year": 2000,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL9143497W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "farabi",
+      "ad": "Farabi",
+      "wikidata_id": "Q160460",
+      "tr_wiki": {
+        "title": "Fârâbî",
+        "description": "Türk filozof və elm adamı",
+        "extract": "Fârâbî, 8. ve 13. yüzyıllar arasındaki İslam'ın Altın Çağı'nda yaşamış ünlü filozof ve bilim insanıdır. Aynı zamanda gök bilimci, mantıkçı ve müzisyendir.",
+        "url": "https://tr.wikipedia.org/wiki/F%C3%A2r%C3%A2b%C3%AE",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Al-Farabi.jpg/330px-Al-Farabi.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q160460"
+      },
+      "en_wiki": {
+        "title": "Al-Farabi",
+        "description": "Islamic philosopher and music theorist (c. 870 – 950/951)",
+        "extract": "Abu Nasr Muhammad al-Farabi, known in the Latin West as Alpharabius, was an early Islamic philosopher and music theorist. He has been designated as \"Father of Islamic Neoplatonism\", and the \"Founder of Islamic Political Philosophy\".",
+        "url": "https://en.wikipedia.org/wiki/Al-Farabi",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Alpharabius_in_Liber_Chronicarum_1493_AD.png/330px-Alpharabius_in_Liber_Chronicarum_1493_AD.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q160460"
+      },
+      "wikidata": {
+        "id": "Q160460",
+        "url": "https://www.wikidata.org/wiki/Q160460",
+        "label_tr": "Farabi",
+        "label_en": "Farabi",
+        "description_tr": "Türk filozof və elm adamı",
+        "description_en": "10th century Persian philosopher and jurist",
+        "birth_year": 872,
+        "death_year": 951
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "al- Fārābī",
+          "authors": [
+            "Yūḥannā Qumayr"
+          ],
+          "first_publish_year": 1954,
+          "edition_count": 4,
+          "publishers": [],
+          "languages": [
+            "ara"
+          ],
+          "url": "https://openlibrary.org/works/OL11661979W"
+        },
+        {
+          "title": "Al-Fārābī's philosophical lexicon =",
+          "authors": [
+            "Fārābī"
+          ],
+          "first_publish_year": 2002,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL11879510W"
+        },
+        {
+          "title": "Al-Fārābi",
+          "authors": [
+            "Majid Fakhry"
+          ],
+          "first_publish_year": 2002,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL1613912W"
+        },
+        {
+          "title": "Al-Farabi and His School",
+          "authors": [
+            "Ian Richard Netton"
+          ],
+          "first_publish_year": 1992,
+          "edition_count": 6,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL25194388W"
+        },
+        {
+          "title": "Al Farabi",
+          "authors": [
+            "Philippe Vallat"
+          ],
+          "first_publish_year": 2012,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "fre"
+          ],
+          "url": "https://openlibrary.org/works/OL23789923W"
+        },
+        {
+          "title": "Al-Fārābī and his school",
+          "authors": [
+            "Ian Richard Netton"
+          ],
+          "first_publish_year": 1992,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL2205712W"
+        },
+        {
+          "title": "Jiwa dalam diskursus filsafat (studi pemikiran Al-Kindi, Al-Farabi dan Ibnu Sina dan kontribusinya terhadap perkembangan filsafat sesudah mereka)",
+          "authors": [],
+          "first_publish_year": 2000,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "ind"
+          ],
+          "url": "https://openlibrary.org/works/OL23798722W"
+        },
+        {
+          "title": "Al- Farabi",
+          "authors": [
+            "Maḥmūd ʻAbbās"
+          ],
+          "first_publish_year": 1944,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "ara"
+          ],
+          "url": "https://openlibrary.org/works/OL10411470W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "mevlana",
+      "ad": "Mevlânâ Celâleddîn-i Rûmî",
+      "wikidata_id": "Q43347",
+      "tr_wiki": {
+        "title": "Mevlânâ Celâleddîn-i Rûmî",
+        "description": "Anadolu'da yaşamış tasavvuf âlimi ve şair (1207–1273)",
+        "extract": "Mevlânâ Celâleddîn-i Rûmî,, 13. yüzyılda Anadolu'da yaşamış bir Fars tasavvufçu, ilahiyatçı ve sufi bir mistik şairdir. Mevlânâ'nın etkisi ulusal sınırları ve etnik ayrımları aşar: onun manevi mirası son yedi yüzyıldır İranlılar, Tacikler, Türkler, Yunanlar, Peştunlar, Orta Asya ve Hint Yarımadası Müslümanları tarafından büyük ölçüde takdir edilmektedir. Şiirleri dünya dillerinin çoğuna geniş çapta çevrilmiş ve çeşitli biçimlere aktarılmıştır. Mevlânâ, Amerika Birleşik Devletleri'nde \"en popüler şair\" ve \"en çok satan şair\" olarak tanımlanmıştır.",
+        "url": "https://tr.wikipedia.org/wiki/Mevl%C3%A2n%C3%A2_Cel%C3%A2ledd%C3%AEn-i_R%C3%BBm%C3%AE",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ya_hazreti_mevlana.jpg/330px-Ya_hazreti_mevlana.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q43347"
+      },
+      "en_wiki": {
+        "title": "Rumi",
+        "description": "Sufi mystic and poet (1207–1273)",
+        "extract": "Jalāl al-Dīn Muḥammad Balkhī, commonly known as Rumi, was a Sufi mystic, poet, and founder of the Islamic brotherhood known as the Mevlevi Order. His family hailed from Balkh. Rumi is an influential figure in Sufism, and his thought and works loom large both in Persian literature and mystic poetry in general. Today, his translated works are enjoyed all over the world.",
+        "url": "https://en.wikipedia.org/wiki/Rumi",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_%28cropped%29.jpg/330px-%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q43347"
+      },
+      "wikidata": {
+        "id": "Q43347",
+        "url": "https://www.wikidata.org/wiki/Q43347",
+        "label_tr": "Mevlânâ Celâleddin-i Rûmî",
+        "label_en": "Rumi",
+        "description_tr": "Anadolu'da yaşamış tasavvuf âlimi ve şair (1207–1273)",
+        "description_en": "Iranian poet",
+        "birth_year": 1207,
+        "death_year": 1273
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Mas̲navī",
+          "authors": [
+            "Rumi (Jalāl ad-Dīn Muḥammad Balkhī)",
+            "Camille Adams Helminski",
+            "Kabir Helminski"
+          ],
+          "first_publish_year": 1851,
+          "edition_count": 39,
+          "publishers": [],
+          "languages": [
+            "eng",
+            "hin",
+            "uzb",
+            "ger"
+          ],
+          "url": "https://openlibrary.org/works/OL18993W"
+        },
+        {
+          "title": "رومى (جلال الدىن محمد)",
+          "authors": [
+            "شکوهى، بهمن"
+          ],
+          "first_publish_year": 2018,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "per"
+          ],
+          "url": "https://openlibrary.org/works/OL43792338W"
+        },
+        {
+          "title": "The Essential Rumi Publisher",
+          "authors": [
+            "Jalal al-Din Rumi"
+          ],
+          "first_publish_year": 1997,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL20357551W"
+        },
+        {
+          "title": "Rumi--Past and Present, East and West",
+          "authors": [
+            "Franklin D. Lewis"
+          ],
+          "first_publish_year": 2004,
+          "edition_count": 3,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL9036291W"
+        },
+        {
+          "title": "Fīhi mā fīh",
+          "authors": [
+            "Rumi (Jalāl ad-Dīn Muḥammad Balkhī)"
+          ],
+          "first_publish_year": 1961,
+          "edition_count": 12,
+          "publishers": [],
+          "languages": [
+            "ger",
+            "tur",
+            "eng",
+            "jpn"
+          ],
+          "url": "https://openlibrary.org/works/OL18991W"
+        },
+        {
+          "title": "The Rubāʻīyāt of Jalāl al-Dīn Rūmī",
+          "authors": [
+            "Rumi (Jalāl ad-Dīn Muḥammad Balkhī)"
+          ],
+          "first_publish_year": 1949,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL15120203W"
+        },
+        {
+          "title": "Say nothing",
+          "authors": [
+            "Rumi (Jalāl ad-Dīn Muḥammad Balkhī)"
+          ],
+          "first_publish_year": 2008,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "per",
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL15120214W"
+        },
+        {
+          "title": "60 Lyrics of Molana Jalal Al-din Rumi",
+          "authors": [
+            "Rumi (Jalāl ad-Dīn Muḥammad Balkhī)"
+          ],
+          "first_publish_year": 2005,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL8897833W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "ismail-gaspirali",
+      "ad": "İsmail Gaspıralı",
+      "wikidata_id": "Q335495",
+      "tr_wiki": {
+        "title": "İsmail Gaspıralı",
+        "description": "Kırım Tatarı fikir adamı, eğitimci ve yayıncı (1851–1914)",
+        "extract": "İsmail Gaspıralı (Gasprinskiy),, Kırım Tatarı fikir adamı, eğitimci ve yazar-yayıncı. Gaspıralı, Rus İmparatorluğu'nda Türk halkları ve Müslümanların eğitim, kültür reformu ve modernleşmeye ihtiyacını betimleyen Türkçü aydındır. Soyadı, Kırım'daki Gaspra şehrinden gelmektedir.",
+        "url": "https://tr.wikipedia.org/wiki/%C4%B0smail_Gasp%C4%B1ral%C4%B1",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ismail_Gaspirali_2.jpg/330px-Ismail_Gaspirali_2.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q335495"
+      },
+      "en_wiki": {
+        "title": "Ismail Gasprinsky",
+        "description": "Crimean Tatar intellectual, educator, publisher, and politician",
+        "extract": "Ismail bey Gasprinsky was a Crimean Tatar intellectual, educator, publisher and Pan-Turkist politician who inspired the Jadidist movement in Central Asia. He was one of the first Muslim intellectuals in the Russian Empire, who realized the need for education and cultural reform and modernization of the Turkic and Islamic communities. His last name comes from the town of Gaspra in Crimea.",
+        "url": "https://en.wikipedia.org/wiki/Ismail_Gasprinsky",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ismail_Gaspirali.jpg/330px-Ismail_Gaspirali.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q335495"
+      },
+      "wikidata": {
+        "id": "Q335495",
+        "url": "https://www.wikidata.org/wiki/Q335495",
+        "label_tr": "İsmail Gaspıralı",
+        "label_en": "Ismail Gaspıralı",
+        "description_tr": "Kırım Tatarı fikir adamı, eğitimci ve yayıncı (1851–1914)",
+        "description_en": "Crimean Tatar intellectual and politician (1851-1914)",
+        "birth_year": 1851,
+        "death_year": 1914
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Unutturulan Türkçü, İslamcı, modernist",
+          "authors": [
+            "Nâdir Devlet"
+          ],
+          "first_publish_year": 2011,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL16638097W"
+        },
+        {
+          "title": "Gaspıralı İsmail ve ortak Türkçe",
+          "authors": [
+            "Ertuğrul Yaman"
+          ],
+          "first_publish_year": 2002,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL23865223W"
+        },
+        {
+          "title": "Ismail Gaspirali Dehasi Ismail Gaspirali Dunyasi",
+          "authors": [
+            "Abid Tahirli"
+          ],
+          "first_publish_year": 2014,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26236240W"
+        },
+        {
+          "title": "İsmail Gaspıralı",
+          "authors": [
+            "İsmail Bey Gasprinski"
+          ],
+          "first_publish_year": 2003,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL2570190W"
+        },
+        {
+          "title": "Hasan Sabri Ayvazof tarafından hazırlanan İsmail Gaspıralı albümü ve Gaspıralı İsmail",
+          "authors": [
+            "Ali İhsan Kolcu"
+          ],
+          "first_publish_year": 1999,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL41920438W"
+        },
+        {
+          "title": "Ismail Gaspirali Secilmis Eserleri 2 Fikri Eserleri",
+          "authors": [
+            "Ismail Gaspirali"
+          ],
+          "first_publish_year": 2004,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "tur"
+          ],
+          "url": "https://openlibrary.org/works/OL26367722W"
+        },
+        {
+          "title": "Gaspirali",
+          "authors": [
+            "Ismail Gaspirali"
+          ],
+          "first_publish_year": 2008,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26277463W"
+        },
+        {
+          "title": "Ismail Gaspirali ve Rusya Türklerinde Milli Uyanis",
+          "authors": [
+            "Selcuk Türkyilmaz"
+          ],
+          "first_publish_year": 2018,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [],
+          "url": "https://openlibrary.org/works/OL26260912W"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "id": "aliya-izzetbegovic",
+      "ad": "Aliya İzzetbegoviç",
+      "wikidata_id": "Q183848",
+      "tr_wiki": {
+        "title": "Alija Izetbegović",
+        "description": "Bosnalı siyasetçi (1925 – 2003)",
+        "extract": "Aliya İzzetbegoviç, 1992'de yeni bağımsızlığını kazanan Bosna-Hersek cumhurbaşkanlığı konseyinin ilk başkanı olan Boşnak siyasetçi, avukat, İslam filozofu ve yazardır. 1996 yılına kadar bu görevi yürüttükten sonra 2000 yılına kadar görev yapan Bosna-Hersek Cumhurbaşkanlığı üyesi oldu.",
+        "url": "https://tr.wikipedia.org/wiki/Alija_Izetbegovi%C4%87",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Izetbegovic.jpg/330px-Izetbegovic.jpg?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q183848"
+      },
+      "en_wiki": {
+        "title": "Alija Izetbegović",
+        "description": "Bosnian politician (1925–2003)",
+        "extract": "Alija Izetbegović was a Bosnian politician, Islamic philosopher and author who served as president of the Presidency of the Republic of Bosnia and Herzegovina from 1990 to 1996. He later served as the first chairman of the Presidency of Bosnia and Herzegovina from 1996 to 1998, and then briefly in 2000. He was also the founder and first president of the Party of Democratic Action (SDA).",
+        "url": "https://en.wikipedia.org/wiki/Alija_Izetbegovi%C4%87",
+        "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Alija_Izetbegovic_%28cropped%29.jpg/330px-Alija_Izetbegovic_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "wikibase_item": "Q183848"
+      },
+      "wikidata": {
+        "id": "Q183848",
+        "url": "https://www.wikidata.org/wiki/Q183848",
+        "label_tr": "Aliya İzzetbegoviç",
+        "label_en": "Alija Izetbegović",
+        "description_tr": "Bosnalı siyasetçi (1925 – 2003)",
+        "description_en": "Bosnian politician, lawyer, philosopher and author (1925–2003)",
+        "birth_year": 1925,
+        "death_year": 2003
+      },
+      "openlibrary_count": 8,
+      "openlibrary_books": [
+        {
+          "title": "Islam između Istoka i Zapada",
+          "authors": [
+            "Alija Izetbegović"
+          ],
+          "first_publish_year": 1984,
+          "edition_count": 5,
+          "publishers": [],
+          "languages": [
+            "hrv",
+            "bos",
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL2229914W"
+        },
+        {
+          "title": "Islamska deklaracija",
+          "authors": [
+            "Alija Izetbegović"
+          ],
+          "first_publish_year": 1990,
+          "edition_count": 3,
+          "publishers": [],
+          "languages": [
+            "fre",
+            "hrv",
+            "bos"
+          ],
+          "url": "https://openlibrary.org/works/OL2229911W"
+        },
+        {
+          "title": "L'islam entre l'Est et l'Ouest",
+          "authors": [
+            "Alija Izetbegović"
+          ],
+          "first_publish_year": 2003,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "fre"
+          ],
+          "url": "https://openlibrary.org/works/OL23825826W"
+        },
+        {
+          "title": "Alija Izetbegović",
+          "authors": [
+            "Nihad Kreševljaković",
+            "Ajet Arifi"
+          ],
+          "first_publish_year": 2007,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "bos"
+          ],
+          "url": "https://openlibrary.org/works/OL24127489W"
+        },
+        {
+          "title": "Alija Izetbegović",
+          "authors": [
+            "Mustafa Čengić"
+          ],
+          "first_publish_year": 2015,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "bos"
+          ],
+          "url": "https://openlibrary.org/works/OL45738223W"
+        },
+        {
+          "title": "Poruka sebi",
+          "authors": [
+            "Alija Izetbegović"
+          ],
+          "first_publish_year": 2019,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "bos"
+          ],
+          "url": "https://openlibrary.org/works/OL32272932W"
+        },
+        {
+          "title": "Rat i mir u Bosni i Hercegovini =",
+          "authors": [
+            "Alija Izetbegović"
+          ],
+          "first_publish_year": 1998,
+          "edition_count": 1,
+          "publishers": [],
+          "languages": [
+            "hrv",
+            "eng"
+          ],
+          "url": "https://openlibrary.org/works/OL2229909W"
+        },
+        {
+          "title": "Izetbegović--govori, pisma, intervjui '95",
+          "authors": [
+            "Alija Izetbegović"
+          ],
+          "first_publish_year": 1996,
+          "edition_count": 2,
+          "publishers": [],
+          "languages": [
+            "hrv"
+          ],
+          "url": "https://openlibrary.org/works/OL2229913W"
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

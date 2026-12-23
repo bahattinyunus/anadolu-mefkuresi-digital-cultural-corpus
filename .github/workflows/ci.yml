@@ -50,6 +50,11 @@ jobs:
           python tools/kulliyat_cli.py agent-audit --hard-blockers-only --json > /dev/null
           python tools/kulliyat_cli.py sovereign-check --name "CI-Sovereign" --silikon 4 --altyapi 4 --veri 5 --model 4 --etik 5 --kamu 4 --json > /dev/null
           python tools/kulliyat_cli.py daily --date 2026-12-20 --json > /dev/null
+          python tools/kulliyat_cli.py dataset-stats
+          python tools/kulliyat_cli.py havza-data --kanat tumu --json > /dev/null
+          python tools/kulliyat_cli.py bibliography --limit 5 --json > /dev/null
+          python tools/kulliyat_cli.py ai-ecosystem --limit 5 --json > /dev/null
+          python tools/kulliyat_cli.py export-llm-corpus --check
 
       - name: Çalışan örnekleri ve proje uyum kapısını doğrula (examples/)
         run: |

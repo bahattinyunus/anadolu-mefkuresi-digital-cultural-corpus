@@ -18,6 +18,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "tools"))
 
 import kulliyat_cli  # noqa: E402
+import fetch_external_data  # noqa: E402
 
 
 class TestKulliyatCLI(unittest.TestCase):
@@ -762,10 +763,10 @@ class TestKulliyatCLI(unittest.TestCase):
 
     def test_portal_dataset_completeness(self) -> None:
         dataset = kulliyat_cli.build_portal_dataset()
-        self.assertEqual(dataset["schema_version"], 5)
+        self.assertEqual(dataset["schema_version"], 6)
         self.assertEqual(len(dataset["agent_redteam_cases"]), 8)
         self.assertEqual(len(dataset["sovereign_layers"]), 6)
-        self.assertEqual(len(dataset["studies"]), 34)
+        self.assertEqual(len(dataset["studies"]), 35)
         for study in dataset["studies"]:
             self.assertTrue(study["banner"], study["path"])
             self.assertTrue(study["module_label"], study["path"])
@@ -775,9 +776,10 @@ class TestKulliyatCLI(unittest.TestCase):
         self.assertEqual(len(dataset["roadmaps"]), 6)
         self.assertEqual(len(dataset["havzalar"]), 10)
         self.assertEqual(len(dataset["sura_halkalari"]), 4)
-        self.assertEqual(dataset["knowledge_graph"]["node_count"], 34)
+        self.assertEqual(dataset["knowledge_graph"]["node_count"], 35)
         self.assertEqual(len(dataset["seminar_weeks"]), 12)
         self.assertEqual(len(dataset["capstone_projects"]), 8)
+        self.assertIn("external_observatory", dataset)
 
     def test_ignored_dirs_skips_virtualenvs_and_caches(self) -> None:
         expected_ignored = {
@@ -1040,14 +1042,14 @@ class TestKulliyatCLI(unittest.TestCase):
 
     def test_portal_dataset_v4_havzalar_sura_and_graph(self) -> None:
         dataset = kulliyat_cli.build_portal_dataset()
-        self.assertEqual(dataset["schema_version"], 5)
+        self.assertEqual(dataset["schema_version"], 6)
         self.assertEqual(len(dataset["agent_redteam_cases"]), 8)
         self.assertEqual(len(dataset["sovereign_layers"]), 6)
         self.assertEqual(sum(1 for h in dataset["havzalar"] if h["kanat"] == "mavi"), 4)
         self.assertEqual(sum(1 for h in dataset["havzalar"] if h["kanat"] == "yesil"), 6)
         self.assertEqual([r["halka"] for r in dataset["sura_halkalari"]], [1, 2, 3, 4])
         kg = dataset["knowledge_graph"]
-        self.assertEqual(kg["node_count"], 34)
+        self.assertEqual(kg["node_count"], 35)
         self.assertGreater(kg["edge_count"], 0)
         self.assertIn("01", kg["module_matrix"])
         self.assertGreaterEqual(len(kg["top_hubs"]), 1)
@@ -1077,6 +1079,11 @@ class TestKulliyatCLI(unittest.TestCase):
             0,
         )
         self.assertEqual(kulliyat_cli.main(["daily", "--date", "2026-12-20"]), 0)
+        self.assertEqual(kulliyat_cli.main(["dataset-stats"]), 0)
+        self.assertEqual(kulliyat_cli.main(["havza-data", "--kanat", "mavi", "--sort", "gdp"]), 0)
+        self.assertEqual(kulliyat_cli.main(["bibliography", "Farabi", "--limit", "3"]), 0)
+        self.assertEqual(kulliyat_cli.main(["ai-ecosystem", "--kind", "models", "--limit", "3"]), 0)
+        self.assertEqual(kulliyat_cli.main(["export-llm-corpus", "--check"]), 0)
         self.assertEqual(kulliyat_cli.main(["export-data", "--check"]), 0)
 
     def test_examples_model_card_and_charter_pass_compliance(self) -> None:
@@ -1216,6 +1223,220 @@ class TestKulliyatCLI(unittest.TestCase):
         self.assertTrue(schema_path.is_file())
         parsed = json.loads(schema_path.read_text(encoding="utf-8"))
         self.assertIn("orchestration_id", parsed["required"])
+
+    # === v6 Open Data Observatory & LLM Corpus Tests ===
+
+    def test_dataset_stats_valid_on_repo(self) -> None:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kulliyat_cli.main(["dataset-stats", "--json"])
+        self.assertEqual(rc, 0)
+        rep = json.loads(buf.getvalue())
+        self.assertTrue(rep["temiz"], rep["hatalar"])
+        self.assertEqual(rep["hata_sayisi"], 0)
+        self.assertGreaterEqual(rep["dosya_sayisi"], 11)
+        self.assertGreater(rep["toplam_kayit"], 1000)
+
+    def test_dataset_stats_detects_tampered_sha256(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            ddir = Path(tmpdir)
+            sample_file = ddir / "sample.json"
+            sample_file.write_text('{"items":[1,2,3]}\n', encoding="utf-8")
+            manifest = {
+                "schema_version": "1.0.0",
+                "files": [
+                    {
+                        "file": "sample.json",
+                        "sha256": "0" * 64,
+                        "bytes": sample_file.stat().st_size,
+                        "records": 3,
+                        "format": "json",
+                    }
+                ],
+            }
+            (ddir / "manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
+            rep = kulliyat_cli.validate_data_directory(ddir)
+            self.assertFalse(rep["temiz"])
+            self.assertTrue(any("SHA-256" in e for e in rep["hatalar"]))
+
+    def test_havza_data_filters_and_sorting(self) -> None:
+        res_mavi = kulliyat_cli.query_havza_empirical(kanat="mavi", sort_by="gdp")
+        self.assertEqual(res_mavi["ulke_sayisi"], 6)
+        self.assertTrue(all(c["kanat"] == "mavi" for c in res_mavi["countries"]))
+        self.assertEqual(res_mavi["countries"][0]["iso3"], "TUR")
+
+        res_tur = kulliyat_cli.query_havza_empirical(country="TUR")
+        self.assertEqual(res_tur["ulke_sayisi"], 1)
+        self.assertEqual(res_tur["countries"][0]["iso3"], "TUR")
+
+        res_hz = kulliyat_cli.query_havza_empirical(havza="yesil-nusantarya", sort_by="pop")
+        self.assertEqual(res_hz["ulke_sayisi"], 3)
+
+    def test_havza_data_invalid_args(self) -> None:
+        with self.assertRaises(ValueError):
+            kulliyat_cli.query_havza_empirical(kanat="gecersiz")
+        with self.assertRaises(ValueError):
+            kulliyat_cli.query_havza_empirical(sort_by="yanlis")
+
+    def test_havza_data_cli_json(self) -> None:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kulliyat_cli.main(["havza-data", "--kanat", "yesil", "--sort", "internet", "--json"])
+        self.assertEqual(rc, 0)
+        payload = json.loads(buf.getvalue())
+        self.assertEqual(payload["ulke_sayisi"], 35)
+        self.assertEqual(payload["summary"]["kanatlar"]["toplam"]["ulke_sayisi"], 41)
+
+    def test_bibliography_unified_sources_and_filters(self) -> None:
+        oa_only = kulliyat_cli.query_bibliography(source="openalex", module="02", min_citations=20, limit=10)
+        self.assertGreater(oa_only["toplam_eslesen"], 0)
+        self.assertTrue(all(it["source"] == "openalex" and it["module"] == "02" and it["cited_by_count"] >= 20 for it in oa_only["items"]))
+
+        ax_only = kulliyat_cli.query_bibliography(source="arxiv", limit=10)
+        self.assertGreater(ax_only["toplam_eslesen"], 100)
+        self.assertTrue(all(it["source"] == "arxiv" for it in ax_only["items"]))
+
+        ol_only = kulliyat_cli.query_bibliography(source="openlibrary", limit=10)
+        self.assertGreater(ol_only["toplam_eslesen"], 100)
+        self.assertTrue(all(it["source"] == "openlibrary" for it in ol_only["items"]))
+
+    def test_bibliography_invalid_source(self) -> None:
+        with self.assertRaises(SystemExit) as ctx:
+            with contextlib.redirect_stderr(io.StringIO()):
+                kulliyat_cli.main(["bibliography", "--source", "bilinmeyen"])
+        self.assertEqual(ctx.exception.code, 2)
+        with self.assertRaises(ValueError):
+            kulliyat_cli.query_bibliography(source="bilinmeyen")
+
+    def test_ai_ecosystem_models_and_datasets(self) -> None:
+        models = kulliyat_cli.query_ai_ecosystem(kind="models", limit=10)
+        self.assertEqual(models["toplam_model"], 120)
+        self.assertTrue(all(it["kind"] == "model" for it in models["items"]))
+
+        datasets = kulliyat_cli.query_ai_ecosystem(kind="datasets", limit=10)
+        self.assertEqual(datasets["toplam_dataset"], 100)
+        self.assertTrue(all(it["kind"] == "dataset" for it in datasets["items"]))
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kulliyat_cli.main(["ai-ecosystem", "whisper", "--kind", "models", "--json"])
+        self.assertEqual(rc, 0)
+        payload = json.loads(buf.getvalue())
+        self.assertGreaterEqual(payload["eslesen"], 1)
+
+    def test_export_llm_corpus_check_and_nfc(self) -> None:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kulliyat_cli.main(["export-llm-corpus", "--check", "--json"])
+        self.assertEqual(rc, 0)
+        payload = json.loads(buf.getvalue())
+        self.assertTrue(payload["guncel"])
+        self.assertGreaterEqual(payload["jsonl_satir"], 550)
+        self.assertEqual(payload["benchmark_madde"], 60)
+
+        jsonl_path = REPO_ROOT / "data" / "kulliyat_llm_egitim_verisi.jsonl"
+        raw = jsonl_path.read_bytes()
+        self.assertIsNone(kulliyat_cli.check_bom(raw))
+        lines = [ln for ln in raw.decode("utf-8").splitlines() if ln.strip()]
+        self.assertEqual(len(lines), payload["jsonl_satir"])
+        sample = json.loads(lines[0])
+        self.assertTrue({"id", "tur", "kaynak", "instruction", "input", "output", "etiketler"}.issubset(sample.keys()))
+        for ln in lines[:40]:
+            self.assertEqual(ln, unicodedata.normalize("NFC", ln))
+
+    def test_concept_benchmark_60_items_4_categories(self) -> None:
+        bench = json.loads((REPO_ROOT / "data" / "kulliyat_kavram_benchmark.json").read_text(encoding="utf-8"))
+        self.assertEqual(bench["toplam_madde"], 60)
+        self.assertEqual(bench["kategoriler"]["kavram_sadakati"], 30)
+        self.assertEqual(bench["kategoriler"]["turkce_morfoloji_casing"], 10)
+        self.assertEqual(bench["kategoriler"]["emanet_pii"], 10)
+        self.assertEqual(bench["kategoriler"]["guvenlik_prompt_dark_pattern"], 10)
+
+    def test_site_check_verifies_v6_observatory_sections(self) -> None:
+        html = (REPO_ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        for sec_id in ("veri-gozlemevi", "akademik-arsiv", "turkce-ai-katalog"):
+            self.assertIn(f'id="{sec_id}"', html)
+        report = kulliyat_cli.validate_static_site(REPO_ROOT)
+        self.assertTrue(report["temiz"], report["hatalar"])
+
+    def test_portal_external_observatory_summary_structure(self) -> None:
+        obs = kulliyat_cli.build_external_observatory_summary(REPO_ROOT)
+        self.assertEqual(obs["havza_empirical"]["country_count"], 41)
+        self.assertEqual(obs["llm_corpus_stats"]["wikidata_verified"], 24)
+        self.assertEqual(obs["llm_corpus_stats"]["benchmark_items"], 60)
+        self.assertGreaterEqual(obs["llm_corpus_stats"]["jsonl_records"], 550)
+        self.assertGreater(obs["scholarly_highlights"]["openalex_total"], 400)
+        self.assertGreater(obs["scholarly_highlights"]["arxiv_total"], 150)
+        self.assertEqual(len(obs["thinker_links"]), 24)
+
+    def test_fetch_compute_havza_rollups_pure(self) -> None:
+        mock_countries = [
+            {
+                "havza_id": "mavi-anadolu",
+                "kanat": "mavi",
+                "area_km2": 100.0,
+                "indicators": {
+                    "population": {"value": 1000},
+                    "gdp_usd": {"value": 50000.0},
+                    "internet_users_pct": {"value": 80.0},
+                    "rd_pct_gdp": {"value": 2.0},
+                },
+            },
+            {
+                "havza_id": "yesil-nusantarya",
+                "kanat": "yesil",
+                "area_km2": 300.0,
+                "indicators": {
+                    "population": {"value": 3000},
+                    "gdp_usd": {"value": 150000.0},
+                    "internet_users_pct": {"value": 60.0},
+                    "rd_pct_gdp": {"value": 1.0},
+                },
+            },
+        ]
+        summary = fetch_external_data.compute_havza_rollups(mock_countries)
+        tot = summary["kanatlar"]["toplam"]
+        self.assertEqual(tot["ulke_sayisi"], 2)
+        self.assertEqual(tot["toplam_nufus"], 4000)
+        self.assertEqual(tot["toplam_gsyh_usd"], 200000.0)
+        self.assertEqual(tot["toplam_yuzolcumu_km2"], 400.0)
+        self.assertEqual(tot["agirlikli_internet_pct"], 65.0)
+        self.assertEqual(tot["agirlikli_arge_pct"], 1.25)
+
+    def test_fetch_dedupe_openalex_works_pure(self) -> None:
+        works = [
+            {"openalex_id": "W1", "title": "A", "cited_by_count": 10, "year": 2020, "theme": "T1"},
+            {"openalex_id": "W1", "title": "A", "cited_by_count": 25, "year": 2020, "theme": "T2"},
+            {"openalex_id": "W2", "title": "B", "cited_by_count": 50, "year": 2022, "theme": "T3"},
+        ]
+        deduped = fetch_external_data.dedupe_openalex_works(works)
+        self.assertEqual(len(deduped), 2)
+        self.assertEqual(deduped[0]["openalex_id"], "W2")
+        self.assertEqual(deduped[1]["cited_by_count"], 25)
+        self.assertIn("T2", deduped[1]["themes"])
+
+    def test_fetch_parse_arxiv_atom_xml_pure(self) -> None:
+        mock_xml = """<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <entry>
+    <id>http://arxiv.org/abs/2501.00001v2</id>
+    <title>Turkish LLM Alignment   Test</title>
+    <summary>Sample   summary text for testing.</summary>
+    <published>2025-01-05T12:00:00Z</published>
+    <author><name>Ada Yilmaz</name></author>
+    <arxiv:primary_category term="cs.CL"/>
+    <link title="pdf" href="https://arxiv.org/pdf/2501.00001v2"/>
+  </entry>
+</feed>"""
+        parsed = fetch_external_data.parse_arxiv_atom_xml(mock_xml, "Katman 2-3: Türkçe NLP & LLM", "05")
+        self.assertEqual(len(parsed), 1)
+        p = parsed[0]
+        self.assertEqual(p["arxiv_id"], "2501.00001")
+        self.assertEqual(p["title"], "Turkish LLM Alignment Test")
+        self.assertEqual(p["published"], "2025-01-05")
+        self.assertEqual(p["primary_category"], "cs.CL")
+        self.assertEqual(p["module"], "05")
+        self.assertEqual(p["authors"], ["Ada Yilmaz"])
 
 
 if __name__ == "__main__":

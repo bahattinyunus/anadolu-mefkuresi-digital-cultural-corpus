@@ -50,6 +50,7 @@ Bu rota, mühendisleri, araştırmacıları ve stratejistleri felsefî köklerde
 26. [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) — *Kamus namusu, Türkçe derlem inşası ve Külliyat RAG/LLM mimarisi*
 27. [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) — *Vakıf hukuku, meşveret ve dijital kamu malı yönetişimi*
 28. [Seminer ve Fikir Halkası El Kitabı](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md) — *12 haftalık Kâinat Okulu seminer planı ve hackathon projeleri*
+29. [Açık Veri Gözlemevi ve Ampirik Külliyat Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md) — *7 kaynaklı açık veri hattı, 41 ülke World Bank atlası, 471 OpenAlex, 179 arXiv, 220 HF kaynağı ve Türkçe JSONL LLM külliyatı*
 
 ### Rota 4 — Şehircilik, Estetik ve Hafıza Rotası (2–3 Hafta)
 Mimarlar, şehir plancıları, edebiyat–sanat okurları ve mekân hafızası üzerine çalışanlar için tematik rota:
@@ -82,6 +83,7 @@ Uluslararası ilişkiler araştırmacıları, stratejistler, siber egemenlik mim
 5. [Medeniyet Diplomasisi: Kudüs, Balkanlar ve Küresel Adalet](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md) — *Kudüs Emaneti, 5 diplomasi koridoru, Tahkim Divanı ve Hakiki İseviler ittifakı*
 6. [Siber Vatan, Uzay Ekosistemi ve Kuantum Egemenliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md) — *RISC-V, ortak CERT, LEO/OISL uydu ağı ve PQC kalkanı*
 7. [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) — *Çok ülkeli anti-capture tüzük ve dijital müşterekler yönetişimi*
+8. [Açık Veri Gözlemevi ve Ampirik Külliyat Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md) — *10 Havza & 41 ülke ampirik World Bank verileri, kanat tamamlayıcılığı ve SHA-256 doğrulama*
 
 ---
 

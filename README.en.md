@@ -19,13 +19,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-1e293b?style=for-the-badge)](LICENSE)
 
 ![Modules](https://img.shields.io/badge/Modules-5%20Core%20Modules-0b1c36?style=for-the-badge)
-![Studies](https://img.shields.io/badge/Studies-34%20Monographs%20%26%20Protocols-0e7490?style=for-the-badge)
-![Volume](https://img.shields.io/badge/Volume-130%2C000%2B%20Words-1d4ed8?style=for-the-badge)
+![Studies](https://img.shields.io/badge/Studies-35%20Monographs%20%26%20Protocols-0e7490?style=for-the-badge)
+![Volume](https://img.shields.io/badge/Volume-135%2C000%2B%20Words-1d4ed8?style=for-the-badge)
 ![Anthology](https://img.shields.io/badge/Anthology-150%20Curated%20Quotes-7c3aed?style=for-the-badge)
 
 ![Glossary](https://img.shields.io/badge/Glossary-130%20Key%20Concepts-b45309?style=for-the-badge)
-![Horizon](https://img.shields.io/badge/Horizon-10%20Basins%20%26%204%20Shura%20Rings-065f46?style=for-the-badge)
-![CLI](https://img.shields.io/badge/CLI-27%20Commands%20%26%2046%20Tests-047857?style=for-the-badge)
+![OpenData](https://img.shields.io/badge/Open%20Data-1%2C500%2B%20Records%20%26%20571%20JSONL-0f766e?style=for-the-badge)
+![CLI](https://img.shields.io/badge/CLI-32%20Commands%20%26%2061%20Tests-047857?style=for-the-badge)
 ![Visuals](https://img.shields.io/badge/Visuals-16%20Visual%20Banners-be185d?style=for-the-badge)
 
 <br/>
@@ -49,7 +49,7 @@ This repository is an open intellectual, institutional, and engineering corpus d
 | **I. Diagnosis** *(The Fault Line)* | Why did elite vs. public and science vs. ethics fracture over two centuries? | Tanzimat rupture, *müstağrip* alienation, *mektep–medrese* split, *free vs. forced* cultural change, Said Nursi's *Hutbe-i Şamiye*, and İsmail Gaspıralı's *Tercüman / Usûl-i Cedid* awakening. | [Module 01](01-Fay-Hatti-ve-Kriz/README.md) *(5 monographs)* |
 | **II. Restoration** *(Anatolian Synthesis)* | How do we synthesize without excluding any authentic vein of our heritage? | Non-exclusionary synthesis of **24 major thinkers**: from Farabi, Rumi, Yunus Emre, and Ibn Khaldun to Gökalp, Akif, Nursi, Güngör, Topçu (*Ethics of Rebellion*), Arvasi, Kemal Tahir (*Kerim Devlet*), Karakoç (*Diriliş*), *Ahîlik–Waqf*, and Alija Izetbegović (*The Third Way*). | [Module 02](02-Anadolu-Sentezi-ve-Restorasyon/README.md) *(9 monographs)* |
 | **III. Horizon** *(2030–2080 Future)* | How do we design ethical AI, bioethics, diplomacy, cities, and federative unity? | *Digital Akıncı* ethos, **Meta-Engineering** (*Justice, Mercy, Trust/Privacy, Human Dignity*), *Kâinat Okulu* curriculum, Cansever's *Kerim Smart City*, *Digital Waqf*, **Cyber–Space–Quantum Sovereignty**, **Biotech & Neuroethics**, **Civilizational Diplomacy**, and **10 Basins + 4-Ring Shura Union**. | [Module 03](03-Gelecek-Projeksiyonu-ve-Teknoloji/README.md) *(10 studies)* |
-| **IV. Execution** *(Philosophy to Code)* | How do these principles live inside software, multi-agent AI, and communities? | **0–20 AI Ethics Gate**, multi-agent audit (`AGT-01..AGT-08`), runnable `examples/`, 6-layer **Sovereign Stack**, Turkish LLM data sovereignty, 12-week seminar handbook, **150 Quotes / 130 Concepts**, **24-command Python CLI**, and **Web Portal v4**. | [Module 04](04-Referans-ve-Kulliyat/README.md) · [Module 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
+| **IV. Execution** *(Philosophy to Code)* | How do these principles live inside software, multi-agent AI, and communities? | **0–20 AI Ethics Gate**, multi-agent audit (`AGT-01..AGT-08`), **Open Data Observatory (`data/` — 41 World Bank countries, 471 OpenAlex, 179 arXiv, 220 HF Turkish AI assets, 571 JSONL & 60 benchmark items)**, 6-layer **Sovereign Stack**, **150 Quotes / 130 Concepts**, **32-command Python CLI**, and **Web Portal v6 (PWA)**. | [Module 04](04-Referans-ve-Kulliyat/README.md) · [Module 05](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/README.md) · [Data](data/README.md) · [CLI](tools/kulliyat_cli.py) · [Portal](docs/index.html) |
 
 > [!TIP]
 > **Three Non-Negotiable Principles:** (1) **Synthesis Without Exclusion** — reading complementary thinkers of the same soil as one organism; (2) **Rejection of Racism (*Unsuriyet*) & Authoritarianism (*Istibdat*)** — affirming equal law and institutional **Meşveret / Shura**; (3) **Actionable Faith & Engineering (*Fiilî Dua*)** — turning philosophy into verifiable code, curricula, and open governance.
@@ -63,7 +63,7 @@ This repository is an open intellectual, institutional, and engineering corpus d
 * [🏛️ 1. Core Vision: The Fault Line, Anatolian Synthesis & Meta-Engineering](#-1-core-vision-the-fault-line-anatolian-synthesis--meta-engineering)
 * [🌐 2. The Transcontinental Map & 10-Basin Overview](#-2-the-transcontinental-map--10-basin-overview)
 * [🏛️ 3. The Four-Ring Gradual Shura Confederation](#-3-the-four-ring-gradual-shura-confederation)
-* [📚 4. Complete 5-Module Directory (34 Monographs & Protocols)](#-4-complete-5-module-directory-34-monographs--protocols)
+* [📚 4. Complete 5-Module Directory (35 Monographs & Protocols)](#-4-complete-5-module-directory-35-monographs--protocols)
 * [🛠️ 5. Interactive Web Portal, Templates & Python CLI](#-5-interactive-web-portal-templates--python-cli)
 * [🧭 6. Six Guided Reading Tracks](#-6-six-guided-reading-tracks)
 * [🤝 7. Contribution Ethos & Open Shura](#-7-contribution-ethos--open-shura)
@@ -202,9 +202,9 @@ Uniting such a vast transcontinental geography cannot succeed through 19th-centu
 
 ---
 
-## 📚 4. Complete 5-Module Directory (34 Monographs & Protocols)
+## 📚 4. Complete 5-Module Directory (35 Monographs & Protocols)
 
-> **Language note:** All 34 monographs, protocols, and reference files below are authored in Turkish (`tr`) to preserve primary philosophical terminology (*kamus*), while their structural metadata, schemas, runnable `examples/`, 24-command CLI tooling, and this executive guide make the entire architecture accessible to international teams.
+> **Language note:** All 35 monographs, protocols, and reference files below are authored in Turkish (`tr`) to preserve primary philosophical terminology (*kamus*), while their structural metadata, schemas, runnable `examples/`, 32-command CLI tooling, SHA-256 verified Open Data Observatory (`data/`), and this executive guide make the entire architecture accessible to international teams.
 
 ### Module 01 — Fault Line & Crisis ([Module Overview](01-Fay-Hatti-ve-Kriz/README.md))
 ![Module 01: Fault Line and Crisis](assets/modul-01-fay-hatti.jpg)
@@ -259,6 +259,7 @@ Uniting such a vast transcontinental geography cannot succeed through 19th-centu
 32. [Turkish Data Sovereignty & Corpus LLM Guide](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) — *Agglutinative morphology, tokenizer-tax mitigation, classical OCR normalization, Emanet PII scrubbing, and citation-verified RAG.*
 33. [Open-Source Waqf & Shura Governance Protocol](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) — *RFC lifecycle, anti-capture Shura council design, ethical licensing, transparent treasury, and deployable charter templates.*
 34. [Multi-Agent Systems & Autonomous AI Audit Protocol](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md) — *Least Privilege & Sandbox, cascading-contamination defense, cryptographic audit trail, 0–20 agent rubric, and `AGT-01..AGT-08`.*
+35. [Open Data Observatory & Empirical Corpus Protocol](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md) — *6 public APIs (`data/`), 41 World Bank countries, 24/24 Wikidata QIDs, 189 Open Library books, 471 OpenAlex, 179 arXiv, 220 HF Turkish AI entries, 571 JSONL records, and 60-item benchmark.*
 
 ### 🎨 New Thematic Banner Showcase
 
@@ -272,16 +273,17 @@ Uniting such a vast transcontinental geography cannot succeed through 19th-centu
 
 This repository is designed not merely to be read, but to be **audited, deployed, and extended**:
 
-* **Interactive Web Portal v5 ([docs/index.html](docs/index.html)):** A zero-dependency, offline-ready PWA (`docs/sw.js`) portal featuring a **Daily Contemplation Card**, **`Ctrl+K` Universal Command Palette**, Light/Dark theme, starred Reading List, 34 study cards with live reading-time estimates, a filterable 24-thinker panorama, a searchable 150-quote anthology, an interactive 130-concept glossary, `localStorage`-backed tracking for all 6 reading tracks, a **Knowledge Graph & Cross-Link Matrix**, a **24-Thinker Dialogue Lab**, an **Interactive Corpus Quiz**, an interactive **12-Week Seminar & 8 Capstone Tracker**, a **12-Case Turkish Red-Teaming Matrix + Live PII/Injection Evaluator**, a **Multi-Agent (`AGT-01..AGT-08`) & Policy Gate Simulator**, a **6-Layer Sovereign Stack Maturity Evaluator**, and a **0–20 Meta-Engineering AI Ethics Self-Assessment Calculator** that exports JSON & Markdown Model Cards.
+* **Interactive Web Portal v6 ([docs/index.html](docs/index.html)):** A zero-dependency, offline-ready PWA (`docs/sw.js` v6) portal featuring a **Daily Contemplation Card**, **`Ctrl+K` Universal Command Palette**, Light/Dark theme, starred Reading List, 35 study cards with live reading-time estimates, a filterable 24-thinker panorama (+ Wikipedia/Wikidata links), a searchable 150-quote anthology, an interactive 130-concept glossary, `localStorage`-backed tracking for all 6 reading tracks, a **Knowledge Graph & Cross-Link Matrix**, a **24-Thinker Dialogue Lab**, an **Interactive Corpus Quiz**, an interactive **12-Week Seminar & 8 Capstone Tracker**, a **12-Case Turkish Red-Teaming Matrix + Live PII/Injection Evaluator**, a **Multi-Agent (`AGT-01..AGT-08`) & Policy Gate Simulator**, a **6-Layer Sovereign Stack Maturity Evaluator**, an **Open Data Observatory (41 World Bank countries)**, a **Scholarly Archive (OpenAlex/arXiv)**, a **Turkish Open AI Catalog (Hugging Face)**, and a **0–20 Meta-Engineering AI Ethics Self-Assessment Calculator** that exports JSON & Markdown Model Cards.
+* **Open Data Observatory ([data/README.md](data/README.md) · [tools/fetch_external_data.py](tools/fetch_external_data.py)):** SHA-256 verified datasets pulled from 6 public APIs (World Bank v2, Wikipedia/Wikidata, Open Library, OpenAlex, Hugging Face Hub, arXiv) plus a deterministic 571-record NFC JSONL Turkish LLM corpus and 60-item concept/security benchmark.
 * **Ready-to-Use Engineering & Governance Templates ([templates/](templates/)) & Working Examples ([examples/](examples/README.md)):**
   * [templates/MODEL_KARTI.md](templates/MODEL_KARTI.md) & [templates/model-card.schema.json](templates/model-card.schema.json) — Human & machine-verifiable AI Model Card contract.
   * [templates/CHARTER.md](templates/CHARTER.md) & [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) — Open-Source Digital Waqf & Shura governance charter and 14-day RFC template.
   * [templates/ETIK_DENETIM_KONTROL_LISTESI.md](templates/ETIK_DENETIM_KONTROL_LISTESI.md) & [templates/SOVEREIGN_STACK_ADR.md](templates/SOVEREIGN_STACK_ADR.md) — Pre-release ethics checklist (`RT-01..RT-12` / `AGT-01..AGT-08`) and 6-layer Sovereign Stack ADR template.
   * [templates/SEMINER_KATILIM_FORMU.md](templates/SEMINER_KATILIM_FORMU.md) — 12-week seminar participation and capstone tracker form.
   * [examples/README.md](examples/README.md) — End-to-end validated `Anadolu-LLM-7B-Sovereign` Model Card, Charter, and `RFC-001` reference bundle.
-* **Automated Quality Assurance:** Zero-dependency Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py) — 27 commands), unit test suite ([tests/test_kulliyat_cli.py](tests/test_kulliyat_cli.py) — 46 tests), and GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
+* **Automated Quality Assurance:** Zero-dependency Python CLI ([tools/kulliyat_cli.py](tools/kulliyat_cli.py) — 32 commands), unit test suite ([tests/test_kulliyat_cli.py](tests/test_kulliyat_cli.py) — 61 tests), and GitHub Actions CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)).
 
-### Python CLI Command Reference (27 Commands)
+### Python CLI Command Reference (32 Commands)
 
 | Command | Purpose |
 | :--- | :--- |
@@ -299,12 +301,17 @@ This repository is designed not merely to be read, but to be **audited, deployed
 | `agent-audit` | Lists/filters the 8 Agentic Red-Team cases (`AGT-01..AGT-08`, 6 Hard Blockers) or validates a multi-agent authority policy JSON (`--policy`) against Module 05 controls. |
 | `sovereign-check` | Evaluates 6-layer Sovereign Stack maturity (`0–30`), assigns a readiness tier, highlights weak layers, and optionally writes a Markdown report (`--write-report`). |
 | `daily` | Generates a deterministic Daily Contemplation & Study Card (1 quote, 1 concept, 1 thinker, 1 study, 1 agent-safety rule) in text, JSON, or Markdown. |
+| `export-llm-corpus` | Builds or verifies (`--check`) the deterministic 571-record NFC JSONL training corpus and 60-item concept/security benchmark. |
+| `dataset-stats` | Validates `data/` JSON/JSONL/CSV files, BOM cleanliness, and `data/manifest.json` SHA-256 checksums. |
+| `havza-data` | Queries World Bank v2 empirical indicators across 10 Basins & 41 sovereign countries (`--kanat`, `--havza`, `--country`, `--sort`). |
+| `bibliography` | Unified search across OpenAlex (471), arXiv (179), and Open Library (189) (`--module`, `--source`, `--min-citations`). |
+| `ai-ecosystem` | Searches the Hugging Face Turkish open-weight model (120) and dataset (100) catalog (`--kind`, `--limit`, `--json`). |
 | `check-project` | Unified Meta-Engineering CI compliance gate verifying both a Model Card JSON (schema + ethics pass) and optional `CHARTER.md` anti-capture governance. |
 | `validate-model-card` | Validates an AI Model Card JSON file against [templates/model-card.schema.json](templates/model-card.schema.json) and Meta-Engineering ethical thresholds. |
 | `init-charter` | Scaffolds a customized Digital Waqf & Shura `CHARTER.md` from [templates/CHARTER.md](templates/CHARTER.md) for any new open-source project. |
 | `init-rfc` | Scaffolds a Shura RFC consultation document from [templates/RFC_SABLONU.md](templates/RFC_SABLONU.md) with a 14-day consultation deadline. |
 | `seminar` | Displays the 12-week *Kâinat Okulu* seminar sheets (`--week 1..12`) and 8 capstone projects with acceptance gates (`--projects`, `--json`). |
-| `graph` | Builds the cross-reference Knowledge Graph (`--top N`, `--mermaid`, `--json`) and 5×5 module matrix across all 34 studies. |
+| `graph` | Builds the cross-reference Knowledge Graph (`--top N`, `--mermaid`, `--json`) and 5×5 module matrix across all 35 studies. |
 | `dialogue` | Generates a comparative intellectual dialogue and concept synthesis between two thinkers (`--t1 Nursi --t2 Topçu`, `--tema`, `--json`). |
 | `quiz` | Runs deterministic or random self-assessment quizzes (`--count`, `--seed`, `--category`, `--json`) from the corpus. |
 | `manifesto` | Generates a modular manifesto summary pack for a reading track (`--rota A..F`) or theme (`--tema`, `--output`). |
@@ -401,7 +408,7 @@ To help international readers navigate the philosophical vocabulary (*kamus*) ru
 
 ## ❓ FAQ for International Readers
 
-**1. Why are the 34 monographs authored in Turkish rather than English?**  
+**1. Why are the 35 monographs authored in Turkish rather than English?**  
 Preserving the original philosophical *kamus* (conceptual vocabulary) is central to the project's diagnosis of intellectual alienation. Many foundational terms — such as *mana-yı harfi*, *kerim devlet*, *imtidad*, and *emanet* — lose critical nuance if flattened into generic English equivalents. At the same time, this executive overview, the TR↔EN glossary, the JSON schemas, and the Python CLI make the entire architecture directly navigable for international researchers and engineers.
 
 **2. Is the 10-Basin / *İttihad-ı İslâm* vision neo-imperialist or exclusionary?**  
@@ -425,7 +432,7 @@ To bridge the Anatolian *kamus* with global scholarly and engineering communitie
 | Phase | Scope & Deliverables | Target Languages | Status |
 | :--- | :--- | :--- | :--- |
 | **Phase 1 — Architectural Bridge** | Full English Executive Overview (`README.en.md`), 25-term TR↔EN Core Glossary, machine-readable JSON schemas, and language-agnostic CLI/Portal tooling. | English (`en`) | **Active / Available** |
-| **Phase 2 — Engineering & Abstracts** | Concise English executive abstracts for all 34 monographs, bilingual `TR / EN` toggle in [docs/index.html](docs/index.html), and full English editions of Module 05 protocols (AI Ethics Rubric, Multi-Agent Audit, Sovereign Stack, Digital Waqf Charter). | English (`en`) | **Next Milestone** |
+| **Phase 2 — Engineering & Abstracts** | Concise English executive abstracts for all 35 monographs, bilingual `TR / EN` toggle in [docs/index.html](docs/index.html), and full English editions of Module 05 protocols (AI Ethics Rubric, Multi-Agent Audit, Sovereign Stack, Digital Waqf Charter). | English (`en`) | **Next Milestone** |
 | **Phase 3 — Basin Partner Editions** | Community-coordinated translations of the executive guide, core glossary, and 12-week seminar handbook using shared terminology sheets and Shura RFC reviews. | Arabic (`ar`), Malay/Indonesian (`ms`/`id`), Bosnian (`bs`), Urdu (`ur`), Azerbaijani/Kazakh/Uzbek (`az`/`kk`/`uz`) | **Planned** |
 | **Phase 4 — Multilingual *Kâinat Okulu* Commons** | Open-source cross-lingual study kits, citation-verified multilingual RAG benchmarks, and federated Digital Waqf educational mirrors. | Multilingual | **Long-Term Horizon** |
 

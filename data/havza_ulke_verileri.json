@@ -1,0 +1,3155 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T09:55:56+00:00",
+  "sources": [
+    {
+      "name": "World Bank Open Data API v2 (Country Meta & Indicators)",
+      "url": "https://data.worldbank.org/",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "indicators_meta": [
+    {
+      "id": "SP.POP.TOTL",
+      "key": "population",
+      "label": "Nüfus"
+    },
+    {
+      "id": "NY.GDP.MKTP.CD",
+      "key": "gdp_usd",
+      "label": "GSYH (ABD$)"
+    },
+    {
+      "id": "NY.GDP.PCAP.CD",
+      "key": "gdp_per_capita_usd",
+      "label": "Kişi başı GSYH (ABD$)"
+    },
+    {
+      "id": "AG.SRF.TOTL.K2",
+      "key": "surface_area_km2",
+      "label": "Yüzölçümü (km²)"
+    },
+    {
+      "id": "IT.NET.USER.ZS",
+      "key": "internet_users_pct",
+      "label": "İnternet kullanıcı oranı (%)"
+    },
+    {
+      "id": "GB.XPD.RSDV.GD.ZS",
+      "key": "rd_pct_gdp",
+      "label": "Ar-Ge harcaması (% GSYH)"
+    },
+    {
+      "id": "SE.ADT.LITR.ZS",
+      "key": "literacy_pct",
+      "label": "Okuryazarlık (%)"
+    },
+    {
+      "id": "SP.URB.TOTL.IN.ZS",
+      "key": "urban_pct",
+      "label": "Kentsel nüfus (%)"
+    },
+    {
+      "id": "EG.FEC.RNEW.ZS",
+      "key": "renewable_energy_pct",
+      "label": "Yenilenebilir enerji (%)"
+    },
+    {
+      "id": "TX.VAL.TECH.MF.ZS",
+      "key": "high_tech_exports_pct",
+      "label": "Yüksek teknoloji ihracatı (%)"
+    },
+    {
+      "id": "SP.POP.0014.TO.ZS",
+      "key": "youth_0_14_pct",
+      "label": "0–14 yaş genç nüfus (%)"
+    }
+  ],
+  "country_count": 41,
+  "warnings": [],
+  "summary": {
+    "kanatlar": {
+      "mavi": {
+        "ulke_sayisi": 6,
+        "toplam_nufus": 168981269,
+        "toplam_gsyh_usd": 2226651007302.97,
+        "toplam_yuzolcumu_km2": 4736934.0,
+        "kisi_basi_gsyh_usd": 13176.91,
+        "agirlikli_internet_pct": 87.08,
+        "agirlikli_arge_pct": 1.043,
+        "agirlikli_okuryazarlik_pct": 98.51,
+        "agirlikli_kentsel_pct": 71.55
+      },
+      "yesil": {
+        "ulke_sayisi": 35,
+        "toplam_nufus": 1474836963,
+        "toplam_gsyh_usd": 7266853789248.92,
+        "toplam_yuzolcumu_km2": 22657346.5,
+        "kisi_basi_gsyh_usd": 4927.23,
+        "agirlikli_internet_pct": 64.16,
+        "agirlikli_arge_pct": 0.595,
+        "agirlikli_okuryazarlik_pct": 77.91,
+        "agirlikli_kentsel_pct": 51.94
+      },
+      "toplam": {
+        "ulke_sayisi": 41,
+        "toplam_nufus": 1643818232,
+        "toplam_gsyh_usd": 9493504796551.89,
+        "toplam_yuzolcumu_km2": 27394280.5,
+        "kisi_basi_gsyh_usd": 5775.28,
+        "agirlikli_internet_pct": 66.52,
+        "agirlikli_arge_pct": 0.711,
+        "agirlikli_okuryazarlik_pct": 80.22,
+        "agirlikli_kentsel_pct": 53.95
+      }
+    },
+    "havzalar": [
+      {
+        "id": "mavi-anadolu",
+        "kanat": "mavi",
+        "kanat_adi": "Mavi Zırh",
+        "ad": "Anadolu & Trakya (Kilit Taşı)",
+        "not": "",
+        "ulke_sayisi": 1,
+        "toplam_nufus": 85878556,
+        "toplam_gsyh_usd": 1602859554620.12,
+        "toplam_yuzolcumu_km2": 785350.0,
+        "kisi_basi_gsyh_usd": 18664.26,
+        "agirlikli_internet_pct": 89.77,
+        "agirlikli_arge_pct": 1.394,
+        "agirlikli_okuryazarlik_pct": 97.26,
+        "agirlikli_kentsel_pct": 89.49
+      },
+      {
+        "id": "mavi-kafkasya",
+        "kanat": "mavi",
+        "kanat_adi": "Mavi Zırh",
+        "ad": "Kafkasya",
+        "not": "",
+        "ulke_sayisi": 1,
+        "toplam_nufus": 10243620,
+        "toplam_gsyh_usd": 75937647058.82,
+        "toplam_yuzolcumu_km2": 86600.0,
+        "kisi_basi_gsyh_usd": 7413.17,
+        "agirlikli_internet_pct": 90.8,
+        "agirlikli_arge_pct": 0.232,
+        "agirlikli_okuryazarlik_pct": 99.78,
+        "agirlikli_kentsel_pct": 58.64
+      },
+      {
+        "id": "mavi-turkistan",
+        "kanat": "mavi",
+        "kanat_adi": "Mavi Zırh",
+        "ad": "Türkistan",
+        "not": "",
+        "ulke_sayisi": 4,
+        "toplam_nufus": 72859093,
+        "toplam_gsyh_usd": 547853805624.03,
+        "toplam_yuzolcumu_km2": 3864984.0,
+        "kisi_basi_gsyh_usd": 7519.36,
+        "agirlikli_internet_pct": 83.39,
+        "agirlikli_arge_pct": 0.131,
+        "agirlikli_okuryazarlik_pct": 99.94,
+        "agirlikli_kentsel_pct": 52.22
+      },
+      {
+        "id": "mavi-kuzey-dogu",
+        "kanat": "mavi",
+        "kanat_adi": "Mavi Zırh",
+        "ad": "Kuzey & Doğu Hafıza",
+        "not": "Kırım, İdil-Ural (Tataristan & Başkurdistan) ve Doğu Türkistan; egemen ülke istatistik toplamına çifte sayım olmaması için eklenmeyen kültürel-tarihî hafıza havzasıdır.",
+        "ulke_sayisi": 0,
+        "toplam_nufus": 0,
+        "toplam_gsyh_usd": 0.0,
+        "toplam_yuzolcumu_km2": 0.0,
+        "kisi_basi_gsyh_usd": null,
+        "agirlikli_internet_pct": null,
+        "agirlikli_arge_pct": null,
+        "agirlikli_okuryazarlik_pct": null,
+        "agirlikli_kentsel_pct": null
+      },
+      {
+        "id": "yesil-balkanlar",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "ad": "Balkanlar / Rumeli",
+        "not": "",
+        "ulke_sayisi": 4,
+        "toplam_nufus": 8894182,
+        "toplam_gsyh_usd": 96724957502.47,
+        "toplam_yuzolcumu_km2": 105673.0,
+        "kisi_basi_gsyh_usd": 10875.08,
+        "agirlikli_internet_pct": 89.48,
+        "agirlikli_arge_pct": 0.242,
+        "agirlikli_okuryazarlik_pct": 97.68,
+        "agirlikli_kentsel_pct": 56.1
+      },
+      {
+        "id": "yesil-magrip",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "ad": "Mağrip & Kuzey Afrika",
+        "not": "",
+        "ulke_sayisi": 5,
+        "toplam_nufus": 224039205,
+        "toplam_gsyh_usd": 938091419062.38,
+        "toplam_yuzolcumu_km2": 5752890.0,
+        "kisi_basi_gsyh_usd": 4187.18,
+        "agirlikli_internet_pct": 78.48,
+        "agirlikli_arge_pct": 0.76,
+        "agirlikli_okuryazarlik_pct": 80.92,
+        "agirlikli_kentsel_pct": 56.37
+      },
+      {
+        "id": "yesil-sahel-dogu-afrika",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "ad": "Sahel & Doğu Afrika",
+        "not": "",
+        "ulke_sayisi": 7,
+        "toplam_nufus": 151936384,
+        "toplam_gsyh_usd": 163073320619.68,
+        "toplam_yuzolcumu_km2": 7361795.0,
+        "kisi_basi_gsyh_usd": 1073.3,
+        "agirlikli_internet_pct": 27.15,
+        "agirlikli_arge_pct": 0.149,
+        "agirlikli_okuryazarlik_pct": 39.51,
+        "agirlikli_kentsel_pct": 34.26
+      },
+      {
+        "id": "yesil-kalbgah-horasan",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "ad": "Kalbgâh & Horasan",
+        "not": "",
+        "ulke_sayisi": 14,
+        "toplam_nufus": 336895335,
+        "toplam_gsyh_usd": 3270645397606.21,
+        "toplam_yuzolcumu_km2": 6240107.7,
+        "kisi_basi_gsyh_usd": 9708.19,
+        "agirlikli_internet_pct": 66.39,
+        "agirlikli_arge_pct": 0.714,
+        "agirlikli_okuryazarlik_pct": 83.67,
+        "agirlikli_kentsel_pct": 66.92
+      },
+      {
+        "id": "yesil-guney-asya",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "ad": "Güney Asya",
+        "not": "",
+        "ulke_sayisi": 2,
+        "toplam_nufus": 430906453,
+        "toplam_gsyh_usd": 864948278724.83,
+        "toplam_yuzolcumu_km2": 943670.0,
+        "kisi_basi_gsyh_usd": 2007.28,
+        "agirlikli_internet_pct": 55.69,
+        "agirlikli_arge_pct": 0.168,
+        "agirlikli_okuryazarlik_pct": 68.26,
+        "agirlikli_kentsel_pct": 36.96
+      },
+      {
+        "id": "yesil-nusantarya",
+        "kanat": "yesil",
+        "kanat_adi": "Yeşil Ruh",
+        "ad": "Nusantarya (Güneydoğu Asya)",
+        "not": "",
+        "ulke_sayisi": 3,
+        "toplam_nufus": 322165404,
+        "toplam_gsyh_usd": 1933370415733.36,
+        "toplam_yuzolcumu_km2": 2253210.8,
+        "kisi_basi_gsyh_usd": 6001.17,
+        "agirlikli_internet_pct": 79.97,
+        "agirlikli_arge_pct": 0.459,
+        "agirlikli_okuryazarlik_pct": 95.97,
+        "agirlikli_kentsel_pct": 61.43
+      }
+    ]
+  },
+  "countries": [
+    {
+      "iso3": "TUR",
+      "iso2": "TR",
+      "name_common": "Turkiye",
+      "name_official": "Turkiye",
+      "havza_id": "mavi-anadolu",
+      "havza_ad": "Anadolu & Trakya (Kilit Taşı)",
+      "kanat": "mavi",
+      "kanat_adi": "Mavi Zırh",
+      "capital": "Ankara",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "area_km2": 785350.0,
+      "rest_population": 85878556.0,
+      "lat": 39.7153,
+      "lng": 32.3606,
+      "indicators": {
+        "population": {
+          "value": 85878556.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 1602859554620.12,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 18664.2583,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 785350.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 89.7702,
+          "year": 2025,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 1.3936,
+          "year": 2023,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 97.26,
+          "year": 2021,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 89.4941,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 12.0,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 6.063,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 21.0229,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "AZE",
+      "iso2": "AZ",
+      "name_common": "Azerbaijan",
+      "name_official": "Azerbaijan",
+      "havza_id": "mavi-kafkasya",
+      "havza_ad": "Kafkasya",
+      "kanat": "mavi",
+      "kanat_adi": "Mavi Zırh",
+      "capital": "Baku",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "area_km2": 86600.0,
+      "rest_population": 10243620.0,
+      "lat": 40.3834,
+      "lng": 49.8932,
+      "indicators": {
+        "population": {
+          "value": 10243620.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 75937647058.8235,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 7413.1652,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 86600.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 90.8,
+          "year": 2025,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.2322,
+          "year": 2025,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 99.78,
+          "year": 2023,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 58.6371,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 1.3,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 2.6911,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 21.2005,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "KAZ",
+      "iso2": "KZ",
+      "name_common": "Kazakhstan",
+      "name_official": "Kazakhstan",
+      "havza_id": "mavi-turkistan",
+      "havza_ad": "Türkistan",
+      "kanat": "mavi",
+      "kanat_adi": "Mavi Zırh",
+      "capital": "Astana",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "area_km2": 2724902.0,
+      "rest_population": 20843754.0,
+      "lat": 51.1879,
+      "lng": 71.4382,
+      "indicators": {
+        "population": {
+          "value": 20843754.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 306329810665.31,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 14696.4799,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 2724902.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 93.3917,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.1607,
+          "year": 2024,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 99.86,
+          "year": 2021,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 62.3856,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 2.0,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 40.3221,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 29.1374,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "UZB",
+      "iso2": "UZ",
+      "name_common": "Uzbekistan",
+      "name_official": "Uzbekistan",
+      "havza_id": "mavi-turkistan",
+      "havza_ad": "Türkistan",
+      "kanat": "mavi",
+      "kanat_adi": "Mavi Zırh",
+      "capital": "Tashkent",
+      "region": "Europe & Central Asia",
+      "income_level": "Lower middle income",
+      "area_km2": 448923.0,
+      "rest_population": 37053428.0,
+      "lat": 41.3052,
+      "lng": 69.269,
+      "indicators": {
+        "population": {
+          "value": 37053428.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 169071621507.608,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 4562.9144,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 448923.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 89.5055,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.0987,
+          "year": 2024,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 100.0,
+          "year": 2022,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 51.0173,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 1.0,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 1.4211,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 31.2905,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "TKM",
+      "iso2": "TM",
+      "name_common": "Turkmenistan",
+      "name_official": "Turkmenistan",
+      "havza_id": "mavi-turkistan",
+      "havza_ad": "Türkistan",
+      "kanat": "mavi",
+      "kanat_adi": "Mavi Zırh",
+      "capital": "Ashgabat",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "area_km2": 491209.0,
+      "rest_population": 7618847.0,
+      "lat": 37.9509,
+      "lng": 58.3794,
+      "indicators": {
+        "population": {
+          "value": 7618847.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 49828621355.6516,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 6540.1788,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 491209.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 17.9903,
+          "year": 2016,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.0902,
+          "year": 2023,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 99.9,
+          "year": 2022,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 47.1054,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 0.1,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 31.2185,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "KGZ",
+      "iso2": "KG",
+      "name_common": "Kyrgyz Republic",
+      "name_official": "Kyrgyz Republic",
+      "havza_id": "mavi-turkistan",
+      "havza_ad": "Türkistan",
+      "kanat": "mavi",
+      "kanat_adi": "Mavi Zırh",
+      "capital": "Bishkek",
+      "region": "Europe & Central Asia",
+      "income_level": "Lower middle income",
+      "area_km2": 199950.0,
+      "rest_population": 7343064.0,
+      "lat": 42.8851,
+      "lng": 74.6057,
+      "indicators": {
+        "population": {
+          "value": 7343064.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 22623752095.4613,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 3080.9689,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 199950.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 92.0286,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.0507,
+          "year": 2024,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "urban_pct": {
+          "value": 34.7464,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 27.6,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 27.4697,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 31.9082,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "BIH",
+      "iso2": "BA",
+      "name_common": "Bosnia and Herzegovina",
+      "name_official": "Bosnia and Herzegovina",
+      "havza_id": "yesil-balkanlar",
+      "havza_ad": "Balkanlar / Rumeli",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Sarajevo",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "area_km2": 51210.0,
+      "rest_population": 3140095.0,
+      "lat": 43.8607,
+      "lng": 18.4214,
+      "indicators": {
+        "population": {
+          "value": 3140095.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 33509972470.0722,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 10671.6429,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 51210.0,
+          "year": 2023,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 90.1084,
+          "year": 2025,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.2043,
+          "year": 2024,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "urban_pct": {
+          "value": 52.6915,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 36.6,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 6.2475,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 12.8485,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "ALB",
+      "iso2": "AL",
+      "name_common": "Albania",
+      "name_official": "Albania",
+      "havza_id": "yesil-balkanlar",
+      "havza_ad": "Balkanlar / Rumeli",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Tirane",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "area_km2": 28750.0,
+      "rest_population": 2349622.0,
+      "lat": 41.3317,
+      "lng": 19.8172,
+      "indicators": {
+        "population": {
+          "value": 2349622.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 30511562038.7526,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 12985.7322,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 28750.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 85.8639,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.2,
+          "year": 2022,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 97.68,
+          "year": 2023,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 58.8715,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 41.9,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 1.5294,
+          "year": 2024,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 16.6062,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "MKD",
+      "iso2": "MK",
+      "name_common": "North Macedonia",
+      "name_official": "North Macedonia",
+      "havza_id": "yesil-balkanlar",
+      "havza_ad": "Balkanlar / Rumeli",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Skopje",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "area_km2": 25713.0,
+      "rest_population": 1820509.0,
+      "lat": 42.0024,
+      "lng": 21.4361,
+      "indicators": {
+        "population": {
+          "value": 1820509.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 20222114609.8816,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 11107.9454,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 25713.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 93.1,
+          "year": 2025,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.3678,
+          "year": 2024,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "urban_pct": {
+          "value": 62.891,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 19.5,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 6.264,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 16.5298,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "XKX",
+      "iso2": "XK",
+      "name_common": "Kosovo",
+      "name_official": "Kosovo",
+      "havza_id": "yesil-balkanlar",
+      "havza_ad": "Balkanlar / Rumeli",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Pristina",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "area_km2": null,
+      "rest_population": 1583956.0,
+      "lat": 42.565,
+      "lng": 20.926,
+      "indicators": {
+        "population": {
+          "value": 1583956.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 12481308383.7605,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 7879.8328,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "internet_users_pct": {
+          "value": 89.443,
+          "year": 2018,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "urban_pct": {
+          "value": 50.9261,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 19.9864,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "MAR",
+      "iso2": "MA",
+      "name_common": "Morocco",
+      "name_official": "Morocco",
+      "havza_id": "yesil-magrip",
+      "havza_ad": "Mağrip & Kuzey Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Rabat",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "area_km2": 446550.0,
+      "rest_population": 38430770.0,
+      "lat": 33.9905,
+      "lng": -6.8704,
+      "indicators": {
+        "population": {
+          "value": 38430770.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 183972813706.512,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 4713.4238,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 446550.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 91.1813,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "urban_pct": {
+          "value": 63.1279,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 10.9,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 3.6221,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 25.1995,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "DZA",
+      "iso2": "DZ",
+      "name_common": "Algeria",
+      "name_official": "Algeria",
+      "havza_id": "yesil-magrip",
+      "havza_ad": "Mağrip & Kuzey Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Algiers",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Upper middle income",
+      "area_km2": 2381740.0,
+      "rest_population": 47435312.0,
+      "lat": 36.7397,
+      "lng": 3.05097,
+      "indicators": {
+        "population": {
+          "value": 47435312.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 287031225987.736,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 6051.0032,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 2381740.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 77.4178,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.4345,
+          "year": 2024,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "urban_pct": {
+          "value": 75.8187,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 0.1,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 2.021,
+          "year": 2024,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 29.9255,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "TUN",
+      "iso2": "TN",
+      "name_common": "Tunisia",
+      "name_official": "Tunisia",
+      "havza_id": "yesil-magrip",
+      "havza_ad": "Mağrip & Kuzey Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Tunis",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "area_km2": 163610.0,
+      "rest_population": 12348573.0,
+      "lat": 36.7899,
+      "lng": 10.21,
+      "indicators": {
+        "population": {
+          "value": 12348573.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 57278949476.0729,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 4638.5076,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 163610.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 77.7,
+          "year": 2025,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.7466,
+          "year": 2019,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 86.25,
+          "year": 2023,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 70.7029,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 11.6,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 7.3185,
+          "year": 2024,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 23.5609,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "LBY",
+      "iso2": "LY",
+      "name_common": "Libya",
+      "name_official": "Libya",
+      "havza_id": "yesil-magrip",
+      "havza_ad": "Mağrip & Kuzey Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Tripoli",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Upper middle income",
+      "area_km2": 1759540.0,
+      "rest_population": 7458555.0,
+      "lat": 32.8578,
+      "lng": 13.1072,
+      "indicators": {
+        "population": {
+          "value": 7458555.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 44553798501.5151,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 5973.5161,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 1759540.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 81.9545,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "urban_pct": {
+          "value": 87.9112,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 3.1,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 0.6047,
+          "year": 2019,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 26.8472,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "EGY",
+      "iso2": "EG",
+      "name_common": "Egypt, Arab Rep.",
+      "name_official": "Egypt, Arab Rep.",
+      "havza_id": "yesil-magrip",
+      "havza_ad": "Mağrip & Kuzey Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Cairo",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "area_km2": 1001450.0,
+      "rest_population": 118365995.0,
+      "lat": 30.0982,
+      "lng": 31.2461,
+      "indicators": {
+        "population": {
+          "value": 118365995.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 365254631390.544,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 3085.8071,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 1001450.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 74.6484,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 1.0176,
+          "year": 2024,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 80.36,
+          "year": 2024,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 42.9043,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 6.1,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 5.1111,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 31.5563,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "MRT",
+      "iso2": "MR",
+      "name_common": "Mauritania",
+      "name_official": "Mauritania",
+      "havza_id": "yesil-sahel-dogu-afrika",
+      "havza_ad": "Sahel & Doğu Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Nouakchott",
+      "region": "Sub-Saharan Africa ",
+      "income_level": "Lower middle income",
+      "area_km2": 1030700.0,
+      "rest_population": 5315065.0,
+      "lat": 18.2367,
+      "lng": -15.9824,
+      "indicators": {
+        "population": {
+          "value": 5315065.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 12358009683.1811,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 2325.091,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 1030700.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 45.7794,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.0102,
+          "year": 2018,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 59.53,
+          "year": 2020,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 61.4888,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 19.6,
+          "year": 2022,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 6.3666,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 42.3846,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "MLI",
+      "iso2": "ML",
+      "name_common": "Mali",
+      "name_official": "Mali",
+      "havza_id": "yesil-sahel-dogu-afrika",
+      "havza_ad": "Sahel & Doğu Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Bamako",
+      "region": "Sub-Saharan Africa ",
+      "income_level": "Low income",
+      "area_km2": 1241238.0,
+      "rest_population": 25198821.0,
+      "lat": 13.5667,
+      "lng": -7.50034,
+      "indicators": {
+        "population": {
+          "value": 25198821.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 30134169939.2029,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 1195.8563,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 1241238.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 36.8015,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.1465,
+          "year": 2023,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 35.63,
+          "year": 2024,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 32.2127,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 71.1,
+          "year": 2022,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 8.2169,
+          "year": 2024,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 45.7939,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "NER",
+      "iso2": "NE",
+      "name_common": "Niger",
+      "name_official": "Niger",
+      "havza_id": "yesil-sahel-dogu-afrika",
+      "havza_ad": "Sahel & Doğu Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Niamey",
+      "region": "Sub-Saharan Africa ",
+      "income_level": "Low income",
+      "area_km2": 1267000.0,
+      "rest_population": 27917831.0,
+      "lat": 13.514,
+      "lng": 2.1073,
+      "indicators": {
+        "population": {
+          "value": 27917831.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 21229612234.7722,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 760.432,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 1267000.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 39.4691,
+          "year": 2025,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "literacy_pct": {
+          "value": 35.61,
+          "year": 2022,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 18.3741,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 79.6,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 1.5129,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 46.2264,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "TCD",
+      "iso2": "TD",
+      "name_common": "Chad",
+      "name_official": "Chad",
+      "havza_id": "yesil-sahel-dogu-afrika",
+      "havza_ad": "Sahel & Doğu Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "N'Djamena",
+      "region": "Sub-Saharan Africa ",
+      "income_level": "Low income",
+      "area_km2": 1284000.0,
+      "rest_population": 21003705.0,
+      "lat": 12.1048,
+      "lng": 15.0445,
+      "indicators": {
+        "population": {
+          "value": 21003705.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 21465515792.7129,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 1021.9871,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 1284000.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 12.6269,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.2329,
+          "year": 2016,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 30.63,
+          "year": 2019,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 27.5659,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 70.0,
+          "year": 2022,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 45.9616,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "SDN",
+      "iso2": "SD",
+      "name_common": "Sudan",
+      "name_official": "Sudan",
+      "havza_id": "yesil-sahel-dogu-afrika",
+      "havza_ad": "Sahel & Doğu Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Khartoum",
+      "region": "Sub-Saharan Africa ",
+      "income_level": "Low income",
+      "area_km2": 1878000.0,
+      "rest_population": 51662147.0,
+      "lat": 15.5932,
+      "lng": 32.5363,
+      "indicators": {
+        "population": {
+          "value": 51662147.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 60162634574.4599,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 1164.5399,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 1878000.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 18.6,
+          "year": 2017,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "urban_pct": {
+          "value": 34.9349,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 61.0,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 2.2024,
+          "year": 2018,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 40.2133,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "SOM",
+      "iso2": "SO",
+      "name_common": "Somalia, Fed. Rep.",
+      "name_official": "Somalia, Fed. Rep.",
+      "havza_id": "yesil-sahel-dogu-afrika",
+      "havza_ad": "Sahel & Doğu Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Mogadishu",
+      "region": "Sub-Saharan Africa ",
+      "income_level": "Low income",
+      "area_km2": 637657.0,
+      "rest_population": 19654739.0,
+      "lat": 2.07515,
+      "lng": 45.3254,
+      "indicators": {
+        "population": {
+          "value": 19654739.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 13234000000.0,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 673.3236,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 637657.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 27.9402,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "literacy_pct": {
+          "value": 54.12,
+          "year": 2022,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 55.1399,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 95.4,
+          "year": 2022,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 46.5539,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "DJI",
+      "iso2": "DJ",
+      "name_common": "Djibouti",
+      "name_official": "Djibouti",
+      "havza_id": "yesil-sahel-dogu-afrika",
+      "havza_ad": "Sahel & Doğu Afrika",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Djibouti",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "area_km2": 23200.0,
+      "rest_population": 1184076.0,
+      "lat": 11.5806,
+      "lng": 43.1425,
+      "indicators": {
+        "population": {
+          "value": 1184076.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 4489378395.35,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 3791.4614,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 23200.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 65.2989,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "urban_pct": {
+          "value": 72.9759,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 26.9,
+          "year": 2022,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 3.2755,
+          "year": 2023,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 28.8031,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "SAU",
+      "iso2": "SA",
+      "name_common": "Saudi Arabia",
+      "name_official": "Saudi Arabia",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Riyadh",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "area_km2": 2149690.0,
+      "rest_population": 36973555.0,
+      "lat": 24.6748,
+      "lng": 46.6977,
+      "indicators": {
+        "population": {
+          "value": 36973555.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 1273554666666.67,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 34445.0153,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 2149690.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 100.0,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.6268,
+          "year": 2024,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 97.93,
+          "year": 2024,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 84.6123,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 0.1,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 0.493,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 23.6211,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "PSE",
+      "iso2": "PS",
+      "name_common": "West Bank and Gaza",
+      "name_official": "West Bank and Gaza",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "area_km2": 6025.0,
+      "rest_population": 5413596.0,
+      "lat": null,
+      "lng": null,
+      "indicators": {
+        "population": {
+          "value": 5413596.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 17167100000.0,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 3171.1084,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 6025.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 86.6377,
+          "year": 2023,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "literacy_pct": {
+          "value": 97.8766,
+          "year": 2025,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 87.3819,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 15.4,
+          "year": 2022,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 1.8434,
+          "year": 2023,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 37.5909,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "JOR",
+      "iso2": "JO",
+      "name_common": "Jordan",
+      "name_official": "Jordan",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Amman",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Upper middle income",
+      "area_km2": 89318.0,
+      "rest_population": 11520684.0,
+      "lat": 31.9497,
+      "lng": 35.9263,
+      "indicators": {
+        "population": {
+          "value": 11520684.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 61610052535.2113,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 5347.7773,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 89318.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 95.6224,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.635,
+          "year": 2016,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 94.07,
+          "year": 2025,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 93.2085,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 11.5,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 1.2815,
+          "year": 2024,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 30.1962,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "SYR",
+      "iso2": "SY",
+      "name_common": "Syrian Arab Republic",
+      "name_official": "Syrian Arab Republic",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Damascus",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Low income",
+      "area_km2": 185180.0,
+      "rest_population": 25731836.0,
+      "lat": 33.5146,
+      "lng": 36.3119,
+      "indicators": {
+        "population": {
+          "value": 25731836.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 23737634644.3994,
+          "year": 2022,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 1056.7826,
+          "year": 2022,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 185180.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 33.77,
+          "year": 2018,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.042,
+          "year": 2022,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 94.42,
+          "year": 2021,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 72.0836,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 1.1,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 28.4407,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "LBN",
+      "iso2": "LB",
+      "name_common": "Lebanon",
+      "name_official": "Lebanon",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Beirut",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "area_km2": 10452.0,
+      "rest_population": 5849421.0,
+      "lat": 33.8872,
+      "lng": 35.5134,
+      "indicators": {
+        "population": {
+          "value": 5849421.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 36878382491.6201,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 6304.621,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 10452.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 80.634,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "literacy_pct": {
+          "value": 92.01,
+          "year": 2019,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 90.9602,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 6.8,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 2.8959,
+          "year": 2024,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 25.5877,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "IRQ",
+      "iso2": "IQ",
+      "name_common": "Iraq",
+      "name_official": "Iraq",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Baghdad",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Upper middle income",
+      "area_km2": 435050.0,
+      "rest_population": 47020774.0,
+      "lat": 33.3302,
+      "lng": 44.394,
+      "indicators": {
+        "population": {
+          "value": 47020774.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 229225210891.748,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 4874.9774,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 435050.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 81.4745,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.0407,
+          "year": 2021,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 85.6,
+          "year": 2025,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 69.9397,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 1.1,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 36.027,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "ARE",
+      "iso2": "AE",
+      "name_common": "United Arab Emirates",
+      "name_official": "United Arab Emirates",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Abu Dhabi",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "area_km2": 98647.9,
+      "rest_population": 11513149.0,
+      "lat": 24.4764,
+      "lng": 54.3705,
+      "indicators": {
+        "population": {
+          "value": 11513149.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 614398363861.427,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 53364.9277,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 98647.9,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 100.0,
+          "year": 2025,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 1.469,
+          "year": 2021,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 98.85,
+          "year": 2025,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 85.9618,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 1.0,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 8.9603,
+          "year": 2023,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 15.9774,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "QAT",
+      "iso2": "QA",
+      "name_common": "Qatar",
+      "name_official": "Qatar",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Doha",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "area_km2": 11636.8,
+      "rest_population": 2873401.0,
+      "lat": 25.2948,
+      "lng": 51.5082,
+      "indicators": {
+        "population": {
+          "value": 2873401.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 215559590919.661,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 75018.9726,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 11636.8,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 98.0854,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.6806,
+          "year": 2021,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 99.32,
+          "year": 2024,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 99.3593,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 0.0,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 2.8065,
+          "year": 2024,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 15.0003,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "KWT",
+      "iso2": "KW",
+      "name_common": "Kuwait",
+      "name_official": "Kuwait",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Kuwait City",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "area_km2": 17820.0,
+      "rest_population": 4865298.0,
+      "lat": 29.3721,
+      "lng": 47.9824,
+      "indicators": {
+        "population": {
+          "value": 4865298.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 157209026926.418,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 32312.312,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 17820.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 100.0,
+          "year": 2025,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.0892,
+          "year": 2024,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 96.46,
+          "year": 2020,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 100.0,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 0.1,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 1.5937,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 17.9731,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "OMN",
+      "iso2": "OM",
+      "name_common": "Oman",
+      "name_official": "Oman",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Muscat",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "area_km2": 309500.0,
+      "rest_population": 5494691.0,
+      "lat": 23.6105,
+      "lng": 58.5874,
+      "indicators": {
+        "population": {
+          "value": 5494691.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 109726984321.35,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 19969.6369,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 309500.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 95.2517,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.3891,
+          "year": 2024,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 97.36,
+          "year": 2024,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 79.4781,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 0.1,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 4.6696,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 24.3203,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "BHR",
+      "iso2": "BH",
+      "name_common": "Bahrain",
+      "name_official": "Bahrain",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Manama",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "area_km2": 800.0,
+      "rest_population": 1603260.0,
+      "lat": 26.1921,
+      "lng": 50.5354,
+      "indicators": {
+        "population": {
+          "value": 1603260.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 48965725531.9149,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 30541.3505,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 800.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 100.0,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.2195,
+          "year": 2025,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 97.82,
+          "year": 2024,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 100.0,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 0.0,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 0.3763,
+          "year": 2024,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 18.4204,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "YEM",
+      "iso2": "YE",
+      "name_common": "Yemen, Rep.",
+      "name_official": "Yemen, Rep.",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Sana'a",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Low income",
+      "area_km2": 527968.0,
+      "rest_population": 41773878.0,
+      "lat": 15.352,
+      "lng": 44.2075,
+      "indicators": {
+        "population": {
+          "value": 41773878.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 21606160663.0318,
+          "year": 2018,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 633.8872,
+          "year": 2018,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 527968.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 17.491,
+          "year": 2019,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "urban_pct": {
+          "value": 37.0337,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 3.7,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 6.3946,
+          "year": 2024,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 41.0204,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "IRN",
+      "iso2": "IR",
+      "name_common": "Iran, Islamic Rep.",
+      "name_official": "Iran, Islamic Rep.",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Tehran",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Upper middle income",
+      "area_km2": 1745150.0,
+      "rest_population": 92417681.0,
+      "lat": 35.6878,
+      "lng": 51.4447,
+      "indicators": {
+        "population": {
+          "value": 92417681.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 443227989277.014,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 4795.922,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 1745150.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 85.3404,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.684,
+          "year": 2021,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 89.2396,
+          "year": 2024,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 77.3762,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 0.9,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 1.3482,
+          "year": 2023,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 22.0217,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "AFG",
+      "iso2": "AF",
+      "name_common": "Afghanistan",
+      "name_official": "Afghanistan",
+      "havza_id": "yesil-kalbgah-horasan",
+      "havza_ad": "Kalbgâh & Horasan",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Kabul",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Low income",
+      "area_km2": 652870.0,
+      "rest_population": 43844111.0,
+      "lat": 34.5228,
+      "lng": 69.1761,
+      "indicators": {
+        "population": {
+          "value": 43844111.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 17778508875.7396,
+          "year": 2024,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 416.8711,
+          "year": 2024,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 652870.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 16.095,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "literacy_pct": {
+          "value": 37.27,
+          "year": 2021,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 25.9402,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 20.0,
+          "year": 2022,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 0.0,
+          "year": 2019,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 42.5609,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "PAK",
+      "iso2": "PK",
+      "name_common": "Pakistan",
+      "name_official": "Pakistan",
+      "havza_id": "yesil-guney-asya",
+      "havza_ad": "Güney Asya",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Islamabad",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "area_km2": 796100.0,
+      "rest_population": 255219554.0,
+      "lat": 30.5167,
+      "lng": 72.8,
+      "indicators": {
+        "population": {
+          "value": 255219554.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 408629049469.252,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 1601.0883,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 796100.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 57.2528,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.1676,
+          "year": 2025,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 60.87,
+          "year": 2025,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 39.5256,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 41.6,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 1.6956,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 36.2441,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "BGD",
+      "iso2": "BD",
+      "name_common": "Bangladesh",
+      "name_official": "Bangladesh",
+      "havza_id": "yesil-guney-asya",
+      "havza_ad": "Güney Asya",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Dhaka",
+      "region": "South Asia",
+      "income_level": "Lower middle income",
+      "area_km2": 147570.0,
+      "rest_population": 175686899.0,
+      "lat": 23.7055,
+      "lng": 90.4113,
+      "indicators": {
+        "population": {
+          "value": 175686899.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 456319229255.578,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 2597.3435,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 147570.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 53.4217,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "literacy_pct": {
+          "value": 79.0,
+          "year": 2022,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 33.2396,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 25.0,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 0.5395,
+          "year": 2018,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 27.6457,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "IDN",
+      "iso2": "ID",
+      "name_common": "Indonesia",
+      "name_official": "Indonesia",
+      "havza_id": "yesil-nusantarya",
+      "havza_ad": "Nusantarya (Güneydoğu Asya)",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Jakarta",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "area_km2": 1916906.8,
+      "rest_population": 285721236.0,
+      "lat": -6.19752,
+      "lng": 106.83,
+      "indicators": {
+        "population": {
+          "value": 285721236.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 1445642584144.51,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 5059.626,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 1916906.8,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 77.6324,
+          "year": 2025,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.2807,
+          "year": 2020,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 96.0,
+          "year": 2020,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 59.3929,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 20.2,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 10.5431,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 24.2473,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "MYS",
+      "iso2": "MY",
+      "name_common": "Malaysia",
+      "name_official": "Malaysia",
+      "havza_id": "yesil-nusantarya",
+      "havza_ad": "Nusantarya (Güneydoğu Asya)",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Kuala Lumpur",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "area_km2": 330534.0,
+      "rest_population": 35977838.0,
+      "lat": 3.12433,
+      "lng": 101.684,
+      "indicators": {
+        "population": {
+          "value": 35977838.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 472730756806.516,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 13139.4987,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 330534.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 98.2801,
+          "year": 2025,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 1.0115,
+          "year": 2022,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 95.77,
+          "year": 2022,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 77.3949,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 7.5,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 56.9009,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 21.3092,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    },
+    {
+      "iso3": "BRN",
+      "iso2": "BN",
+      "name_common": "Brunei Darussalam",
+      "name_official": "Brunei Darussalam",
+      "havza_id": "yesil-nusantarya",
+      "havza_ad": "Nusantarya (Güneydoğu Asya)",
+      "kanat": "yesil",
+      "kanat_adi": "Yeşil Ruh",
+      "capital": "Bandar Seri Begawan",
+      "region": "East Asia & Pacific",
+      "income_level": "High income",
+      "area_km2": 5770.0,
+      "rest_population": 466330.0,
+      "lat": 4.94199,
+      "lng": 114.946,
+      "indicators": {
+        "population": {
+          "value": 466330.0,
+          "year": 2025,
+          "indicator": "SP.POP.TOTL"
+        },
+        "gdp_usd": {
+          "value": 14997074782.3294,
+          "year": 2025,
+          "indicator": "NY.GDP.MKTP.CD"
+        },
+        "gdp_per_capita_usd": {
+          "value": 32159.7898,
+          "year": 2025,
+          "indicator": "NY.GDP.PCAP.CD"
+        },
+        "surface_area_km2": {
+          "value": 5770.0,
+          "year": 2024,
+          "indicator": "AG.SRF.TOTL.K2"
+        },
+        "internet_users_pct": {
+          "value": 96.2983,
+          "year": 2024,
+          "indicator": "IT.NET.USER.ZS"
+        },
+        "rd_pct_gdp": {
+          "value": 0.2776,
+          "year": 2018,
+          "indicator": "GB.XPD.RSDV.GD.ZS"
+        },
+        "literacy_pct": {
+          "value": 96.38,
+          "year": 2021,
+          "indicator": "SE.ADT.LITR.ZS"
+        },
+        "urban_pct": {
+          "value": 75.011,
+          "year": 2025,
+          "indicator": "SP.URB.TOTL.IN.ZS"
+        },
+        "renewable_energy_pct": {
+          "value": 0.0,
+          "year": 2021,
+          "indicator": "EG.FEC.RNEW.ZS"
+        },
+        "high_tech_exports_pct": {
+          "value": 1.1221,
+          "year": 2025,
+          "indicator": "TX.VAL.TECH.MF.ZS"
+        },
+        "youth_0_14_pct": {
+          "value": 20.6259,
+          "year": 2025,
+          "indicator": "SP.POP.0014.TO.ZS"
+        }
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-const CACHE_NAME = "anadolu-mefkuresi-portal-v5";
+const CACHE_NAME = "anadolu-mefkuresi-portal-v6";
 const CORE_ASSETS = [
   "./",
   "./index.html",

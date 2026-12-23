@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T09:56:04+00:00",
+  "file_count": 11,
+  "total_bytes": 1448418,
+  "total_records": 1566,
+  "files": [
+    {
+      "file": "havza_ulke_verileri.json",
+      "sha256": "0437ec8e0e6898ef92f7f196806648d351bfe652b94d7ece1a5e8d52a21bab6a",
+      "bytes": 85443,
+      "records": 41,
+      "source": "REST Countries v3.1 + World Bank API v2",
+      "license": "MPL-2.0 / CC-BY-4.0",
+      "format": "json"
+    },
+    {
+      "file": "havza_ulke_verileri.csv",
+      "sha256": "12080b2e8437e2d7ecfcd8712bb82192392a964e181bce79ff81bf56681cd1b5",
+      "bytes": 10918,
+      "records": 41,
+      "source": "REST Countries v3.1 + World Bank API v2",
+      "license": "MPL-2.0 / CC-BY-4.0",
+      "format": "csv"
+    },
+    {
+      "file": "mutefekkir_profilleri.json",
+      "sha256": "44bb5589bb4cde8443f5678f2f105bb50e3e4a516d3253f01b98f41d937b9e3e",
+      "bytes": 112076,
+      "records": 24,
+      "source": "Wikipedia TR/EN + Wikidata + Open Library",
+      "license": "CC-BY-SA-4.0 / CC0-1.0",
+      "format": "json"
+    },
+    {
+      "file": "akademik_bibliyografya.json",
+      "sha256": "4b94812b124d5aea0475a136547c42a9254b4156f9bb55945447ed2cda736a4f",
+      "bytes": 313222,
+      "records": 471,
+      "source": "OpenAlex Works API",
+      "license": "CC0-1.0",
+      "format": "json"
+    },
+    {
+      "file": "akademik_bibliyografya.csv",
+      "sha256": "87fa55cf0642c9dd1d8aec7095f8a1cf4484ccc8307580d0f8fdee1b84e66e3d",
+      "bytes": 150484,
+      "records": 471,
+      "source": "OpenAlex Works API",
+      "license": "CC0-1.0",
+      "format": "csv"
+    },
+    {
+      "file": "turkce_ai_ekosistemi.json",
+      "sha256": "987d6ee5c99303c237d22121bb819edee85e05f63243bc436546406eb032a490",
+      "bytes": 121854,
+      "records": 220,
+      "source": "Hugging Face Hub Public API",
+      "license": "Per-repository",
+      "format": "json"
+    },
+    {
+      "file": "turkce_ai_ekosistemi.csv",
+      "sha256": "79c7998e80e0bed91025ad8a1c255a0689cfc9cd634a91f085ef1271e127401c",
+      "bytes": 57611,
+      "records": 220,
+      "source": "Hugging Face Hub Public API",
+      "license": "Per-repository",
+      "format": "csv"
+    },
+    {
+      "file": "arxiv_arastirmalar.json",
+      "sha256": "9c15a6966de64eaf2b0a81a2cb06e1a6bac2dafd68ad2c4bde93e8efcc9c196d",
+      "bytes": 171608,
+      "records": 179,
+      "source": "arXiv Atom API",
+      "license": "arXiv / CC",
+      "format": "json"
+    },
+    {
+      "file": "arxiv_arastirmalar.csv",
+      "sha256": "bfed1c32dfd30c31424ac613a320b176684fd9f10d3b385c4f081c89d195a71d",
+      "bytes": 50146,
+      "records": 179,
+      "source": "arXiv Atom API",
+      "license": "arXiv / CC",
+      "format": "csv"
+    },
+    {
+      "file": "kulliyat_llm_egitim_verisi.jsonl",
+      "sha256": "262801aa91f10b9693912ce41facab6c9793ca099aa94aa278365cd8e2d9002e",
+      "bytes": 350297,
+      "records": 571,
+      "source": "Anadolu Mefkuresi Külliyatı (Deterministik)",
+      "license": "MIT",
+      "format": "jsonl"
+    },
+    {
+      "file": "kulliyat_kavram_benchmark.json",
+      "sha256": "9ec7732491fd103e3ff4401511e17bbfc32cea58240455256b9fedf8417dff22",
+      "bytes": 24759,
+      "records": 60,
+      "source": "Anadolu Mefkuresi Külliyatı (Deterministik)",
+      "license": "MIT",
+      "format": "json"
+    }
+  ]
+}

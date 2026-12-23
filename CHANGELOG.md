@@ -4,6 +4,23 @@ Bu dosya, **Anadolu Mefkuresi ve Medeniyet Restorasyonu** külliyatındaki kayda
 
 Biçim, [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) ilkelerini esas alır ve bu deponun `git log` geçmişine bire bir sadık kalır.
 
+## [2026-12-23] — Külliyat v6: Açık Veri Gözlemevi (6 API, 1.300+ Kayıt), 35. Monografi, 32 Komutlu CLI, 571 JSONL LLM Külliyatı & Web Portalı v6
+
+### Eklendi
+- **Çok Kaynaklı Açık Veri Çekici ([tools/fetch_external_data.py](tools/fetch_external_data.py)) & `data/` Açık Veri Gözlemevi ([data/README.md](data/README.md)):**
+  - **World Bank API v2 (Country Meta + 11 Gösterge):** `data/havza_ulke_verileri.json` / `.csv` — 10 Havza altındaki **41 egemen ülke** (1,64 milyar nüfus, \$9,49 trilyon GSYH, 27,39 milyon km², internet, Ar-Ge, okuryazarlık, kentsel nüfus, yenilenebilir enerji).
+  - **Wikipedia TR/EN + Wikidata + Open Library:** `data/mutefekkir_profilleri.json` — **24/24 doğrulanmış Wikidata QID**, ansiklopedik özetler ve **189 Open Library** kitap kaydı.
+  - **OpenAlex Works API:** `data/akademik_bibliyografya.json` / `.csv` — 5 modüle eşlenmiş **471 tekil akademik yayın** (444 açık erişim).
+  - **Hugging Face Hub Public API:** `data/turkce_ai_ekosistemi.json` / `.csv` — **120 Türkçe/çokdilli açık ağırlıklı model** ve **100 Türkçe açık veri seti**.
+  - **arXiv Atom API:** `data/arxiv_arastirmalar.json` / `.csv` — 6 *Sovereign Stack* odak sorgusundan **179 tekil ön baskı makalesi**.
+  - **SHA-256 Bütünlük Manifesti:** `data/manifest.json` tüm 11 veri dosyasının karmasını, bayt boyutunu, kayıt sayısını ve lisansını kaydeder.
+- **35. Çalışma (Modül 05):** [Açık Veri Gözlemevi ve Ampirik Külliyat Protokolü](05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md).
+- **5 yeni Python CLI komutu (27 → 32 komut) & 61 birim testi (`tests/test_kulliyat_cli.py`):**
+  - `export-llm-corpus`: `data/kulliyat_llm_egitim_verisi.jsonl` (**571** deterministik NFC-normalize talimat kaydı) ve `data/kulliyat_kavram_benchmark.json` (**60** değerlendirme maddesi) üretir ve `--check` ile CI'da doğrular.
+  - `dataset-stats`: `data/` altındaki tüm JSON, JSONL, CSV dosyalarının BOM, sözdizimi ve `manifest.json` SHA-256 bütünlüğünü denetler.
+  - `havza-data`, `bibliography`, `ai-ecosystem`: Ampirik 10 Havza atlası, birleşik OpenAlex/arXiv/Open Library araması ve Hugging Face Türkçe AI kataloğu sorgulama.
+- **Web Portalı v6 ([docs/index.html](docs/index.html)) & PWA `sw.js` v6:** `schema_version: 6` veri seti (`external_observatory`), **Açık Veri Gözlemevi & 10 Havza Ampirik Atlası** (`#veri-gozlemevi`), **Akademik Arşiv** (`#akademik-arsiv`), **Türkçe Açık AI Kataloğu** (`#turkce-ai-katalog`), 24 mütefekkir için Wikipedia/Wikidata rozetleri ve genişletilmiş `Ctrl+K` arama paleti.
+
 ## [2026-12-20] — Külliyat v5: 27 Komutlu CLI (70x+ Hız Optimizasyonu), Çoklu Ajan & Sovereign Stack Laboratuvarları ve Çevrimdışı PWA
 
 ### Eklendi

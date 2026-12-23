@@ -24,6 +24,7 @@ Ana manifestomuzun son cümlesi nettir: *"Bu kod, sadece sosyal bilimlerde deği
 | **32** | [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md) | Türkçe morfoloji ve tokenizer vergisi, OCR/normalizasyon, MinHash/PII temizliği ve atıf doğrulamalı RAG | NLP/LLM mühendisleri, veri küratörleri, kütüphaneciler |
 | **33** | [Açık Kaynak Vakıf ve Şûra Yönetişim Protokolü](Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md) | RFC yaşam döngüsü, *Şûra Meclisi* tüzüğü, etik lisanslama, şeffaf hazine ve hazır şablonlar | Açık kaynak liderleri, teknoloji vakıfları, yazılım toplulukları |
 | **34** | [Çoklu Ajan Sistemleri ve Otonom AI Denetim Protokolü](Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md) | *Least Privilege* & Sandbox, zincirleme bulaşma savunması, kriptografik *audit trail*, 0–20 ajan rubriği, `AGT-01..AGT-08` ve YAML/JSON politika şeması | Agentic AI mimarları, güvenlik/red-team ekipleri, kamu karar destek mühendisleri |
+| **35** | [Açık Veri Gözlemevi ve Ampirik Külliyat Protokolü](Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md) | 7 kaynaklı açık veri boru hattı (`data/`), 41 ülke World Bank özeti, 471 OpenAlex, 179 arXiv, 220 HF Türkçe AI kaynağı, JSONL eğitim seti ve 60 maddelik benchmark | Veri bilimciler, araştırmacılar, LLM mühendisleri, stratejistler |
 
 ---
 
@@ -76,7 +77,7 @@ python tools/kulliyat_cli.py havzalar --kanat mavi --json
 
 ## ⚙️ Depodaki Çalışan Araçlar
 
-* **Python Külliyat CLI Aracı ([kulliyat_cli.py](../tools/kulliyat_cli.py) — 24 Komut):**
+* **Python Külliyat CLI Aracı ([kulliyat_cli.py](../tools/kulliyat_cli.py) — 32 Komut):**
   - `python tools/kulliyat_cli.py audit` — Tüm `.md` dosyaları, BOM, kod bloğu dengesi, Mermaid etiketleri, antoloji sırası, portal bağlantıları ve JSON dosyalarını denetler.
   - `python tools/kulliyat_cli.py stats` — Modül, satır, kelime, kavram ve antoloji istatistiklerini raporlar.
   - `python tools/kulliyat_cli.py search "<terim>"` — Türkçe I/İ duyarlı tam metin araması yapar.
@@ -101,9 +102,17 @@ python tools/kulliyat_cli.py havzalar --kanat mavi --json
   - `python tools/kulliyat_cli.py quiz` — Modül içerikleri ve kavram sözlüğü üzerinden etkileşimli değerlendirme ve kendi kendine sınama oturumu çalıştırır.
   - `python tools/kulliyat_cli.py redteam-eval` — Model/ajan yanıtlarını veya denetim kayıtlarını Red-Teaming ölçütlerine göre otomatik değerlendirir.
   - `python tools/kulliyat_cli.py manifesto` — Külliyatın kurucu ilkelerini ve çalışma rotalarına özgü manifesto özetini terminalden veya JSON olarak sunar.
+  - `python tools/kulliyat_cli.py agent-audit [--ilke <ilke>] [--hard-blockers-only] [--policy <json>] [--json]` — `AGT-01..AGT-08` ajan güvenlik matrisini listeler ve çoklu ajan politika JSON'unu doğrular.
+  - `python tools/kulliyat_cli.py sovereign-check --name "<ad>" --silikon 4 --altyapi 4 --veri 5 --model 4 --etik 5 --kamu 4` — 6 katmanlı Egemenlik Yığını olgunluk değerlendirmesi (`0–30`) ve Markdown rapor üretir.
+  - `python tools/kulliyat_cli.py daily [--date YYYY-AA-GG] [--markdown] [--json]` — Herhangi bir tarih için deterministik Günün Külliyat Kartı üretir.
+  - `python tools/kulliyat_cli.py export-llm-corpus [--check] [--json]` — Külliyattan deterministik NFC JSONL eğitim veri seti ve 60 maddelik Türkçe kavram benchmark'ı üretir.
+  - `python tools/kulliyat_cli.py dataset-stats [--json]` — `data/` Açık Veri Gözlemevi dosyalarının ve `manifest.json` SHA-256 karmalarının bütünlüğünü doğrular.
+  - `python tools/kulliyat_cli.py havza-data [--kanat tumu|mavi|yesil] [--havza <id>] [--country <ISO3>] [--sort pop|gdp|gdp_pc|internet|rd|area] [--json]` — 10 Havza ve 41 ülkenin World Bank v2 ampirik göstergelerini sorgular.
+  - `python tools/kulliyat_cli.py bibliography [sorgu] [--module 01..05] [--source all|openalex|arxiv|openlibrary] [--min-citations N] [--json]` — OpenAlex, arXiv ve Open Library veri setlerinde birleşik akademik arama yapar.
+  - `python tools/kulliyat_cli.py ai-ecosystem [sorgu] [--kind all|models|datasets] [--limit N] [--json]` — Hugging Face Türkçe açık ağırlıklı model ve veri seti kataloğunu sorgular.
 * **Hazır Şablonlar ([templates/](../templates/)):** [model-card.schema.json](../templates/model-card.schema.json), [MODEL_KARTI.md](../templates/MODEL_KARTI.md), [CHARTER.md](../templates/CHARTER.md), [RFC_SABLONU.md](../templates/RFC_SABLONU.md), [SEMINER_KATILIM_FORMU.md](../templates/SEMINER_KATILIM_FORMU.md), [ETIK_DENETIM_KONTROL_LISTESI.md](../templates/ETIK_DENETIM_KONTROL_LISTESI.md) ve [SOVEREIGN_STACK_ADR.md](../templates/SOVEREIGN_STACK_ADR.md) şablonları.
 * **Çalışan Referans Örnekleri ([examples/](../examples/README.md)):** Uçtan uca Model Kartı, Şûra tüzüğü, ADR ve çoklu ajan politika örneklerinin adım adım kullanım rehberi.
-* **Etkileşimli Web Portalı ([Canlı Site](https://anadolu-mefkuresi.netlify.app) · [docs/index.html](../docs/index.html)):** Tarayıcı üzerinden `Ctrl+K` evrensel arama, Light/Dark tema, yıldızlı Okuma Listem, 34 çalışma keşfi, 150 alıntı + 130 kavram sözlüğü arama, 6 okuma rotası + 12 haftalık seminer ilerleme takibi, Bilgi Grafiği gezgini, 24 Mütefekkir Diyaloğu, Etkileşimli Quiz, 12 vakalı Red-Teaming matrisi + Canlı Metin Denetleyicisi ve JSON/Markdown dışa aktarımlı **0–20 Meta-Mühendislik Hesaplayıcısı** sunar.
+* **Etkileşimli Web Portalı v6 ([Canlı Site](https://anadolu-mefkuresi.netlify.app) · [docs/index.html](../docs/index.html)):** Tarayıcı üzerinden `Ctrl+K` evrensel arama, Light/Dark tema, yıldızlı Okuma Listem, 35 çalışma keşfi, 150 alıntı + 130 kavram sözlüğü arama, 6 okuma rotası + 12 haftalık seminer ilerleme takibi, Bilgi Grafiği gezgini, 24 Mütefekkir Diyaloğu (+ Wikipedia/Wikidata bağlantıları), Etkileşimli Quiz, 12 vakalı Red-Teaming matrisi + Canlı Metin Denetleyicisi, Çoklu Ajan (`AGT-01..AGT-08`) & Sovereign Ölçer, **Açık Veri Gözlemevi (41 ülke World Bank atlası)**, **Akademik Arşiv (OpenAlex/arXiv)**, **Türkçe AI Kataloğu (Hugging Face)** ve JSON/Markdown dışa aktarımlı **0–20 Meta-Mühendislik Hesaplayıcısı** sunar.
 
 ---
 
