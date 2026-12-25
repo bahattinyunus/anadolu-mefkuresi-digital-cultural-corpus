@@ -10,11 +10,11 @@
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi"
     ],
     "markdown_dosyasi": 62,
-    "gorsel_sayisi": 17,
-    "toplam_satir": 10310,
-    "toplam_kelime": 136112,
-    "alinti_oz_satiri": 500,
-    "antoloji_kaydi": 150,
+    "gorsel_sayisi": 19,
+    "toplam_satir": 10659,
+    "toplam_kelime": 140707,
+    "alinti_oz_satiri": 615,
+    "antoloji_kaydi": 250,
     "sozluk_kavrami": 130,
     "bolum_detaylari": {
       ".github": {
@@ -39,8 +39,8 @@
       },
       "04-Referans-ve-Kulliyat": {
         "dosya": 5,
-        "satir": 1125,
-        "kelime": 18167
+        "satir": 1433,
+        "kelime": 22485
       },
       "05-Uygulama-ve-Meta-Muhendislik-Atolyesi": {
         "dosya": 8,
@@ -49,8 +49,8 @@
       },
       "Kök / Topluluk": {
         "dosya": 6,
-        "satir": 1519,
-        "kelime": 17891
+        "satir": 1560,
+        "kelime": 18168
       },
       "data": {
         "dosya": 1,
@@ -100,7 +100,7 @@
       "title": "Nursi-Akif Hattı: Materyalizme Karşı Direniş",
       "words": 2718,
       "reading_minutes": 14,
-      "banner": "assets/modul-01-fay-hatti.jpg",
+      "banner": "assets/nursi-akif-direnis-banner.jpg",
       "summary": "Felsefe-i Tabiiye • Bilim vs. Bilimcilik (Neo-Pozitivizm) • Tahkiki İman • Mana-yı Harfi • Medresetüzzehra ve Üç Lisan Birliği • Hutbe-i Şamiye (6 Hastalık / 6 İlaç) • Yeis ve Yanlış Tevekkül • Asım'ın Nesli"
     },
     {
@@ -232,7 +232,7 @@
       "title": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
       "words": 3660,
       "reading_minutes": 18,
-      "banner": "assets/yapay-zeka-etik-banner.jpg",
+      "banner": "assets/biyoteknoloji-fitrat-banner.jpg",
       "summary": "Eşref-i Mahlukat • Fıtrat Dokunulmazlığı • Transhümanizm Eleştirisi • CRISPR ve Şifa–Tahakküm Sınırı • Beyin-Bilgisayar Arayüzleri (BCI) • Nöro-Mahremiyet (Emanet) • İbn Sina–Duralı–Aliya Diyaloğu • Genom Veri Egemenliği • Açık İlaç Vakfı (2030–2080)"
     },
     {
@@ -339,11 +339,11 @@
       "module_label": "04 • Referans & Külliyat",
       "dir": "04-Referans-ve-Kulliyat",
       "path": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
-      "title": "Külliyattan Seçkin Alıntılar Antolojisi (150 Kaynak Metin ve Öz)",
-      "words": 6564,
-      "reading_minutes": 33,
+      "title": "Külliyattan Seçkin Alıntılar Antolojisi (250 Kaynak Metin ve Öz)",
+      "words": 10882,
+      "reading_minutes": 54,
       "banner": "assets/alintilar-antolojisi-banner.jpg",
-      "summary": "Bu antoloji, depomuzda incelenen mütefekkir ve şairlerin doğrudan bilinen vecizeleri, mısraları ve eserlerinden süzülmüş tematik özleri bir araya getirir. Toplam 150 kayıt, yedi tematik bölümde top..."
+      "summary": "Bu antoloji, depomuzda incelenen mütefekkir ve şairlerin doğrudan bilinen vecizeleri, mısraları ve eserlerinden süzülmüş tematik özleri bir araya getirir. Toplam 250 kayıt, dokuz tematik bölümde to..."
     },
     {
       "mod": "04",
@@ -1804,6 +1804,906 @@
       "metin": "**Eserden Öz (*Külliyat 150 Kaynak Büyük Çemberi* — Bütüncül Restorasyon Sentezi):** 13. yüzyıl Anadolu irfanından Gaspıralı'nın *Tercüman* matbaasına, İbn Sina ve Farabi'nin hikmet mirasından 21. yüzyılın biyoetik, Kudüs diplomasisi ve çoklu ajan güvenliğine uzanan bu 150 kayıt, kökü mâzide olan âtinin yaşayan anayasasıdır.",
       "serh": "**Şerh:** Beş modül ve yedi temayı tek bir medeniyet omurgasında birleştiren kapanış mührü. → [Kronoloji ve Fikir Haritası](../04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md)",
       "serh_oz": "Beş modül ve yedi temayı tek bir medeniyet omurgasında birleştiren kapanış mührü.",
+      "link_label": "Kronoloji ve Fikir Haritası",
+      "link_path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md"
+    },
+    {
+      "no": "151",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Dîvân-ı Hikmet* — Hoca Ahmed Yesevi):** Hakiki ilim ve zikir insanı dünya sevgisinin esaretinden kurtarır; gönlü kırık ve yoksullara el uzatmayan bir kulluk, Türkistan'dan Anadolu'ya uzanan hikmet yolunda eksik kalır.",
+      "serh": "**Şerh:** Anadolu irfanının Türkistan'daki kurucu mayası ve merhamet disiplini. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Anadolu irfanının Türkistan'daki kurucu mayası ve merhamet disiplini.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "152",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Dîvânu Lugâti't-Türk* — Kaşgarlı Mahmud):** Türk dilinin gramer zenginliği, söz dağarcığı ve ağız çeşitliliği başka dillerden geri değildir; bir milletin kültür ve tarih iddiası önce kendi ana diline gösterdiği vefayla ölçülür.",
+      "serh": "**Şerh:** Ana dilde ilim ve veri egemenliğinin XI. yüzyıldaki ilk büyük sözlük manifestosu. → [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md)",
+      "serh_oz": "Ana dilde ilim ve veri egemenliğinin XI. yüzyıldaki ilk büyük sözlük manifestosu.",
+      "link_label": "Türkçe Veri Egemenliği ve Külliyat LLM Rehberi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+    },
+    {
+      "no": "153",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Kutadgu Bilig* — Yusuf Has Hacib):** Devlet dört temel sütun üzerinde yükselir: Adalet (*Kün-Togdı*), saadet ve devlet (*Ay-Toldı*), akıl (*Ögdülmiş*) ve akıbet/kanaat (*Odgurmış*); bunlardan biri çöktüğünde düzen de sarsılır.",
+      "serh": "**Şerh:** *Kerim Devlet* ve *Meta-Mühendislik* dörtlü denge modelinin bin yıllık alegorisi. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
+      "serh_oz": "*Kerim Devlet* ve *Meta-Mühendislik* dörtlü denge modelinin bin yıllık alegorisi.",
+      "link_label": "Kemal Tahir ve Kerim Devlet",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+    },
+    {
+      "no": "154",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Kutadgu Bilig* — Yusuf Has Hacib):** Kılıçla alınan ülke kalıcı olmaz; memleketi asıl ayakta tutan kalem, bilgi, doğru terazi ve halkın gönlünü gözeten merhametli töredir.",
+      "serh": "**Şerh:** Askerî gücün ötesinde hukuk ve bilgi egemenliğinin üstünlüğü. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
+      "serh_oz": "Askerî gücün ötesinde hukuk ve bilgi egemenliğinin üstünlüğü.",
+      "link_label": "Kemal Tahir ve Kerim Devlet",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+    },
+    {
+      "no": "155",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Tahsîlü's-Saâde* — Farabi):** Gerçek mutluluğa ulaşmak isteyen toplum teorik bilimler, müzakere ahlakı, felsefî muhakeme ve sanatı birlikte geliştirmelidir; tek yönlü bilgi insanı kemâle erdirmez.",
+      "serh": "**Şerh:** *Kâinat Okulu* üçlü müfredatının klasik İslam felsefesindeki karşılığı. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "*Kâinat Okulu* üçlü müfredatının klasik İslam felsefesindeki karşılığı.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "156",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*İhsâü'l-Ulûm* — Farabi):** Dil ilmi, mantık, matematik, tabiat ilimleri, metafizik ve siyaset-fıkıh birbiriyle kopuk bölmeler değil; hakikati bütüncül kavramaya yarayan tek bir ilim mimarisidir.",
+      "serh": "**Şerh:** Disiplinler arası bilgi sentezini kurumsallaştıran *Muallim-i Sânî* yaklaşımı. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "Disiplinler arası bilgi sentezini kurumsallaştıran *Muallim-i Sânî* yaklaşımı.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "157",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*El-Medînetü'l-Fâzıla* — Farabi):** Erdemli şehirde hiçbir fert kendi başına yeterli değildir; insanların farklı kabiliyetleriyle dayanışma kurması, tekno-feodal bencilliğin panzehiri olan yardımlaşma ahlakını doğurur.",
+      "serh": "**Şerh:** Şehir ve açık kaynak topluluklarında *Şahs-ı Manevî* ve görev paylaşımı ilkesi. → [Açık Kaynak Vakıf ve Şûra Yönetişimi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md)",
+      "serh_oz": "Şehir ve açık kaynak topluluklarında *Şahs-ı Manevî* ve görev paylaşımı ilkesi.",
+      "link_label": "Açık Kaynak Vakıf ve Şûra Yönetişimi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+    },
+    {
+      "no": "158",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*el-Kanun fi't-Tıb* — İbn Sina):** Hekimlik hastalığın sadece görünen belirtisini bastırmak değil; iklimi, beslenmeyi, uykuyu, ruh hâlini ve mizacı birlikte gözeterek koruyucu dengeyi tesis etmektir.",
+      "serh": "**Şerh:** Önleyici hekimlik ve insan onurunu gözeten bütüncül biyoetik anlayışı. → [Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md)",
+      "serh_oz": "Önleyici hekimlik ve insan onurunu gözeten bütüncül biyoetik anlayışı.",
+      "link_label": "Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Biyoteknoloji-Noroetik-ve-Fitrat-Muhendisligi.md"
+    },
+    {
+      "no": "159",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Kitâbü'ş-Şifâ* — İbn Sina):** Sebep-sonuç zincirini dikkatle gözlemlemek ve deneyle sınamak aklın vazifesidir; ancak her sebebin nihai düzenleyicisi olan İlâhî hikmeti inkâr etmek bilimsel değil felsefî bir körlüktür.",
+      "serh": "**Şerh:** Pozitivizm çıkmazına düşmeyen güçlü rasyonalist bilim geleneği. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "Pozitivizm çıkmazına düşmeyen güçlü rasyonalist bilim geleneği.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "160",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*el-Âsârü'l-Bâkiye* — Ebû Reyhân el-Bîrûnî):** Tarihî ve astronomik verilerde körü körüne rivayet nakletmek yerine çapraz karşılaştırma, matematiksel hesap ve gözlem dürüstlüğü esas alınmalıdır.",
+      "serh": "**Şerh:** *Açık Veri Gözlemevi* ve ampirik külliyat doğrulamasının klasik yöntembilim örneği. → [Açık Veri Gözlemevi Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md)",
+      "serh_oz": "*Açık Veri Gözlemevi* ve ampirik külliyat doğrulamasının klasik yöntembilim örneği.",
+      "link_label": "Açık Veri Gözlemevi Protokolü",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md"
+    },
+    {
+      "no": "161",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Tahdîdü Nihâyâti'l-Emâkin* — Ebû Reyhân el-Bîrûnî):** Bilgiyi yalnızca anlık kazanç için değil, insanlığın ortak hafızasına ve yeryüzünün adaletli keşfine hizmet için aramak âlimin ahlakî onurudur.",
+      "serh": "**Şerh:** Çıkarcı bilgi tekellerine karşı açık bilim ve emanet disiplini. → [Açık Veri Gözlemevi Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md)",
+      "serh_oz": "Çıkarcı bilgi tekellerine karşı açık bilim ve emanet disiplini.",
+      "link_label": "Açık Veri Gözlemevi Protokolü",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md"
+    },
+    {
+      "no": "162",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Siyasetnâme* — Nizamülmülk):** Vergi toplayanın halkı ezdiği, adalet kapısının zayıfa kapandığı yerde devletin ordusu ne kadar güçlü olursa olsun saltanatın ömrü kısalır; hükümdar haftada iki gün mazlumu doğrudan dinlemelidir.",
+      "serh": "**Şerh:** Şeffaf denetim, hesap verebilirlik ve *Adalet Dairesi* geleneği. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)",
+      "serh_oz": "Şeffaf denetim, hesap verebilirlik ve *Adalet Dairesi* geleneği.",
+      "link_label": "Medeniyet Diplomasisi ve Kudüs Emaneti",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "no": "163",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*İhyâü Ulûmi'd-Dîn* — İmam Gazâlî):** Kalbi kibir, haset ve gösterişten arındırılmamış bir âlimin ilmi, toplumun dirilişine değil fitne ve kibrin büyümesine hizmet eder; gerçek bilgi amelle ve ahlakla doğrulanır.",
+      "serh": "**Şerh:** *Meta-Mühendislik*te teknik yeterliliği vicdan ve ihlasla çerçeveleme ölçüsü. → [Yapay Zeka ve Meta-Mühendislik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md)",
+      "serh_oz": "*Meta-Mühendislik*te teknik yeterliliği vicdan ve ihlasla çerçeveleme ölçüsü.",
+      "link_label": "Yapay Zeka ve Meta-Mühendislik",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+    },
+    {
+      "no": "164",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*el-Munkız mine'd-Dalâl* — İmam Gazâlî):** Kör taklidi aşmayan zihin ilk şüphe fırtınasında savrulur; hakikat arayışı, her yöntemi kendi sınırları içinde sınayıp kesin delile ve içsel şuhuda ulaşma cesaretidir.",
+      "serh": "**Şerh:** *Tahkikî iman* ve eleştirel epistemolojinin klasik özeti. → [Nursi-Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md)",
+      "serh_oz": "*Tahkikî iman* ve eleştirel epistemolojinin klasik özeti.",
+      "link_label": "Nursi-Akif Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+    },
+    {
+      "no": "165",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*el-Munkız mine'd-Dalâl* — İmam Gazâlî):** Matematik ve astronomi gibi kesin delile dayanan bilimleri din adına reddetmek dine yardım değil, akıl sahibi insanları dinden uzaklaştıran büyük bir bilgisizliktir.",
+      "serh": "**Şerh:** Bilim–din çatışması hurafesini XI. yüzyılda kökten çürüten denge ilkesi. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "Bilim–din çatışması hurafesini XI. yüzyılda kökten çürüten denge ilkesi.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "166",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Mîzânü'l-Amel* — İmam Gazâlî):** İlimde ve idarede denge (*itidal*), ifrat ile tefrit arasındaki orta yolu bulmaktır; ölçüsüz öfke de ölçüsüz korku da adaleti felce uğratır.",
+      "serh": "**Şerh:** Yapay zekâ ve güvenlik politikalarında panik yerine dengeli risk yönetimi. → [AI Hizalama ve Etik Denetim Çerçevesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md)",
+      "serh_oz": "Yapay zekâ ve güvenlik politikalarında panik yerine dengeli risk yönetimi.",
+      "link_label": "AI Hizalama ve Etik Denetim Çerçevesi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+    },
+    {
+      "no": "167",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Ya olduğun gibi görün, ya göründüğün gibi ol.\"* — **Mevlânâ Celâleddîn-i Rûmî** (Hikmet Geleneği)",
+      "serh": "**Şerh:** Şeffaflık, doğruluk (*sıdk*) ve algoritmik dürüstlüğün en veciz Anadolu özeti. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Şeffaflık, doğruluk (*sıdk*) ve algoritmik dürüstlüğün en veciz Anadolu özeti.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "168",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Cömertlik ve yardım etmede akarsu gibi ol; şefkat ve merhamette güneş gibi ol.\"* — **Mevlânâ Celâleddîn-i Rûmî** (Yedi Öğüt Geleneği)",
+      "serh": "**Şerh:** Açık kaynak paylaşım ahlakı ve *Dijital Vakıf* merhamet ufkunun simgesi. → [Medeniyet İktisadı ve Dijital Vakıf](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md)",
+      "serh_oz": "Açık kaynak paylaşım ahlakı ve *Dijital Vakıf* merhamet ufkunun simgesi.",
+      "link_label": "Medeniyet İktisadı ve Dijital Vakıf",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+    },
+    {
+      "no": "169",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Başkalarının kusurunu örtmede gece gibi ol; hiddet ve asabiyette ölü gibi ol.\"* — **Mevlânâ Celâleddîn-i Rûmî** (Yedi Öğüt Geleneği)",
+      "serh": "**Şerh:** Mahremiyet (*Emanet*) koruması ve dijital linç kültürüne karşı özdenetim kalkanı. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Mahremiyet (*Emanet*) koruması ve dijital linç kültürüne karşı özdenetim kalkanı.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "170",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Tevazu ve alçak gönüllülükte toprak gibi ol; hoşgörülülükte deniz gibi ol.\"* — **Mevlânâ Celâleddîn-i Rûmî** (Yedi Öğüt Geleneği)",
+      "serh": "**Şerh:** *Şûra Yönetişimi* ve çok kültürlü medeniyet diplomasisinin gönül disiplini. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "*Şûra Yönetişimi* ve çok kültürlü medeniyet diplomasisinin gönül disiplini.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "171",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"İyilikte, güzellikte, cömertlikte, yardımda akarsu gibi; doğrulukta ve adalette terazi gibi.\"* — **Mevlânâ Celâleddîn-i Rûmî** (Hikmet Özeti)",
+      "serh": "**Şerh:** Teknik sistemlerin hem fayda üreten akışkanlığını hem şaşmaz *mizan* ölçüsünü hatırlatır. → [AI Hizalama ve Etik Denetim Çerçevesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md)",
+      "serh_oz": "Teknik sistemlerin hem fayda üreten akışkanlığını hem şaşmaz *mizan* ölçüsünü hatırlatır.",
+      "link_label": "AI Hizalama ve Etik Denetim Çerçevesi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+    },
+    {
+      "no": "172",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Mesnevî* — Mevlânâ Celâleddîn-i Rûmî):** Karanlıkta fili yalnızca dokunduğu uzvundan ibaret sananlar hakikati parçalar; bütünü görebilmek için parçalayıcı zihni aşıp hikmet ışığını yakmak gerekir.",
+      "serh": "**Şerh:** *Dışlamadan Sentez* yönteminin ve çok disiplinli düşünmenin en berrak temsilidir. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "*Dışlamadan Sentez* yönteminin ve çok disiplinli düşünmenin en berrak temsilidir.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "173",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Gel, gel, ne olursan ol yine gel...\"* — **Mevlânâ Celâleddîn-i Rûmî** (Anadolu İrfan Geleneği)",
+      "serh": "**Şerh:** Ümitsizliği (*yeis*) ve kapı kapatmacılığı reddeden, her insana dönüş ve ihya imkânı tanıyan çağrı. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Ümitsizliği (*yeis*) ve kapı kapatmacılığı reddeden, her insana dönüş ve ihya imkânı tanıyan çağrı.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "174",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Ben gelmedim dava için, benim işim sevi için; / Dost'un evi gönüllerdir, gönüller yapmaya geldim.\"* — **Yunus Emre** (*Divan*)",
+      "serh": "**Şerh:** Kuru polemik ve kavga kültürünü aşan, inşa ve gönül onarımına adanmış medeniyet yürüyüşü. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Kuru polemik ve kavga kültürünü aşan, inşa ve gönül onarımına adanmış medeniyet yürüyüşü.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "175",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Söz ola kese savaşı, söz ola bitire başı; / Söz ola ağulu aşı bal ile yağ ede bir söz.\"* — **Yunus Emre** (*Divan*)",
+      "serh": "**Şerh:** Dilin yıkıcı değil yapıcı kudreti; diplomasi ve sorumlu iletişim ahlakının başucu beyti. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)",
+      "serh_oz": "Dilin yıkıcı değil yapıcı kudreti; diplomasi ve sorumlu iletişim ahlakının başucu beyti.",
+      "link_label": "Medeniyet Diplomasisi ve Kudüs Emaneti",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "no": "176",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"İlim, ilim bilmektir; ilim kendin bilmektir.\"* — **Yunus Emre** (*Divan*)",
+      "serh": "**Şerh:** Kendini bilmeyen teknik bilginin insanı ve toplumu koruyamayacağına dair Anadolu irfan ölçüsü. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Kendini bilmeyen teknik bilginin insanı ve toplumu koruyamayacağına dair Anadolu irfan ölçüsü.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "177",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Hararet nardadır, sacda değildir; / Keramet baştadır, tacda değildir.\"* — **Hacı Bektaş-ı Veli** (Hikmet Geleneği)",
+      "serh": "**Şerh:** Şekil, unvan ve gösterişin değil; özdeki ateşin, emeğin ve hakiki ilmin belirleyici olduğu uyarısı. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Şekil, unvan ve gösterişin değil; özdeki ateşin, emeğin ve hakiki ilmin belirleyici olduğu uyarısı.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "178",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Her ne arar isen kendinde ara; / Kudüs'te, Mekke'de, Hac'da değildir.\"* — **Hacı Bektaş-ı Veli** (Hikmet Geleneği)",
+      "serh": "**Şerh:** Dışarıda suçlu veya kurtarıcı aramak yerine iç muhasebe ve şahsî mesuliyet bilinci. → [Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü](../02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md)",
+      "serh_oz": "Dışarıda suçlu veya kurtarıcı aramak yerine iç muhasebe ve şahsî mesuliyet bilinci.",
+      "link_label": "Mevlânâ, Yunus Emre ve Anadolu İrfan Kökü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Mevlana-Yunus-Emre-ve-Anadolu-Irfan-Koku.md"
+    },
+    {
+      "no": "179",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Bir olalım, iri olalım, diri olalım.\"* — **Hacı Bektaş-ı Veli** (Anadolu İrfan Geleneği)",
+      "serh": "**Şerh:** Tefrikayı aşan birlik, kurumsal olgunluk ve canlı aksiyon şuurunun üç kelimelik formülü. → [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)",
+      "serh_oz": "Tefrikayı aşan birlik, kurumsal olgunluk ve canlı aksiyon şuurunun üç kelimelik formülü.",
+      "link_label": "İttihad-ı İslâm Haritası",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+    },
+    {
+      "no": "180",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Fütüvvetname* Geleneği — Ahi Evran):** Zanaatkârın elindeki iş, ibadet kadar ciddidir; hileli mal satmak, çırağın hakkını yemek ve komşunun kazancına göz dikmek Ahîlik ocağından düşme sebebidir.",
+      "serh": "**Şerh:** Yazılım ve donanım üretiminde kalite güvencesi, telif dürüstlüğü ve kul hakkı hassasiyeti. → [Ahîlik, Vakıf Kültürü ve İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md)",
+      "serh_oz": "Yazılım ve donanım üretiminde kalite güvencesi, telif dürüstlüğü ve kul hakkı hassasiyeti.",
+      "link_label": "Ahîlik, Vakıf Kültürü ve İktisat Ahlakı",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+    },
+    {
+      "no": "181",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Orta Sandığı* Uygulaması — Ahîlik Geleneği):** Kazancın bir bölümü esnafın ortak sandığında toplanır; düşküne destek, çıraklara eğitim ve yeni üretim tezgâhlarına faizsiz sermaye olarak geri döner.",
+      "serh": "**Şerh:** Modern açık kaynak fonları ve *Dijital Vakıf* hazinesinin köklü Anadolu öncüsü. → [Medeniyet İktisadı ve Dijital Vakıf](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md)",
+      "serh_oz": "Modern açık kaynak fonları ve *Dijital Vakıf* hazinesinin köklü Anadolu öncüsü.",
+      "link_label": "Medeniyet İktisadı ve Dijital Vakıf",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+    },
+    {
+      "no": "182",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Ey oğul! Beysin! Bundan sonra öfke bize, uysallık sana; güceniklik bize, gönül almak sana.\"* — **Şeyh Edebali** (*Osmanlı Kuruluş Öğüdü*)",
+      "serh": "**Şerh:** Yönetme yetkisinin ayrıcalık değil, ağır bir sabır, tevazu ve olgunluk emaneti olduğu gerçeği. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
+      "serh_oz": "Yönetme yetkisinin ayrıcalık değil, ağır bir sabır, tevazu ve olgunluk emaneti olduğu gerçeği.",
+      "link_label": "Kemal Tahir ve Kerim Devlet",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+    },
+    {
+      "no": "183",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Geçmişini bilmeyen geleceğini göremez.\"* — **Şeyh Edebali** (Tarih Şuuru Öğüdü)",
+      "serh": "**Şerh:** Tarihî hafıza ile gelecek projeksiyonu arasındaki kopmaz bağ. → [Kronoloji ve Fikir Haritası](Kronoloji-ve-Fikir-Haritasi.md)",
+      "serh_oz": "Tarihî hafıza ile gelecek projeksiyonu arasındaki kopmaz bağ.",
+      "link_label": "Kronoloji ve Fikir Haritası",
+      "link_path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md"
+    },
+    {
+      "no": "184",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Adalet mülkün temelidir.\"* — **Hz. Ömer / İslam Hukuk Geleneği**",
+      "serh": "**Şerh:** Mülkün (devletin ve yönetimin) tek sarsılmaz meşruiyet zemininin hukuk ve eşit adalet olduğu ilkesi. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)",
+      "serh_oz": "Mülkün (devletin ve yönetimin) tek sarsılmaz meşruiyet zemininin hukuk ve eşit adalet olduğu ilkesi.",
+      "link_label": "Medeniyet Diplomasisi ve Kudüs Emaneti",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "no": "185",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*El-Uhdetü'l-Ömeriyye* — Kudüs Emanet Geleneği):** Bir şehir ancak tüm sakinlerinin can, mal ve ibadethane güvenliği eşit hukuk güvencesine bağlandığında gerçek barış yurduna dönüşür.",
+      "serh": "**Şerh:** Kudüs'ün çok-inançlı vakıf ve emanet statüsünün tarihî hukuk dayanağı. → [Medeniyet Diplomasisi ve Kudüs Emaneti](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md)",
+      "serh_oz": "Kudüs'ün çok-inançlı vakıf ve emanet statüsünün tarihî hukuk dayanağı.",
+      "link_label": "Medeniyet Diplomasisi ve Kudüs Emaneti",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Diplomasisi-Kudus-Balkanlar-ve-Kuresel-Adalet.md"
+    },
+    {
+      "no": "186",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Mukaddime* — İbn Haldun):** Gerçek tarihçilik, olayları hamaset veya kör nakille sıralamak değil; toplumsal şartların, iktisadî yapıların ve insan tabiatının imkân ölçüsünde neden-sonuç bağlarını araştırmaktır.",
+      "serh": "**Şerh:** Sosyal bilim ve ampirik veri analizinde nedensellik ve kaynak tenkidi ilkesi. → [Açık Veri Gözlemevi Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md)",
+      "serh_oz": "Sosyal bilim ve ampirik veri analizinde nedensellik ve kaynak tenkidi ilkesi.",
+      "link_label": "Açık Veri Gözlemevi Protokolü",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md"
+    },
+    {
+      "no": "187",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Mukaddime* — İbn Haldun):** İlimler ve sanatlar yalnızca şehirde güvenlik, kurumsal istikrar ve üretim fazlası bulunduğunda çiçek açar; kargaşa ve keyfî yönetim en parlak medeniyet merkezlerini bile kurutur.",
+      "serh": "**Şerh:** Bilimsel sıçrama için *Kerim Devlet* istikrarı ve vakıf güvencesinin zorunluluğu. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
+      "serh_oz": "Bilimsel sıçrama için *Kerim Devlet* istikrarı ve vakıf güvencesinin zorunluluğu.",
+      "link_label": "Kemal Tahir ve Kerim Devlet",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+    },
+    {
+      "no": "188",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Zarar izâle olunur.\"* — **Ahmet Cevdet Paşa** (*Mecelle*, Madde 20)",
+      "serh": "**Şerh:** Yapay zekâ ve mühendislik tasarımında *Merhamet / Zarar Önleme* ilkesinin klasik hukukî kaidesi. → [AI Hizalama ve Etik Denetim Çerçevesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md)",
+      "serh_oz": "Yapay zekâ ve mühendislik tasarımında *Merhamet / Zarar Önleme* ilkesinin klasik hukukî kaidesi.",
+      "link_label": "AI Hizalama ve Etik Denetim Çerçevesi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+    },
+    {
+      "no": "189",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Berâet-i zimmet asıldır.\"* — **Ahmet Cevdet Paşa** (*Mecelle*, Madde 8)",
+      "serh": "**Şerh:** Suçsuzluk karinesi ve gereksiz gözetimi reddeden *Emanet* hukukunun temel direği. → [AI Hizalama ve Etik Denetim Çerçevesi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md)",
+      "serh_oz": "Suçsuzluk karinesi ve gereksiz gözetimi reddeden *Emanet* hukukunun temel direği.",
+      "link_label": "AI Hizalama ve Etik Denetim Çerçevesi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+    },
+    {
+      "no": "190",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Meşakkat teysîri celb eder.\"* — **Ahmet Cevdet Paşa** (*Mecelle*, Madde 17)",
+      "serh": "**Şerh:** Teknoloji ve hukukun insan hayatını zorlaştırmak değil, hakkaniyet içinde kolaylaştırmak için var olduğu ölçüsü. → [Turgut Cansever ve Medeniyet Şehirciliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md)",
+      "serh_oz": "Teknoloji ve hukukun insan hayatını zorlaştırmak değil, hakkaniyet içinde kolaylaştırmak için var olduğu ölçüsü.",
+      "link_label": "Turgut Cansever ve Medeniyet Şehirciliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+    },
+    {
+      "no": "191",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Ezmânın tagayyürü ile ahkâmın tagayyürü inkâr olunamaz.\"* — **Ahmet Cevdet Paşa** (*Mecelle*, Madde 39)",
+      "serh": "**Şerh:** Sabit ahlakî ilkelerden kopmadan çağın değişen araç ve şartlarına uygun içtihat ve güncelleme esnekliği. → [Yapay Zeka ve Meta-Mühendislik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md)",
+      "serh_oz": "Sabit ahlakî ilkelerden kopmadan çağın değişen araç ve şartlarına uygun içtihat ve güncelleme esnekliği.",
+      "link_label": "Yapay Zeka ve Meta-Mühendislik",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+    },
+    {
+      "no": "192",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "*\"Külfet nimete ve nimet külfete göredir.\"* — **Ahmet Cevdet Paşa** (*Mecelle*, Madde 87)",
+      "serh": "**Şerh:** Risk paylaşımına (*mudarebe/müşareke*) ve sorumlu veri yönetişimine temel teşkil eden adalet kuralı. → [Medeniyet İktisadı ve Dijital Vakıf](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md)",
+      "serh_oz": "Risk paylaşımına (*mudarebe/müşareke*) ve sorumlu veri yönetişimine temel teşkil eden adalet kuralı.",
+      "link_label": "Medeniyet İktisadı ve Dijital Vakıf",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+    },
+    {
+      "no": "193",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Keşfü'z-Zünûn* — Kâtip Çelebi):** Bir medeniyetin canlılığı, binlerce eseri disiplinle tasnif edip kataloglama ve gelecek kuşaklara düzenli bir bilgi haritası bırakma iradesiyle ölçülür.",
+      "serh": "**Şerh:** Açık veri arşivleri, bibliyografya gözlemevi ve dijital külliyat inşasının XVII. yüzyıldaki öncüsü. → [Açık Veri Gözlemevi Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md)",
+      "serh_oz": "Açık veri arşivleri, bibliyografya gözlemevi ve dijital külliyat inşasının XVII. yüzyıldaki öncüsü.",
+      "link_label": "Açık Veri Gözlemevi Protokolü",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md"
+    },
+    {
+      "no": "194",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Mîzânü'l-Hak* — Kâtip Çelebi):** Aklî ilimleri ve coğrafyayı terk edip yalnızca kısır tartışmalara kapanan toplumlar, çağın teknik hamleleri karşısında kör ve savunmasız kalır.",
+      "serh": "**Şerh:** *Mektep–medrese* yarılmasına karşı XVII. yüzyıldan gelen tarihî ikaz. → [Nursi-Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md)",
+      "serh_oz": "*Mektep–medrese* yarılmasına karşı XVII. yüzyıldan gelen tarihî ikaz.",
+      "link_label": "Nursi-Akif Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+    },
+    {
+      "no": "195",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Şikâyetnâme* — Fuzulî):** Hak edilmiş maaş ve emek, kayırmacılık ve keyfî bürokrasi duvarlarına çarptığında; edebin ve hakkın sesi en zarif hicivle bile vicdanı sarsar.",
+      "serh": "**Şerh:** Liyakat, şeffaflık ve kurumsal emanet disiplininin edebî vicdanı. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
+      "serh_oz": "Liyakat, şeffaflık ve kurumsal emanet disiplininin edebî vicdanı.",
+      "link_label": "Kemal Tahir ve Kerim Devlet",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+    },
+    {
+      "no": "196",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*İslam'da Bilim ve Teknik* — Fuat Sezgin):** Bilim tarihi tek bir kıtanın mucizesi değil; Mezopotamya, Yunan, Hint, Çin ve sekiz asırlık İslam bilim halkasının ortak emeğidir; bu zinciri bilen gençlik aşağılık kompleksini yırtıp atar.",
+      "serh": "**Şerh:** *Sovereign Stack* ve yerli derin teknoloji atılımının psikolojik özgüven kaynağı. → [Siber Vatan, Uzay ve Kuantum Egemenliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md)",
+      "serh_oz": "*Sovereign Stack* ve yerli derin teknoloji atılımının psikolojik özgüven kaynağı.",
+      "link_label": "Siber Vatan, Uzay ve Kuantum Egemenliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md"
+    },
+    {
+      "no": "197",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Bilim Tarihi Sohbetleri* — Fuat Sezgin):** Geçmişteki büyük ustaları yalnızca övmekle yetinmemeli; onların çalışma saatlerini, deney sabrını ve metot disiplinini bugünün laboratuvarlarında yeniden yaşatmalıyız.",
+      "serh": "**Şerh:** Nostaljiyi değil, fiilî üretim disiplinini esas alan bilim anlayışı. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "Nostaljiyi değil, fiilî üretim disiplinini esas alan bilim anlayışı.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "198",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Hâdimü'l-Haremeyn* Hukuk Geleneği — Yavuz Sultan Selim):** Güç, fethettiği beldelere efendilik taslamak için değil; mukaddes emanetlere, adalete ve mazlumun hukukuna hizmetkâr (*hâdim*) olmak için taşınır.",
+      "serh": "**Şerh:** *Mavi Zırh* caydırıcılığının *Yeşil Ruh* tevazuuna ve hizmet ahlakına bağlanması. → [Dijital Çağda Kızılelma](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md)",
+      "serh_oz": "*Mavi Zırh* caydırıcılığının *Yeşil Ruh* tevazuuna ve hizmet ahlakına bağlanması.",
+      "link_label": "Dijital Çağda Kızılelma",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+    },
+    {
+      "no": "199",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Adalet Dairesi* — Osmanlı Siyaset Geleneği):** Mülk ancak ordu ile, ordu mal ile, mal halkın refahı ile, halkın refahı adalet ile, adalet ise kanun ve ahlak ile ayakta durur.",
+      "serh": "**Şerh:** Güvenlik, ekonomi ve hukuk arasındaki kopmaz sistem dinamiği. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
+      "serh_oz": "Güvenlik, ekonomi ve hukuk arasındaki kopmaz sistem dinamiği.",
+      "link_label": "Kemal Tahir ve Kerim Devlet",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+    },
+    {
+      "no": "200",
+      "tema": "🏺 8. Klasik İrfan, Türkistan–Anadolu Kökü ve Bilim Tarihi",
+      "metin": "**Eserden Öz (*Klasik Kök Özeti* — Türk-İslam Bilim ve İrfan Zinciri):** Kaşgar'dan Konya'ya, Buhara'dan Semerkant'a ve İstanbul'a uzanan bin yıllık zincir; iman, dil, adalet, deney ve şefkati tek bir insan idealinde birleştirir.",
+      "serh": "**Şerh:** 8. bölümün kapanışı ve modern restorasyon mücadelesine uzanan köprü. → [Kronoloji ve Fikir Haritası](Kronoloji-ve-Fikir-Haritasi.md)",
+      "serh_oz": "8. bölümün kapanışı ve modern restorasyon mücadelesine uzanan köprü.",
+      "link_label": "Kronoloji ve Fikir Haritası",
+      "link_path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md"
+    },
+    {
+      "no": "201",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Bastığın yerleri 'toprak!' diyerek geçme, tanı: / Düşün altındaki binlerce kefensiz yatanı.\"* — **Mehmet Akif Ersoy** (*İstiklâl Marşı*)",
+      "serh": "**Şerh:** Vatan coğrafyasını salt maddî harita değil, tarihî emanet ve şehit hafızası olarak okuma şuuru. → [Nursi-Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md)",
+      "serh_oz": "Vatan coğrafyasını salt maddî harita değil, tarihî emanet ve şehit hafızası olarak okuma şuuru.",
+      "link_label": "Nursi-Akif Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+    },
+    {
+      "no": "202",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Yumuşak başlı isem, kim dedi uysal koyunum? / Kesilir belki, fakat çekmeye gelmez boyunum!\"* — **Mehmet Akif Ersoy** (*Safahat*)",
+      "serh": "**Şerh:** Merhametli ve barışçıl duruşun asla teslimiyet anlamına gelmediğini gösteren haysiyet çizgisi. → [Nursi-Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md)",
+      "serh_oz": "Merhametli ve barışçıl duruşun asla teslimiyet anlamına gelmediğini gösteren haysiyet çizgisi.",
+      "link_label": "Nursi-Akif Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+    },
+    {
+      "no": "203",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Allah'a dayan, sa'ye sarıl, hikmete râm ol... / Yol varsa budur, bilmiyorum başka çıkar yol.\"* — **Mehmet Akif Ersoy** (*Safahat*)",
+      "serh": "**Şerh:** İman, çalışma (*sa'y*) ve hikmet üçlüsünü özetleyen külliyatın değişmez formülü. → [Nursi-Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md)",
+      "serh_oz": "İman, çalışma (*sa'y*) ve hikmet üçlüsünü özetleyen külliyatın değişmez formülü.",
+      "link_label": "Nursi-Akif Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+    },
+    {
+      "no": "204",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"İnmemiştir hele Kur'an, bunu hakkıyla bilin, / Ne mezarlıkta okunmak, ne de fal bakmak için.\"* — **Mehmet Akif Ersoy** (*Safahat*)",
+      "serh": "**Şerh:** Vahyi hayata, ahlaka, bilime ve adil kurumlara taşıma çağrısı. → [Nursi-Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md)",
+      "serh_oz": "Vahyi hayata, ahlaka, bilime ve adil kurumlara taşıma çağrısı.",
+      "link_label": "Nursi-Akif Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+    },
+    {
+      "no": "205",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Korkma, sönmez bu şafaklarda yüzen al sancak; / Sönmeden yurdumun üstünde tüten en son ocak.\"* — **Mehmet Akif Ersoy** (*İstiklâl Marşı*)",
+      "serh": "**Şerh:** Kriz çağlarında *yeis* bataklığına karşı sönmeyen millî ve manevî özgüven. → [Nursi-Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md)",
+      "serh_oz": "Kriz çağlarında *yeis* bataklığına karşı sönmeyen millî ve manevî özgüven.",
+      "link_label": "Nursi-Akif Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+    },
+    {
+      "no": "206",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"İnsana ancak çalıştığının karşılığı vardır.\"* — **Kur'an-ı Kerîm / Necm Suresi, 39 (Akif'in *Sa'y* İlkesi)**",
+      "serh": "**Şerh:** Tembel tevekkülü reddeden ve fiilî duayı şart koşan çalışkanlık düsturu. → [Ahîlik, Vakıf Kültürü ve İktisat Ahlakı](../02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md)",
+      "serh_oz": "Tembel tevekkülü reddeden ve fiilî duayı şart koşan çalışkanlık düsturu.",
+      "link_label": "Ahîlik, Vakıf Kültürü ve İktisat Ahlakı",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md"
+    },
+    {
+      "no": "207",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Safahat — Asım* — Mehmet Akif Ersoy):** Geleceği omuzlayacak nesil; hem Doğu'nun ahlakî direncine ve iffetine hem de Batı'nın en ileri fen, sanat ve mühendisliğine vakıf iki kanatlı bir şahsiyet olmalıdır.",
+      "serh": "**Şerh:** *Dijital Akıncı* ve *Kâinat Okulu* mezun profilinin edebî arketipi. → [Dijital Çağda Kızılelma](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md)",
+      "serh_oz": "*Dijital Akıncı* ve *Kâinat Okulu* mezun profilinin edebî arketipi.",
+      "link_label": "Dijital Çağda Kızılelma",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+    },
+    {
+      "no": "208",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"İman hem nurdur, hem kuvvettir. Evet, hakiki imanı elde eden adam, kâinata meydan okuyabilir.\"* — **Bediüzzaman Said Nursi** (*Sözler*)",
+      "serh": "**Şerh:** Tehdit ve tahakküm karşısında insanı özgürleştiren manevî güç kaynağı. → [Nursi-Akif Hattı](../01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md)",
+      "serh_oz": "Tehdit ve tahakküm karşısında insanı özgürleştiren manevî güç kaynağı.",
+      "link_label": "Nursi-Akif Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Nursi-Akif-Hatti-Materyalizme-Karsi-Direnis.md"
+    },
+    {
+      "no": "209",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Kâinat büyük bir kitaptır.\"* — **Bediüzzaman Said Nursi** (*Risale-i Nur* Geleneği)",
+      "serh": "**Şerh:** Fizik, biyoloji, astronomi ve veri bilimini *mana-yı harfi* ile okuyan *Kâinat Okulu* ilkesi. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "Fizik, biyoloji, astronomi ve veri bilimini *mana-yı harfi* ile okuyan *Kâinat Okulu* ilkesi.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "210",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Bir milletin düşmanı dışarıdakinden önce içerideki cehalet, zaruret ve ihtilaftır.\"* — **Bediüzzaman Said Nursi** (*Münazarat* Çizgisi)",
+      "serh": "**Şerh:** Medeniyet krizinin üç iç düşmanı: Eğitim eksikliği, iktisadî zayıflık ve tefrika. → [İttihad-ı İslâm Haritası](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md)",
+      "serh_oz": "Medeniyet krizinin üç iç düşmanı: Eğitim eksikliği, iktisadî zayıflık ve tefrika.",
+      "link_label": "İttihad-ı İslâm Haritası",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md"
+    },
+    {
+      "no": "211",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Meşrutiyet, hâkimiyet-i millettir; meşveret ve şûra ise istibdadın zıddıdır.\"* — **Bediüzzaman Said Nursi** (*Münazarat* Çizgisi)",
+      "serh": "**Şerh:** Kurumsal *Şûra* ve kolektif aklın tek adam keyfîliğine karşı meşruiyet temeli. → [Açık Kaynak Vakıf ve Şûra Yönetişimi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md)",
+      "serh_oz": "Kurumsal *Şûra* ve kolektif aklın tek adam keyfîliğine karşı meşruiyet temeli.",
+      "link_label": "Açık Kaynak Vakıf ve Şûra Yönetişimi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+    },
+    {
+      "no": "212",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Lem'alar — İhlas Risalesi* — Bediüzzaman Said Nursi):** Ortak büyük davalar ancak kıskançlığı, riyayı ve \"ben\" merkezli ihtirası bırakıp *tefânî* (birbirinin faziletinde fânî olma) ve *Şahs-ı Manevî* disipliniyle yürütüldüğünde kalıcı olur.",
+      "serh": "**Şerh:** Açık kaynak geliştirici topluluklarında ego savaşlarını önleyen ekip ahlakı. → [Açık Kaynak Vakıf ve Şûra Yönetişimi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md)",
+      "serh_oz": "Açık kaynak geliştirici topluluklarında ego savaşlarını önleyen ekip ahlakı.",
+      "link_label": "Açık Kaynak Vakıf ve Şûra Yönetişimi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
+    },
+    {
+      "no": "213",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Kızılelma* — Ziya Gökalp):** Kızılelma coğrafî bir fethin dar sınırı değil; milletin bilim, sanat, adalet ve teknikle sürekli yükselme iradesini diri tutan yüksek bir mefkûre ufkudur.",
+      "serh": "**Şerh:** 21. yüzyılda uzay, kuantum ve yapay zekâ öncülüğüne evrilen *Dijital Kızılelma* fikri. → [Dijital Çağda Kızılelma](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md)",
+      "serh_oz": "21. yüzyılda uzay, kuantum ve yapay zekâ öncülüğüne evrilen *Dijital Kızılelma* fikri.",
+      "link_label": "Dijital Çağda Kızılelma",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Dijital-Cagda-Kizilelma-ve-AkInci-Ruhu.md"
+    },
+    {
+      "no": "214",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Türkçülüğün Esasları* — Ziya Gökalp):** Milletin yaşayan vicdanı olan *hars* (kültür) taklit edilemez; başka toplumlardan alınabilecek şey ise yalnızca yöntem, fen ve ortak araçlardan oluşan *medeniyet*tir.",
+      "serh": "**Şerh:** *Hars–medeniyet* ayrımının değerlerimizi koruyarak modernleşme çabası. → [Gökalp Sosyolojisi](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md)",
+      "serh_oz": "*Hars–medeniyet* ayrımının değerlerimizi koruyarak modernleşme çabası.",
+      "link_label": "Gökalp Sosyolojisi",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+    },
+    {
+      "no": "215",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Tercüman* — İsmail Gaspıralı):** Bilgiyi ve matbaayı kendi elinde tutamayan halklar başkalarının gazetesiyle düşünmeye, başkalarının haritasıyla yol almaya mahkûm olur.",
+      "serh": "**Şerh:** Kendi medya, bulut ve Türkçe dil modelini kurma zorunluluğunun XIX. yüzyıldaki öncüsü. → [İsmail Gaspıralı ve Avrasya Uyanış Hattı](../01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md)",
+      "serh_oz": "Kendi medya, bulut ve Türkçe dil modelini kurma zorunluluğunun XIX. yüzyıldaki öncüsü.",
+      "link_label": "İsmail Gaspıralı ve Avrasya Uyanış Hattı",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Ismail-Gaspirali-ve-Avrasya-Uyanis-Hatti.md"
+    },
+    {
+      "no": "216",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Garplılaşmanın Neresindeyiz?* — Mümtaz Turhan):** Laboratuvarı, üniversitesi ve nitelikli araştırma kadrosu kurulmadan yapılan her tüketim modernleşmesi, dışa bağımlılığı daha da derinleştirir.",
+      "serh": "**Şerh:** İthal teknoloji kullanıcısı olmaktan üretici özneye geçiş şartı. → [Gökalp Sosyolojisi](../01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md)",
+      "serh_oz": "İthal teknoloji kullanıcısı olmaktan üretici özneye geçiş şartı.",
+      "link_label": "Gökalp Sosyolojisi",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md"
+    },
+    {
+      "no": "217",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Bir başka tepeden...\"* — **Yahya Kemal Beyatlı** (*Aziz İstanbul* Çizgisi)",
+      "serh": "**Şerh:** Şehre yalnızca imar parseli olarak değil; tarih, musiki ve iman katmanlarının birleşimi olarak bakma duyarlılığı. → [Yahya Kemal ve Tanpınar: Estetik ve Hafıza](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)",
+      "serh_oz": "Şehre yalnızca imar parseli olarak değil; tarih, musiki ve iman katmanlarının birleşimi olarak bakma duyarlılığı.",
+      "link_label": "Yahya Kemal ve Tanpınar: Estetik ve Hafıza",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+    },
+    {
+      "no": "218",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Dönülmez akşamın ufkundayız, vakit çok geç!\"* — **Yahya Kemal Beyatlı** (*Rindlerin Akşamı*)",
+      "serh": "**Şerh:** Zamanın geri döndürülemezliği ve her kuşağın kendi tarihî sorumluluğunu vaktinde üstlenmesi gerektiği hatırlatması. → [Yahya Kemal ve Tanpınar: Estetik ve Hafıza](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)",
+      "serh_oz": "Zamanın geri döndürülemezliği ve her kuşağın kendi tarihî sorumluluğunu vaktinde üstlenmesi gerektiği hatırlatması.",
+      "link_label": "Yahya Kemal ve Tanpınar: Estetik ve Hafıza",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+    },
+    {
+      "no": "219",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Huzur* — Ahmet Hamdi Tanpınar):** İnsanı Doğu'nun musikisiyle Batı'nın tekniği arasında parçalayan bunalım, ancak her iki birikimi de kendi ruh ve estetik terazisinde sentezleyen iç huzurla aşılabilir.",
+      "serh": "**Şerh:** Bireysel ve toplumsal fay hattı onarımının roman sanatındaki zirvesi. → [Yahya Kemal ve Tanpınar: Estetik ve Hafıza](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)",
+      "serh_oz": "Bireysel ve toplumsal fay hattı onarımının roman sanatındaki zirvesi.",
+      "link_label": "Yahya Kemal ve Tanpınar: Estetik ve Hafıza",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+    },
+    {
+      "no": "220",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Yaşadığım Gibi* — Ahmet Hamdi Tanpınar):** Kendi şiirini, mimarisini ve tarihî zaman şuurunu kaybeden bir toplum, dünya sahnesinde kendi sesiyle değil başkalarının yankısıyla konuşur.",
+      "serh": "**Şerh:** Estetik ve kültürel hafızanın siyasî bağımsızlık kadar hayatî oluşu. → [Yahya Kemal ve Tanpınar: Estetik ve Hafıza](../02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md)",
+      "serh_oz": "Estetik ve kültürel hafızanın siyasî bağımsızlık kadar hayatî oluşu.",
+      "link_label": "Yahya Kemal ve Tanpınar: Estetik ve Hafıza",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Yahya-Kemal-ve-Tanpinar-Estetik-Sehir-ve-Hafiza.md"
+    },
+    {
+      "no": "221",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Düşünce, hürriyetin çocuğudur; taassup ise düşüncenin katili.\"* — **Cemil Meriç** (Fikir Çizgisi)",
+      "serh": "**Şerh:** Sağlıklı *Şûra* müzakeresinin hem ideolojik bağnazlıktan hem korkudan arınmış zeminini çizer. → [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)",
+      "serh_oz": "Sağlıklı *Şûra* müzakeresinin hem ideolojik bağnazlıktan hem korkudan arınmış zeminini çizer.",
+      "link_label": "Tanzimat Aydını",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+    },
+    {
+      "no": "222",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Bu Ülke* — Cemil Meriç):** Bir ülkenin en büyük serveti ithal sloganlar değil; bütün önyargılardan sıyrılıp kendi tarihini, klasiklerini ve çağdaş dünyayı aynı cesaretle okuyan hür mütefekkirlerdir.",
+      "serh": "**Şerh:** *Müstağrip* aydın ile kurucu münevver arasındaki temel fark. → [Tanzimat Aydını](../01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md)",
+      "serh_oz": "*Müstağrip* aydın ile kurucu münevver arasındaki temel fark.",
+      "link_label": "Tanzimat Aydını",
+      "link_path": "01-Fay-Hatti-ve-Kriz/Tanzimat-Aydini-ve-Yabancilasma-Sendromu.md"
+    },
+    {
+      "no": "223",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Mağaradakiler* — Cemil Meriç):** Kütüphanesi yağmalanan ve kavramlarını unutan bir millet, kendi evinde yabancılaşmış bir gölge gibi yaşar; kurtuluş önce kendi metinleriyle yüzleşip dirilmekle başlar.",
+      "serh": "**Şerh:** Açık dijital külliyat ve Türkçe arşivleme seferberliğinin entelektüel çağrısı. → [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md)",
+      "serh_oz": "Açık dijital külliyat ve Türkçe arşivleme seferberliğinin entelektüel çağrısı.",
+      "link_label": "Türkçe Veri Egemenliği ve Külliyat LLM Rehberi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+    },
+    {
+      "no": "224",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Kırk Ambar* — Cemil Meriç):** Doğu ile Batı arasında düşmanlık değil, eşit haysiyete dayalı bir düşünce diyaloğu kurulmalıdır; ancak bu diyalog kendi kökünü inkâr edenin teslimiyetiyle değil, özgüvenle mümkündür.",
+      "serh": "**Şerh:** Küresel bilim ve felsefe alışverişinde özne kalma ölçüsü. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)",
+      "serh_oz": "Küresel bilim ve felsefe alışverişinde özne kalma ölçüsü.",
+      "link_label": "Aliya İzzetbegoviç ve Üçüncü Yol",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+    },
+    {
+      "no": "225",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Sosyal Meseleler ve Aydınlar* — Erol Güngör):** Halkın değerleriyle alay eden bir seçkin zümre hiçbir kalıcı devrim yapamaz; toplumsal değişme ancak halkın dili ve inanç dünyası içinden filizlendiğinde meşruiyet kazanır.",
+      "serh": "**Şerh:** *Merkez–çevre* fay kırığının sosyal psikoloji perspektifinden teşhisi. → [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md)",
+      "serh_oz": "*Merkez–çevre* fay kırığının sosyal psikoloji perspektifinden teşhisi.",
+      "link_label": "Erol Güngör",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+    },
+    {
+      "no": "226",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Ahlak Psikolojisi ve Sosyal Ahlak* — Erol Güngör):** Çevresel ve dijital tüketim hızlandıkça normsuzluk (*anomi*) büyür; bunu yalnızca yasalarla değil, aile, okul ve topluluk içinde yaşayan canlı örneklerle onarabiliriz.",
+      "serh": "**Şerh:** Algoritmik çağda gençliğin anlam krizine karşı kurumsal ahlak zemini. → [Erol Güngör](../02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md)",
+      "serh_oz": "Algoritmik çağda gençliğin anlam krizine karşı kurumsal ahlak zemini.",
+      "link_label": "Erol Güngör",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md"
+    },
+    {
+      "no": "227",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Bergson* ve *Hareket Felsefesi* — Nurettin Topçu):** İnsan sadece dış etkilere mekanik tepki veren bir canlı değildir; özgür irade, sorumluluk ve vicdanla tarihin akışını değiştirebilen ahlakî bir öznedir.",
+      "serh": "**Şerh:** İradeyi pasifleştiren determinizm ve algoritmik yönlendirmeye karşı özgürlük manifestosu. → [Nurettin Topçu](../02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md)",
+      "serh_oz": "İradeyi pasifleştiren determinizm ve algoritmik yönlendirmeye karşı özgürlük manifestosu.",
+      "link_label": "Nurettin Topçu",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Nurettin-Topcu-Anadolu-Irfa-ve-Isyan-Ahlaki.md"
+    },
+    {
+      "no": "228",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Türkiye'nin Maarif Davası* — Nurettin Topçu):** Okulda sınav yarışı ve kâr hırsı tek amaç hâline geldiğinde; bilgi hikmete değil bencilliğe, rekabet ise dayanışmaya değil yalnızlığa dönüşür.",
+      "serh": "**Şerh:** *Kâinat Okulu* ölçme-değerlendirme reformunun pedagojik dayanağı. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "*Kâinat Okulu* ölçme-değerlendirme reformunun pedagojik dayanağı.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "229",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*İslam ve İnsan* — Nurettin Topçu):** Merhametsiz zekâ zalimleşir, ahlaksız teknik insanı öğütür; gerçek medeniyetin sırrı aklı vicdanın ve merhametin terbiyesine emanet etmektir.",
+      "serh": "**Şerh:** *Meta-Mühendislik* etik kapısının (*Adalet, Merhamet, Emanet, Onur*) felsefî özü. → [Yapay Zeka ve Meta-Mühendislik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md)",
+      "serh_oz": "*Meta-Mühendislik* etik kapısının (*Adalet, Merhamet, Emanet, Onur*) felsefî özü.",
+      "link_label": "Yapay Zeka ve Meta-Mühendislik",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+    },
+    {
+      "no": "230",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Türk-İslam Ülküsü* — Seyyid Ahmet Arvasi):** İdeoloji ithalatçısı aydın da kör taklitçidir, şekilci muhafazakâr da; gerçek ülkücü, çağın en ileri ilmini iman ve millî şuurla yoğurup yeni sentezler üreten öncüdür.",
+      "serh": "**Şerh:** *Beden–ruh* bütünlüğünü 21. yüzyıl bilim ve teknoloji öncülüğüne bağlar. → [Arvasi ve Türk-İslam Ülküsü](../02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md)",
+      "serh_oz": "*Beden–ruh* bütünlüğünü 21. yüzyıl bilim ve teknoloji öncülüğüne bağlar.",
+      "link_label": "Arvasi ve Türk-İslam Ülküsü",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Arvasi-ve-Turk-Islam-Ulkusu.md"
+    },
+    {
+      "no": "231",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Eğitim Sosyolojisi* — Seyyid Ahmet Arvasi):** Eğitim yalnızca meslek kazandıran bir fabrika değil; milletin değer dünyasını, estetik zevkini ve tarih şuurunu yeni nesillere aktaran canlı bir kültür köprüsüdür.",
+      "serh": "**Şerh:** Eğitimde teknik donanımla şahsiyet mimarisini birleştiren bütünlük anlayışı. → [Kâinat Okulu Manifestosu](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md)",
+      "serh_oz": "Eğitimde teknik donanımla şahsiyet mimarisini birleştiren bütünlük anlayışı.",
+      "link_label": "Kâinat Okulu Manifestosu",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kainat-Okulu-ve-21-Yuzyil-Egitim-Manifestosu.md"
+    },
+    {
+      "no": "232",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Esir Şehrin İnsanları* — Kemal Tahir):** Esaret altında en ağır sınav dışarıdaki işgal gücü kadar içerideki umutsuzluk, teslimiyet ve kendi değerine güvensizliktir; haysiyeti koruyan direnç her zaman yeni bir başlangıcın tohumudur.",
+      "serh": "**Şerh:** Kültürel ve dijital bağımsızlık mücadelesinin psikolojik eşiği. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
+      "serh_oz": "Kültürel ve dijital bağımsızlık mücadelesinin psikolojik eşiği.",
+      "link_label": "Kemal Tahir ve Kerim Devlet",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+    },
+    {
+      "no": "233",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Devlet Ana* — Kemal Tahir):** Bir cemaati imparatorluğa büyüten güç kaba yağmacılık değil; adaleti, misafirperverliği, emeği ve mazlumu koruyan *Kerim Devlet* anlayışıdır.",
+      "serh": "**Şerh:** Kamu yararı ve sosyal adalet merkezli devlet–toplum sözleşmesi. → [Kemal Tahir ve Kerim Devlet](../02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md)",
+      "serh_oz": "Kamu yararı ve sosyal adalet merkezli devlet–toplum sözleşmesi.",
+      "link_label": "Kemal Tahir ve Kerim Devlet",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Kemal-Tahir-Kerim-Devlet-ve-Yerlilik.md"
+    },
+    {
+      "no": "234",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Anladım işi, sanat Allah'ı aramakmış; / Marifet bu, gerisi yalnız çelik-çomakmış...\"* — **Necip Fazıl Kısakürek** (*Çile*)",
+      "serh": "**Şerh:** Sanat, mimari ve tasarımın nihai gayesini metafizik hakikat arayışına bağlayan mısralar. → [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)",
+      "serh_oz": "Sanat, mimari ve tasarımın nihai gayesini metafizik hakikat arayışına bağlayan mısralar.",
+      "link_label": "Büyük Doğu ve Diriliş",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+    },
+    {
+      "no": "235",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Yol onun, varlık onun, gerisi hep angarya; / Yüzüstü çok süründün, ayağa kalk, Sakarya!\"* — **Necip Fazıl Kısakürek** (*Sakarya Türküsü*)",
+      "serh": "**Şerh:** Tarihî ataleti ve ezikliği yırtıp atan büyük özgüven ve aksiyon çağrısı. → [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)",
+      "serh_oz": "Tarihî ataleti ve ezikliği yırtıp atan büyük özgüven ve aksiyon çağrısı.",
+      "link_label": "Büyük Doğu ve Diriliş",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+    },
+    {
+      "no": "236",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "*\"Devler gibi eserler bırakmak için, karıncalar gibi çalışmak lazım.\"* — **Necip Fazıl Kısakürek** (Fikir Çizgisi)",
+      "serh": "**Şerh:** Büyük medeniyet projelerinin ancak sabırlı, disiplinli ve gündelik mühendislik emeğiyle yükseleceği hakikati. → [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)",
+      "serh_oz": "Büyük medeniyet projelerinin ancak sabırlı, disiplinli ve gündelik mühendislik emeğiyle yükseleceği hakikati.",
+      "link_label": "Büyük Doğu ve Diriliş",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+    },
+    {
+      "no": "237",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Kıyamet Aşısı* — Sezai Karakoç):** Bir medeniyet yalnızca siyasî anlaşmalarla değil; ruhuna üflenen yeni bir diriliş aşısı, yüksek fikir üretimi ve insanlığı kucaklayan merhamet ufkuyla yeniden ayağa kalkar.",
+      "serh": "**Şerh:** Kurucu fikrin eylemden ve stratejiden önce gelen belirleyici gücü. → [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)",
+      "serh_oz": "Kurucu fikrin eylemden ve stratejiden önce gelen belirleyici gücü.",
+      "link_label": "Büyük Doğu ve Diriliş",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+    },
+    {
+      "no": "238",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Yitik Cennet* — Sezai Karakoç):** İnsanlığın çağdaş krizi maddî imkân eksikliği değil, maneviyatı ve hikmeti yitirerek kendi yurduna yabancılaşmasıdır; çözüm, yitik değerleri çağın idrakiyle yeniden ihya etmektir.",
+      "serh": "**Şerh:** Teknoloji çağında anlam krizine karşı ruh ve vahiy eksenli restorasyon. → [Küresel Sermaye Karşısında](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md)",
+      "serh_oz": "Teknoloji çağında anlam krizine karşı ruh ve vahiy eksenli restorasyon.",
+      "link_label": "Küresel Sermaye Karşısında",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+    },
+    {
+      "no": "239",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Diriliş Neslinin Amentüsü* — Sezai Karakoç):** Gerçek devrim, başkasını taklit ederek yıkmak değil; kendi hakikat kaynaklarına dönüp sabırla ve sevgiyle yeni bir insan, şehir ve bilgi nizamı kurmaktır.",
+      "serh": "**Şerh:** Kök–ufuk bütünlüğünde uzun nefesli medeniyet inşası. → [Büyük Doğu ve Diriliş](../02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md)",
+      "serh_oz": "Kök–ufuk bütünlüğünde uzun nefesli medeniyet inşası.",
+      "link_label": "Büyük Doğu ve Diriliş",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Necip-Fazil-ve-Sezai-Karakoc-Buyuk-Dogu-ve-Dirilis.md"
+    },
+    {
+      "no": "240",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Ev ve Şehir* — Turgut Cansever):** Şehir, insanı toprağından, güneşinden ve komşusundan koparan dikey beton yığını değil; gökyüzüne saygılı, çocukların güvenle yürüdüğü ve her köşesinde güzellik bulunan canlı bir yuvadır.",
+      "serh": "**Şerh:** *Kerim Akıllı Şehir* tasarımının insan ölçekli mimari manifestosu. → [Turgut Cansever ve Medeniyet Şehirciliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md)",
+      "serh_oz": "*Kerim Akıllı Şehir* tasarımının insan ölçekli mimari manifestosu.",
+      "link_label": "Turgut Cansever ve Medeniyet Şehirciliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+    },
+    {
+      "no": "241",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Mimar Sinan* — Turgut Cansever):** Usta mimar, doğayı ve malzemeyi kibirle zorlamak yerine onların iç yasalarına saygı gösterir; gerçek mühendislik kudreti doğanın ahengiyle bütünleşen tevazuda saklıdır.",
+      "serh": "**Şerh:** Ekolojik emanet ve sürdürülebilir teknoloji tasarımının klasik ölçüsü. → [Turgut Cansever ve Medeniyet Şehirciliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md)",
+      "serh_oz": "Ekolojik emanet ve sürdürülebilir teknoloji tasarımının klasik ölçüsü.",
+      "link_label": "Turgut Cansever ve Medeniyet Şehirciliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
+    },
+    {
+      "no": "242",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*İktisadî Çözülmenin Ahlak ve Zihniyet Dünyası* — Sabri Ülgener):** Rantiyecilik ve gösteriş tüketimi üretim ahlakının yerini aldığında, hiçbir teknik reform tek başına iktisadî bağımsızlık ve adalet getiremez.",
+      "serh": "**Şerh:** Katılım finansı ve *Dijital Vakıf* modelinin zihniyet temeli. → [Medeniyet İktisadı ve Dijital Vakıf](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md)",
+      "serh_oz": "Katılım finansı ve *Dijital Vakıf* modelinin zihniyet temeli.",
+      "link_label": "Medeniyet İktisadı ve Dijital Vakıf",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Medeniyet-Iktisadi-Dijital-Vakif-ve-Adil-Finans.md"
+    },
+    {
+      "no": "243",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Çağdaş Küresel Medeniyet* — Şaban Teoman Duralı):** Çıkarı tek değer sayan küresel düzen, dünyayı ortak bir vatan değil sömürülecek bir pazar olarak görür; buna karşı ancak ahlak ve hikmet temelli yeni bir medeniyet cephesi durabilir.",
+      "serh": "**Şerh:** *Tekno-feodalizm* karşısında 2030–2080 hikmet bildirgesinin felsefî omurgası. → [Küresel Sermaye Karşısında](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md)",
+      "serh_oz": "*Tekno-feodalizm* karşısında 2030–2080 hikmet bildirgesinin felsefî omurgası.",
+      "link_label": "Küresel Sermaye Karşısında",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Kuresel-Sermaye-Karsisinda-Yeni-Medeniyet-Tasavvuru.md"
+    },
+    {
+      "no": "244",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Sorun Çağının Anatomisi* — Şaban Teoman Duralı):** Teknoloji ahlakî olgunluktan hızlı büyüdüğünde insanlık kendi icadının rehinesine dönüşür; bu boşluğu doldurmak yalnızca mühendisin değil filozofun ve vicdanın görevidir.",
+      "serh": "**Şerh:** *Meta-Mühendislik* disiplinler arası yaklaşımının kurucu gerekçesi. → [Yapay Zeka ve Meta-Mühendislik](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md)",
+      "serh_oz": "*Meta-Mühendislik* disiplinler arası yaklaşımının kurucu gerekçesi.",
+      "link_label": "Yapay Zeka ve Meta-Mühendislik",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Yapay-Zeka-ve-Meta-Muhendislik-Ahlaki.md"
+    },
+    {
+      "no": "245",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Doğu ve Batı Arasında İslam* — Aliya İzzetbegoviç):** İnsan ne yalnızca maddî bir makinedir ne de dünyadan kopuk soyut bir ruhtur; gerçek adalet ve hürriyet, bedenin ihtiyacı ile ruhun aşkın çağrısını aynı dengede yaşatabilmektir.",
+      "serh": "**Şerh:** *Üçüncü Yol* düşüncesinin insan tasavvuru ve biyoetik temeli. → [Aliya İzzetbegoviç ve Üçüncü Yol](../02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md)",
+      "serh_oz": "*Üçüncü Yol* düşüncesinin insan tasavvuru ve biyoetik temeli.",
+      "link_label": "Aliya İzzetbegoviç ve Üçüncü Yol",
+      "link_path": "02-Anadolu-Sentezi-ve-Restorasyon/Aliya-Izzetbegovic-ve-Dogu-Bati-Arasinda-Islam.md"
+    },
+    {
+      "no": "246",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Sovereign Stack ve Teknoloji Egemenliği* — Külliyat Mühendislik Sentezi):** Kendi işlemci tasarımını (`RISC-V`), açık veri merkezini, Türkçe dil modelini, şifreleme protokolünü (`PQC/QKD`) ve etik denetim kapısını kurmayan bir toplumun dijital bağımsızlığı kiraya verilmiştir.",
+      "serh": "**Şerh:** Altı katmanlı *Egemenlik Yığını* mimarisinin stratejik özeti. → [Egemenlik Yığını (Sovereign Stack) Mimarisi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md)",
+      "serh_oz": "Altı katmanlı *Egemenlik Yığını* mimarisinin stratejik özeti.",
+      "link_label": "Egemenlik Yığını (Sovereign Stack) Mimarisi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
+    },
+    {
+      "no": "247",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Siber Vatan ve Uzay Ekosistemi* — Külliyat Strateji Sentezi):** Denizlere ve göklere hâkim olmayan geçmişte nasıl savunmasız kaldıysa; bugün de alçak yörünge (`LEO/OISL`) iletişimine, kuantum güvenliğine ve siber caydırıcılığa yatırım yapmayan havzalar kendi kaderini koruyamaz.",
+      "serh": "**Şerh:** *Mavi Zırh* teknoloji omurgasının 2030–2080 uzay ve siber güvenlik ufku. → [Siber Vatan, Uzay ve Kuantum Egemenliği](../03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md)",
+      "serh_oz": "*Mavi Zırh* teknoloji omurgasının 2030–2080 uzay ve siber güvenlik ufku.",
+      "link_label": "Siber Vatan, Uzay ve Kuantum Egemenliği",
+      "link_path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md"
+    },
+    {
+      "no": "248",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Açık Veri Gözlemevi* — Külliyat Ampirik Sentezi):** Büyük fikirler ölçülebilir veriyle sınanmadığında hamasete kayar; şeffaf kaynak, SHA-256 doğrulama zinciri ve açık arşiv, 21. yüzyılın güvenilir *Şûra* hafızasıdır.",
+      "serh": "**Şerh:** *Kâtip Çelebi* ve *Biruni* titizliğinin modern açık veri gözlemevinde dirilişi. → [Açık Veri Gözlemevi Protokolü](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md)",
+      "serh_oz": "*Kâtip Çelebi* ve *Biruni* titizliğinin modern açık veri gözlemevinde dirilişi.",
+      "link_label": "Açık Veri Gözlemevi Protokolü",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md"
+    },
+    {
+      "no": "249",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Türkçe Veri Egemenliği ve Token Adaleti* — Külliyat Dil Sentezi):** Eklemeli yapısı nedeniyle yabancı dil modellerinde aşırı token maliyetine uğrayan Türkçe, adil tokenizer ve yüksek nitelikli açık külliyatla güçlendirilmedikçe dijital çağın eşit ortağı olamaz.",
+      "serh": "**Şerh:** *Kamus bir milletin namusudur* ilkesinin doğrudan yapay zekâ mühendisliği karşılığı. → [Türkçe Veri Egemenliği ve Külliyat LLM Rehberi](../05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md)",
+      "serh_oz": "*Kamus bir milletin namusudur* ilkesinin doğrudan yapay zekâ mühendisliği karşılığı.",
+      "link_label": "Türkçe Veri Egemenliği ve Külliyat LLM Rehberi",
+      "link_path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Turkce-Veri-Egemenligi-ve-Kulliyat-LLM-Rehberi.md"
+    },
+    {
+      "no": "250",
+      "tema": "🛰️ 9. Yeniden Kuruluş, Medeniyet Estetiği, Dijital Egemenlik ve 2030–2080 Ufku",
+      "metin": "**Eserden Öz (*Külliyat 250 Kaynak Büyük Çemberi* — Bütüncül Medeniyet Manifestosu):** Yesevi'nin hikmetinden Kaşgarlı'nın sözlüğüne, Farabi, İbn Sina ve Biruni'nin bilim mirasından *Mecelle* adaletine, Akif ve Nursi'nin direnişinden Gaspıralı'nın birliğine, Topçu'nun irfanından Aliya'nın üçüncü yoluna ve 21. yüzyılın yapay zekâ, biyoetik, uzay ve açık veri egemenliğine uzanan bu 250 kayıt; kökü mâzide olan âtinin yaşayan pusulasıdır.",
+      "serh": "**Şerh:** Beş modül, dokuz tema ve 35 çalışmayı tek bir medeniyet omurgasında mühürleyen kapanış kaydı. → [Kronoloji ve Fikir Haritası](../04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md)",
+      "serh_oz": "Beş modül, dokuz tema ve 35 çalışmayı tek bir medeniyet omurgasında mühürleyen kapanış kaydı.",
       "link_label": "Kronoloji ve Fikir Haritası",
       "link_path": "04-Referans-ve-Kulliyat/Kronoloji-ve-Fikir-Haritasi.md"
     }
@@ -3810,7 +4710,7 @@
   ],
   "knowledge_graph": {
     "node_count": 35,
-    "edge_count": 335,
+    "edge_count": 339,
     "nodes": [
       {
         "path": "01-Fay-Hatti-ve-Kriz/Gokalp-Sosyolojisi-ve-Pozitivizm-Cikmazi.md",
@@ -3984,9 +4884,9 @@
         "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md",
         "mod": "03",
         "title": "Siber Vatan, Uzay Ekosistemi ve Kuantum Egemenliği (2030–2080 Teknik Yol Haritası)",
-        "in_degree": 3,
+        "in_degree": 4,
         "out_degree": 5,
-        "hub_score": 8
+        "hub_score": 9
       },
       {
         "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md",
@@ -4007,10 +4907,10 @@
       {
         "path": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
         "mod": "04",
-        "title": "Külliyattan Seçkin Alıntılar Antolojisi (150 Kaynak Metin ve Öz)",
+        "title": "Külliyattan Seçkin Alıntılar Antolojisi (250 Kaynak Metin ve Öz)",
         "in_degree": 6,
-        "out_degree": 28,
-        "hub_score": 34
+        "out_degree": 32,
+        "hub_score": 38
       },
       {
         "path": "04-Referans-ve-Kulliyat/Kavramlar-Sozlugu.md",
@@ -4048,17 +4948,17 @@
         "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md",
         "mod": "05",
         "title": "Açık Veri Gözlemevi ve Ampirik Külliyat Protokolü",
-        "in_degree": 1,
+        "in_degree": 2,
         "out_degree": 5,
-        "hub_score": 6
+        "hub_score": 7
       },
       {
         "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md",
         "mod": "05",
         "title": "AI Hizalama ve Etik Denetim Çerçevesi",
-        "in_degree": 13,
+        "in_degree": 14,
         "out_degree": 5,
-        "hub_score": 18
+        "hub_score": 19
       },
       {
         "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md",
@@ -4072,9 +4972,9 @@
         "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md",
         "mod": "05",
         "title": "Egemenlik Yığını (Sovereign Stack) Mimarisi",
-        "in_degree": 15,
+        "in_degree": 16,
         "out_degree": 5,
-        "hub_score": 20
+        "hub_score": 21
       },
       {
         "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
@@ -4792,6 +5692,10 @@
       },
       {
         "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Siber-Vatan-Uzay-Ekosistemi-ve-Kuantum-Egemenligi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
         "target": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Turgut-Cansever-ve-21-Yuzyilda-Medeniyet-Sehirciligi.md"
       },
       {
@@ -4808,11 +5712,23 @@
       },
       {
         "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/AI-Hizalama-ve-Etik-Denetim-Cercevesi.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
         "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Kaynak-Vakif-ve-Sura-Yonetisim-Protokolu.md"
       },
       {
         "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Acik-Veri-Gozlemevi-ve-Ampirik-Kulliyat-Protokolu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
         "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Coklu-Ajan-Sistemleri-ve-Otonom-AI-Denetim-Protokolu.md"
+      },
+      {
+        "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "target": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md"
       },
       {
         "source": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
@@ -5460,9 +6376,9 @@
       "04": {
         "01": 20,
         "02": 36,
-        "03": 37,
+        "03": 38,
         "04": 9,
-        "05": 22
+        "05": 25
       },
       "05": {
         "01": 4,
@@ -5473,6 +6389,14 @@
       }
     },
     "top_hubs": [
+      {
+        "path": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
+        "mod": "04",
+        "title": "Külliyattan Seçkin Alıntılar Antolojisi (250 Kaynak Metin ve Öz)",
+        "in_degree": 6,
+        "out_degree": 32,
+        "hub_score": 38
+      },
       {
         "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Seminer-ve-Fikir-Halkasi-El-Kitabi.md",
         "mod": "05",
@@ -5506,14 +6430,6 @@
         "hub_score": 35
       },
       {
-        "path": "04-Referans-ve-Kulliyat/Alintilar-Antolojisi.md",
-        "mod": "04",
-        "title": "Külliyattan Seçkin Alıntılar Antolojisi (150 Kaynak Metin ve Öz)",
-        "in_degree": 6,
-        "out_degree": 28,
-        "hub_score": 34
-      },
-      {
         "path": "03-Gelecek-Projeksiyonu-ve-Teknoloji/Ittihad-i-Islam-ve-Altin-Cag-Medeniyet-Haritasi.md",
         "mod": "03",
         "title": "İttihad-ı İslâm ve Altın Çağ Medeniyet Haritası (2030–2080)",
@@ -5530,6 +6446,14 @@
         "hub_score": 24
       },
       {
+        "path": "05-Uygulama-ve-Meta-Muhendislik-Atolyesi/Egemenlik-Yigini-Sovereign-Stack-Mimarisi.md",
+        "mod": "05",
+        "title": "Egemenlik Yığını (Sovereign Stack) Mimarisi",
+        "in_degree": 16,
+        "out_degree": 5,
+        "hub_score": 21
+      },
+      {
         "path": "02-Anadolu-Sentezi-ve-Restorasyon/Erol-Gungor-ve-Kulturel-Psikoloji.md",
         "mod": "02",
         "title": "Erol Güngör ve Kültürel Psikoloji",
@@ -5544,14 +6468,6 @@
         "in_degree": 13,
         "out_degree": 8,
         "hub_score": 21
-      },
-      {
-        "path": "02-Anadolu-Sentezi-ve-Restorasyon/Ahilik-Vakif-Kulturu-ve-Anadolu-Iktisat-Ahlaki.md",
-        "mod": "02",
-        "title": "Ahilik, Vakıf Kültürü ve Anadolu İktisat Ahlakı",
-        "in_degree": 12,
-        "out_degree": 9,
-        "hub_score": 21
       }
     ]
   },
@@ -5559,8 +6475,8 @@
     "manifest_summary": {
       "generated_at": "2026-12-23T09:56:04+00:00",
       "file_count": 11,
-      "total_bytes": 1448418,
-      "total_records": 1566,
+      "total_bytes": 1506065,
+      "total_records": 1666,
       "sources": [
         "World Bank API v2",
         "OpenAlex Works API",
@@ -9422,7 +10338,7 @@
       }
     },
     "llm_corpus_stats": {
-      "jsonl_records": 571,
+      "jsonl_records": 671,
       "benchmark_items": 60,
       "openlibrary_books_total": 189,
       "wikidata_verified": 24

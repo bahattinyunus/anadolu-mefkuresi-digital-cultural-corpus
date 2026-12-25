@@ -32,10 +32,10 @@ class TestKulliyatCLI(unittest.TestCase):
         self.assertEqual(kulliyat_cli.check_bom(b"\xfe\xffm"), "UTF-16 BE BOM")
         self.assertIsNone(kulliyat_cli.check_bom("temiz utf-8".encode("utf-8")))
 
-    def test_parse_anthology_150_sequential_entries(self) -> None:
+    def test_parse_anthology_250_sequential_entries(self) -> None:
         entries = kulliyat_cli.parse_anthology()
-        self.assertEqual(len(entries), 150)
-        self.assertEqual([int(e["no"]) for e in entries], list(range(1, 151)))
+        self.assertEqual(len(entries), 250)
+        self.assertEqual([int(e["no"]) for e in entries], list(range(1, 251)))
         for entry in entries:
             self.assertTrue(entry["metin"])
             self.assertTrue(entry["serh"])
@@ -55,8 +55,8 @@ class TestKulliyatCLI(unittest.TestCase):
         stats = kulliyat_cli.collect_stats()
         self.assertEqual(stats["modul_sayisi"], 5)
         self.assertGreaterEqual(stats["markdown_dosyasi"], 44)
-        self.assertGreaterEqual(stats["gorsel_sayisi"], 16)
-        self.assertEqual(stats["antoloji_kaydi"], 150)
+        self.assertGreaterEqual(stats["gorsel_sayisi"], 18)
+        self.assertEqual(stats["antoloji_kaydi"], 250)
         self.assertEqual(stats["sozluk_kavrami"], 130)
 
     def test_evaluate_ethics_gate_logic(self) -> None:
@@ -770,7 +770,7 @@ class TestKulliyatCLI(unittest.TestCase):
         for study in dataset["studies"]:
             self.assertTrue(study["banner"], study["path"])
             self.assertTrue(study["module_label"], study["path"])
-        self.assertEqual(len(dataset["quotes"]), 150)
+        self.assertEqual(len(dataset["quotes"]), 250)
         self.assertEqual(len(dataset["glossary"]), 130)
         self.assertEqual(len(dataset["thinkers"]), 24)
         self.assertEqual(len(dataset["roadmaps"]), 6)
@@ -1057,7 +1057,7 @@ class TestKulliyatCLI(unittest.TestCase):
     def test_cli_commands_succeed_on_repo(self) -> None:
         self.assertEqual(kulliyat_cli.main(["audit"]), 0)
         self.assertEqual(kulliyat_cli.main(["glossary", "Dijital Vakıf"]), 0)
-        self.assertEqual(kulliyat_cli.main(["quote", "--no", "150"]), 0)
+        self.assertEqual(kulliyat_cli.main(["quote", "--no", "250"]), 0)
         self.assertEqual(kulliyat_cli.main(["search", "Turgut Cansever", "--limit", "5"]), 0)
         self.assertEqual(kulliyat_cli.main(["thinkers", "Cansever"]), 0)
         self.assertEqual(kulliyat_cli.main(["roadmap", "--rota", "F"]), 0)

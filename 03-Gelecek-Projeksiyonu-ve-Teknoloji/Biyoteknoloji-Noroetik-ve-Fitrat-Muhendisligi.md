@@ -2,7 +2,7 @@
 
 # Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği
 
-![Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../assets/yapay-zeka-etik-banner.jpg)
+![Biyoteknoloji, Nöroetik ve Fıtrat Mühendisliği](../assets/biyoteknoloji-fitrat-banner.jpg)
 
 > *"İnsanı yaşat ki devlet yaşasın."* — Şeyh Edebali  
 > *"Beden, ruhun emanetidir; ne inkâr edilip çürümeye terk edilir ne de ruhu boğan mekanik bir puta dönüştürülür."* — Külliyat İlke Özeti (İbn Sina, Duralı ve Aliya Hattı)

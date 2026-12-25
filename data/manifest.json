@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-12-23T09:56:04+00:00",
   "file_count": 11,
-  "total_bytes": 1448418,
-  "total_records": 1566,
+  "total_bytes": 1506065,
+  "total_records": 1666,
   "files": [
     {
       "file": "havza_ulke_verileri.json",
@@ -88,9 +88,9 @@
     },
     {
       "file": "kulliyat_llm_egitim_verisi.jsonl",
-      "sha256": "262801aa91f10b9693912ce41facab6c9793ca099aa94aa278365cd8e2d9002e",
-      "bytes": 350297,
-      "records": 571,
+      "sha256": "2a5aa283304e3975a1c120012ef32057f1e4dfa576629c2c49ae096456ed6fc6",
+      "bytes": 407944,
+      "records": 671,
       "source": "Anadolu Mefkuresi Külliyatı (Deterministik)",
       "license": "MIT",
       "format": "jsonl"

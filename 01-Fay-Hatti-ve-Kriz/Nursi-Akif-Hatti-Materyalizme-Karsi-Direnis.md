@@ -2,7 +2,7 @@
 
 # Nursi-Akif Hattı: Materyalizme Karşı Direniş
 
-![Modül 01: İki Yüz Yıllık Fay Kırığı](../assets/modul-01-fay-hatti.jpg)
+![Nursi-Akif Hattı: Medresetüzzehra ve Materyalizme Karşı Direniş](../assets/nursi-akif-direnis-banner.jpg)
 
 > *"Doğrudan doğruya Kur'an'dan alıp ilhamı,  
 > Asrın idrakine söyletmeliyiz İslam'ı."* — Mehmet Akif Ersoy (*Safahat*)  
